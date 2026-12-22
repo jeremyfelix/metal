@@ -2534,20 +2534,6 @@
     "wiki": "Let's Start a War"
   },
   {
-    "id": "witchfinder-general-friends-of-hell",
-    "title": "Friends of Hell",
-    "listTitle": null,
-    "artistId": "witchfinder-general",
-    "date": "1983-01-01",
-    "datePrecision": "year",
-    "type": "album",
-    "landmark": false,
-    "note": "Cleaner and more cheerful, which costs some menace. 'Love on Smack' and 'Last Chance' still have Phil Cope riffs worth stealing.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Friends of Hell"
-  },
-  {
     "id": "queensryche-queensryche",
     "title": "Queensrÿche",
     "listTitle": null,
@@ -2896,6 +2882,20 @@
     "dateNote": null,
     "inList": true,
     "wiki": "Bark at the Moon (album)"
+  },
+  {
+    "id": "witchfinder-general-friends-of-hell",
+    "title": "Friends of Hell",
+    "listTitle": null,
+    "artistId": "witchfinder-general",
+    "date": "1983-11-25",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "Cleaner and more cheerful, which costs some menace. 'Love on Smack' and 'Last Chance' still have Phil Cope riffs worth stealing.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Friends of Hell"
   },
   {
     "id": "misfits-earth-a-d-wolfs-blood",
@@ -3472,20 +3472,6 @@
     "wiki": "Hallow's Victim"
   },
   {
-    "id": "trouble-the-skull",
-    "title": "The Skull",
-    "listTitle": null,
-    "artistId": "trouble",
-    "date": "1985-01-01",
-    "datePrecision": "year",
-    "type": "album",
-    "landmark": false,
-    "note": "Darker and slower than the debut, with Wagner sounding truly troubled. 'Pray for the Dead' and 'The Wish' are the heart of it.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "The Skull (album)"
-  },
-  {
     "id": "wasp-the-last-command",
     "title": "The Last Command",
     "listTitle": null,
@@ -3582,6 +3568,20 @@
     "dateNote": null,
     "inList": true,
     "wiki": "Possessed (Venom album)"
+  },
+  {
+    "id": "trouble-the-skull",
+    "title": "The Skull",
+    "listTitle": null,
+    "artistId": "trouble",
+    "date": "1985-04-15",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "Darker and slower than the debut, with Wagner sounding truly troubled. 'Pray for the Dead' and 'The Wish' are the heart of it.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "The Skull (album)"
   },
   {
     "id": "slayer-hell-awaits",
@@ -3906,20 +3906,6 @@
     "wiki": "Cause for Alarm (album)"
   },
   {
-    "id": "saint-vitus-born-too-late",
-    "title": "Born Too Late",
-    "listTitle": null,
-    "artistId": "saint-vitus",
-    "date": "1986-01-01",
-    "datePrecision": "year",
-    "type": "album",
-    "landmark": true,
-    "note": "Scott 'Wino' Weinrich arrives and the band finds its anthem. The title track is every outsider with long hair and unfashionable records, and 'Dying Inside' is bleaker still. Start here.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Born Too Late"
-  },
-  {
     "id": "queensryche-rage-for-order",
     "title": "Rage for Order",
     "listTitle": null,
@@ -4200,6 +4186,20 @@
     "wiki": "Somewhere in Time (Iron Maiden album)"
   },
   {
+    "id": "saint-vitus-born-too-late",
+    "title": "Born Too Late",
+    "listTitle": null,
+    "artistId": "saint-vitus",
+    "date": "1986-10-01",
+    "datePrecision": "month",
+    "type": "album",
+    "landmark": true,
+    "note": "Scott 'Wino' Weinrich arrives and the band finds its anthem. The title track is every outsider with long hair and unfashionable records, and 'Dying Inside' is bleaker still. Start here.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Born Too Late"
+  },
+  {
     "id": "metal-church-the-dark",
     "title": "The Dark",
     "listTitle": null,
@@ -4338,20 +4338,6 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Day of Reckoning (Pentagram album)"
-  },
-  {
-    "id": "trouble-run-to-the-light",
-    "title": "Run to the Light",
-    "listTitle": null,
-    "artistId": "trouble",
-    "date": "1987-01-01",
-    "datePrecision": "year",
-    "type": "album",
-    "landmark": false,
-    "note": "The transitional one. The sound is thinner, but 'The Misery Shows' is as good as anything they wrote.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Run to the Light"
   },
   {
     "id": "motorhead-rock-n-roll",
@@ -4620,6 +4606,20 @@
     "wiki": "Scum (Napalm Death album)"
   },
   {
+    "id": "trouble-run-to-the-light",
+    "title": "Run to the Light",
+    "listTitle": null,
+    "artistId": "trouble",
+    "date": "1987-07-15",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "The transitional one. The sound is thinner, but 'The Misery Shows' is as good as anything they wrote.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Run to the Light"
+  },
+  {
     "id": "guns-n-roses-appetite-for-destruction",
     "title": "Appetite for Destruction",
     "listTitle": null,
@@ -4690,20 +4690,6 @@
     "wiki": "The $5.98 E.P.: Garage Days Re-Revisited"
   },
   {
-    "id": "savatage-hall-of-the-mountain-king",
-    "title": "Hall of the Mountain King",
-    "listTitle": null,
-    "artistId": "savatage",
-    "date": "1987-09-01",
-    "datePrecision": "month",
-    "type": "album",
-    "landmark": false,
-    "note": "Producer Paul O'Neill steps in and everything grows. A burst of Grieg leads into the title track, the riff they will always be asked for.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Hall of the Mountain King (album)"
-  },
-  {
     "id": "ramones-halfway-to-sanity",
     "title": "Halfway to Sanity",
     "listTitle": null,
@@ -4730,6 +4716,20 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Terrible Certainty"
+  },
+  {
+    "id": "savatage-hall-of-the-mountain-king",
+    "title": "Hall of the Mountain King",
+    "listTitle": null,
+    "artistId": "savatage",
+    "date": "1987-09-28",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "Producer Paul O'Neill steps in and everything grows. A burst of Grieg leads into the title track, the riff they will always be asked for.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Hall of the Mountain King (album)"
   },
   {
     "id": "tankard-chemical-invasion",
@@ -4870,20 +4870,6 @@
     "dateNote": null,
     "inList": false,
     "wiki": "I'm the Man (EP)"
-  },
-  {
-    "id": "sadus-illusions",
-    "title": "Illusions",
-    "listTitle": null,
-    "artistId": "sadus",
-    "date": "1988-01-01",
-    "datePrecision": "year",
-    "type": "album",
-    "landmark": false,
-    "note": "Also sold as Chemical Exposure. Frantic, shrieking, barely in control, with Steve Di Giorgio's bass darting around underneath.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Illusions (Sadus album)"
   },
   {
     "id": "sabbat-history-of-a-time-to-come",
@@ -5094,6 +5080,20 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Dimension Hatross"
+  },
+  {
+    "id": "sadus-illusions",
+    "title": "Illusions",
+    "listTitle": null,
+    "artistId": "sadus",
+    "date": "1988-07-01",
+    "datePrecision": "month",
+    "type": "album",
+    "landmark": false,
+    "note": "Also sold as Chemical Exposure. Frantic, shrieking, barely in control, with Steve Di Giorgio's bass darting around underneath.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Illusions (Sadus album)"
   },
   {
     "id": "slayer-south-of-heaven",
@@ -5348,18 +5348,18 @@
     "wiki": "Tales of Creation"
   },
   {
-    "id": "evildead-annihilation-of-civilization",
-    "title": "Annihilation of Civilization",
+    "id": "wasp-the-headless-children",
+    "title": "The Headless Children",
     "listTitle": null,
-    "artistId": "evildead",
+    "artistId": "wasp",
     "date": "1989-01-01",
     "datePrecision": "year",
     "type": "album",
     "landmark": false,
-    "note": "Crunchy, hopping L.A. thrash with Juan Garcia's riffing up front and a doomsday cover to match. Second tier, first-rate fun.",
+    "note": "Lawless gets serious, with Frankie Banali hammering the drums. The Who's 'The Real Me' roars and 'Forever Free' aches.",
     "dateNote": null,
     "inList": false,
-    "wiki": "Annihilation of Civilization"
+    "wiki": "The Headless Children"
   },
   {
     "id": "dark-angel-leave-scars",
@@ -5402,20 +5402,6 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Blessing in Disguise (Metal Church album)"
-  },
-  {
-    "id": "wasp-the-headless-children",
-    "title": "The Headless Children",
-    "listTitle": null,
-    "artistId": "wasp",
-    "date": "1989-04-01",
-    "datePrecision": "month",
-    "type": "album",
-    "landmark": false,
-    "note": "Lawless gets serious, with Frankie Banali hammering the drums. The Who's 'The Real Me' roars and 'Forever Free' aches.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "The Headless Children"
   },
   {
     "id": "sepultura-beneath-the-remains",
@@ -5586,20 +5572,6 @@
     "wiki": "Rotting (album)"
   },
   {
-    "id": "fates-warning-perfect-symmetry",
-    "title": "Perfect Symmetry",
-    "listTitle": null,
-    "artistId": "fates-warning",
-    "date": "1989-08-01",
-    "datePrecision": "month",
-    "type": "album",
-    "landmark": false,
-    "note": "Mark Zonder's drumming turns the band crisp and cool, and Ray Alder stops straining. 'Through Different Eyes' is the way in.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Perfect Symmetry (Fates Warning album)"
-  },
-  {
     "id": "testament-practice-what-you-preach",
     "title": "Practice What You Preach",
     "listTitle": null,
@@ -5612,6 +5584,20 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Practice What You Preach"
+  },
+  {
+    "id": "fates-warning-perfect-symmetry",
+    "title": "Perfect Symmetry",
+    "listTitle": null,
+    "artistId": "fates-warning",
+    "date": "1989-08-22",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "Mark Zonder's drumming turns the band crisp and cool, and Ray Alder stops straining. 'Through Different Eyes' is the way in.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Perfect Symmetry (Fates Warning album)"
   },
   {
     "id": "atheist-piece-of-time",
@@ -5640,6 +5626,20 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Dr. Feelgood (album)"
+  },
+  {
+    "id": "evildead-annihilation-of-civilization",
+    "title": "Annihilation of Civilization",
+    "listTitle": null,
+    "artistId": "evildead",
+    "date": "1989-09-01",
+    "datePrecision": "month",
+    "type": "album",
+    "landmark": false,
+    "note": "Crunchy, hopping L.A. thrash with Juan Garcia's riffing up front and a doomsday cover to match. Second tier, first-rate fun.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Annihilation of Civilization"
   },
   {
     "id": "coroner-no-more-color",
@@ -5796,6 +5796,20 @@
     "wiki": "Trouble (Trouble album)"
   },
   {
+    "id": "queensryche-empire",
+    "title": "Empire",
+    "listTitle": null,
+    "artistId": "queensryche",
+    "date": "1990-01-01",
+    "datePrecision": "year",
+    "type": "album",
+    "landmark": false,
+    "note": "The hit record, sleek and patient. 'Silent Lucidity' got the radio, but the title track and 'Jet City Woman' have more muscle.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Empire (Queensrÿche album)"
+  },
+  {
     "id": "blasphemy-fallen-angel-of-doom",
     "title": "Fallen Angel of Doom",
     "listTitle": null,
@@ -5808,34 +5822,6 @@
     "dateNote": null,
     "inList": false,
     "wiki": null
-  },
-  {
-    "id": "demolition-hammer-tortured-existence",
-    "title": "Tortured Existence",
-    "listTitle": null,
-    "artistId": "demolition-hammer",
-    "date": "1990-01-01",
-    "datePrecision": "year",
-    "type": "album",
-    "landmark": false,
-    "note": "A stiff, punishing debut where thrash riffs meet death metal heft. Good, though the sequel hits much harder.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Tortured Existence"
-  },
-  {
-    "id": "sadus-swallowed-in-black",
-    "title": "Swallowed in Black",
-    "listTitle": null,
-    "artistId": "sadus",
-    "date": "1990-01-01",
-    "datePrecision": "year",
-    "type": "album",
-    "landmark": false,
-    "note": "The playing gets tighter and the fretless bass gets louder. 'Black' is a fine place to hear both.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Swallowed in Black"
   },
   {
     "id": "death-spiritual-healing",
@@ -6020,20 +6006,6 @@
     "wiki": "Harmony Corruption"
   },
   {
-    "id": "queensryche-empire",
-    "title": "Empire",
-    "listTitle": null,
-    "artistId": "queensryche",
-    "date": "1990-08-01",
-    "datePrecision": "month",
-    "type": "album",
-    "landmark": false,
-    "note": "The hit record, sleek and patient. 'Silent Lucidity' got the radio, but the title track and 'Jet City Woman' have more muscle.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Empire (Queensrÿche album)"
-  },
-  {
     "id": "annihilator-never-neverland",
     "title": "Never, Neverland",
     "listTitle": null,
@@ -6074,6 +6046,34 @@
     "dateNote": null,
     "inList": true,
     "wiki": "Persistence of Time"
+  },
+  {
+    "id": "demolition-hammer-tortured-existence",
+    "title": "Tortured Existence",
+    "listTitle": null,
+    "artistId": "demolition-hammer",
+    "date": "1990-08-27",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "A stiff, punishing debut where thrash riffs meet death metal heft. Good, though the sequel hits much harder.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Tortured Existence"
+  },
+  {
+    "id": "sadus-swallowed-in-black",
+    "title": "Swallowed in Black",
+    "listTitle": null,
+    "artistId": "sadus",
+    "date": "1990-09-11",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "The playing gets tighter and the fretless bass gets louder. 'Black' is a fine place to hear both.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Swallowed in Black"
   },
   {
     "id": "judas-priest-painkiller",
@@ -6216,12 +6216,40 @@
     "wiki": "Coma of Souls"
   },
   {
+    "id": "cathedral-forest-of-equilibrium",
+    "title": "Forest of Equilibrium",
+    "listTitle": null,
+    "artistId": "cathedral",
+    "date": "1991-01-01",
+    "datePrecision": "year",
+    "type": "album",
+    "landmark": false,
+    "note": "Almost absurdly slow, with Lee Dorrian groaning from the bottom of a well and a flute drifting past. 'Ebony Tears' is the test of patience.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Forest of Equilibrium"
+  },
+  {
+    "id": "immolation-dawn-of-possession",
+    "title": "Dawn of Possession",
+    "listTitle": null,
+    "artistId": "immolation",
+    "date": "1991-01-01",
+    "datePrecision": "year",
+    "type": "album",
+    "landmark": false,
+    "note": "Dark, busy New York death metal where the riffs refuse to go where you expect. 'Into Everlasting Fire' is the way in.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Dawn of Possession"
+  },
+  {
     "id": "darkthrone-soulside-journey",
     "title": "Soulside Journey",
     "listTitle": null,
     "artistId": "darkthrone",
-    "date": "1991-01-01",
-    "datePrecision": "year",
+    "date": "1991-01-14",
+    "datePrecision": "day",
     "type": "album",
     "landmark": false,
     "note": "Death metal, cut at Sunlight Studio in Stockholm, and twistier than you'd guess. The last time this band sounded this polite.",
@@ -6286,20 +6314,6 @@
     "wiki": "Gothic (Paradise Lost album)"
   },
   {
-    "id": "asphyx-the-rack",
-    "title": "The Rack",
-    "listTitle": null,
-    "artistId": "asphyx",
-    "date": "1991-04-01",
-    "datePrecision": "month",
-    "type": "album",
-    "landmark": false,
-    "note": "Ugly in the best way: Martin van Drunen howls, the riffs drag like chains, and the slow parts hit hardest.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "The Rack (album)"
-  },
-  {
     "id": "sepultura-arise",
     "title": "Arise",
     "listTitle": "Arise",
@@ -6326,6 +6340,20 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Victims of Deception"
+  },
+  {
+    "id": "asphyx-the-rack",
+    "title": "The Rack",
+    "listTitle": null,
+    "artistId": "asphyx",
+    "date": "1991-04-13",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "Ugly in the best way: Martin van Drunen howls, the riffs drag like chains, and the slow parts hit hardest.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "The Rack (album)"
   },
   {
     "id": "autopsy-mental-funeral",
@@ -6440,20 +6468,6 @@
     "wiki": "Mental Vortex"
   },
   {
-    "id": "immolation-dawn-of-possession",
-    "title": "Dawn of Possession",
-    "listTitle": null,
-    "artistId": "immolation",
-    "date": "1991-08-16",
-    "datePrecision": "day",
-    "type": "album",
-    "landmark": false,
-    "note": "Dark, busy New York death metal where the riffs refuse to go where you expect. 'Into Everlasting Fire' is the way in.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Dawn of Possession"
-  },
-  {
     "id": "atheist-unquestionable-presence",
     "title": "Unquestionable Presence",
     "listTitle": null,
@@ -6496,20 +6510,6 @@
     "wiki": "No More Tears"
   },
   {
-    "id": "savatage-streets-a-rock-opera",
-    "title": "Streets: A Rock Opera",
-    "listTitle": null,
-    "artistId": "savatage",
-    "date": "1991-10-01",
-    "datePrecision": "month",
-    "type": "album",
-    "landmark": false,
-    "note": "A dealer turned rock star falls and looks for a way back. Overstuffed with ballads, redeemed by 'Believe' and Criss's playing.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Streets: A Rock Opera"
-  },
-  {
     "id": "suffocation-effigy-of-the-forgotten",
     "title": "Effigy of the Forgotten",
     "listTitle": null,
@@ -6522,6 +6522,20 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Effigy of the Forgotten"
+  },
+  {
+    "id": "savatage-streets-a-rock-opera",
+    "title": "Streets: A Rock Opera",
+    "listTitle": null,
+    "artistId": "savatage",
+    "date": "1991-10-15",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "A dealer turned rock star falls and looks for a way back. Overstuffed with ballads, redeemed by 'Believe' and Criss's playing.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Streets: A Rock Opera"
   },
   {
     "id": "death-human",
@@ -6608,48 +6622,6 @@
     "wiki": "Clandestine (album)"
   },
   {
-    "id": "cathedral-forest-of-equilibrium",
-    "title": "Forest of Equilibrium",
-    "listTitle": null,
-    "artistId": "cathedral",
-    "date": "1991-12-06",
-    "datePrecision": "day",
-    "type": "album",
-    "landmark": false,
-    "note": "Almost absurdly slow, with Lee Dorrian groaning from the bottom of a well and a flute drifting past. 'Ebony Tears' is the test of patience.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Forest of Equilibrium"
-  },
-  {
-    "id": "exhorder-the-law",
-    "title": "The Law",
-    "listTitle": null,
-    "artistId": "exhorder",
-    "date": "1992-01-01",
-    "datePrecision": "year",
-    "type": "album",
-    "landmark": false,
-    "note": "Slower, funkier and more down-tuned, with a cover of Black Sabbath's 'Into the Void' that shows where the weight comes from.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "The Law (Exhorder album)"
-  },
-  {
-    "id": "demolition-hammer-epidemic-of-violence",
-    "title": "Epidemic of Violence",
-    "listTitle": null,
-    "artistId": "demolition-hammer",
-    "date": "1992-01-01",
-    "datePrecision": "year",
-    "type": "album",
-    "landmark": false,
-    "note": "Vinny Daze's drums and riffs like a wrecking crew. 'Skull Fracturing Nightmare' lives up to its name.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Epidemic of Violence"
-  },
-  {
     "id": "pantera-vulgar-display-of-power",
     "title": "Vulgar Display of Power",
     "listTitle": null,
@@ -6692,6 +6664,34 @@
     "wiki": "Burzum (album)"
   },
   {
+    "id": "exhorder-the-law",
+    "title": "The Law",
+    "listTitle": null,
+    "artistId": "exhorder",
+    "date": "1992-03-15",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "Slower, funkier and more down-tuned, with a cover of Black Sabbath's 'Into the Void' that shows where the weight comes from.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "The Law (Exhorder album)"
+  },
+  {
+    "id": "demolition-hammer-epidemic-of-violence",
+    "title": "Epidemic of Violence",
+    "listTitle": null,
+    "artistId": "demolition-hammer",
+    "date": "1992-03-23",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "Vinny Daze's drums and riffs like a wrecking crew. 'Skull Fracturing Nightmare' lives up to its name.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Epidemic of Violence"
+  },
+  {
     "id": "obituary-the-end-complete",
     "title": "The End Complete",
     "listTitle": null,
@@ -6704,6 +6704,20 @@
     "dateNote": null,
     "inList": false,
     "wiki": "The End Complete"
+  },
+  {
+    "id": "my-dying-bride-as-the-flower-withers",
+    "title": "As the Flower Withers",
+    "listTitle": null,
+    "artistId": "my-dying-bride",
+    "date": "1992-05-01",
+    "datePrecision": "month",
+    "type": "album",
+    "landmark": false,
+    "note": "The most death metal they ever sound, violin creeping in at the edges. 'The Forever People' is the short, violent exit.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "As the Flower Withers"
   },
   {
     "id": "incantation-onward-to-golgotha",
@@ -6760,20 +6774,6 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Utopia Banished"
-  },
-  {
-    "id": "my-dying-bride-as-the-flower-withers",
-    "title": "As the Flower Withers",
-    "listTitle": null,
-    "artistId": "my-dying-bride",
-    "date": "1992-05-22",
-    "datePrecision": "day",
-    "type": "album",
-    "landmark": false,
-    "note": "The most death metal they ever sound, violin creeping in at the edges. 'The Forever People' is the short, violent exit.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "As the Flower Withers"
   },
   {
     "id": "wasp-the-crimson-idol",
@@ -6846,20 +6846,6 @@
     "wiki": "Blues for the Red Sun"
   },
   {
-    "id": "dream-theater-images-and-words",
-    "title": "Images and Words",
-    "listTitle": null,
-    "artistId": "dream-theater",
-    "date": "1992-07-01",
-    "datePrecision": "month",
-    "type": "album",
-    "landmark": false,
-    "note": "James LaBrie joins and the songs finally match the technique. 'Pull Me Under' got on the radio; 'Metropolis' is what fans air-drum.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Images and Words"
-  },
-  {
     "id": "immortal-diabolical-fullmoon-mysticism",
     "title": "Diabolical Fullmoon Mysticism",
     "listTitle": null,
@@ -6872,6 +6858,20 @@
     "dateNote": null,
     "inList": false,
     "wiki": "Diabolical Fullmoon Mysticism"
+  },
+  {
+    "id": "dream-theater-images-and-words",
+    "title": "Images and Words",
+    "listTitle": null,
+    "artistId": "dream-theater",
+    "date": "1992-07-07",
+    "datePrecision": "day",
+    "type": "album",
+    "landmark": false,
+    "note": "James LaBrie joins and the songs finally match the technique. 'Pull Me Under' got on the radio; 'Metropolis' is what fans air-drum.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Images and Words"
   },
   {
     "id": "megadeth-countdown-to-extinction",
@@ -7060,8 +7060,8 @@
     "title": "The Ethereal Mirror",
     "listTitle": null,
     "artistId": "cathedral",
-    "date": "1993-05-17",
-    "datePrecision": "day",
+    "date": "1993-05-01",
+    "datePrecision": "month",
     "type": "album",
     "landmark": false,
     "note": "The boogie shows up. 'Ride' and 'Midnight Mountain' strut, Dorrian starts yelling 'oh yeah', and doom turns out to be fun.",
@@ -7172,8 +7172,8 @@
     "title": "Icon",
     "listTitle": null,
     "artistId": "paradise-lost",
-    "date": "1993-09-01",
-    "datePrecision": "month",
+    "date": "1993-09-23",
+    "datePrecision": "day",
     "type": "album",
     "landmark": false,
     "note": "Nick Holmes drops the growl for a hoarse bark and the songs tighten up. 'Embers Fire' and 'True Belief' are the keepers.",
@@ -7410,8 +7410,8 @@
     "title": "Welcome to Sky Valley",
     "listTitle": null,
     "artistId": "kyuss",
-    "date": "1994-06-01",
-    "datePrecision": "month",
+    "date": "1994-06-28",
+    "datePrecision": "day",
     "type": "album",
     "landmark": false,
     "note": "Grouped into three long suites so nobody skips around. 'Gardenia' grinds and 'Demon Cleaner' floats. Their best for a long night drive.",
@@ -7546,6 +7546,20 @@
     "wiki": "Youthanasia"
   },
   {
+    "id": "morbid-angel-domination",
+    "title": "Domination",
+    "listTitle": null,
+    "artistId": "morbid-angel",
+    "date": "1995-01-01",
+    "datePrecision": "year",
+    "type": "album",
+    "landmark": false,
+    "note": "Erik Rutan joins and the sound turns huge and groovy. 'Where the Slime Live' crawls, and it crawls magnificently.",
+    "dateNote": null,
+    "inList": false,
+    "wiki": "Domination (Morbid Angel album)"
+  },
+  {
     "id": "van-halen-balance",
     "title": "Balance",
     "listTitle": null,
@@ -7588,20 +7602,6 @@
     "wiki": "Once Upon the Cross"
   },
   {
-    "id": "morbid-angel-domination",
-    "title": "Domination",
-    "listTitle": null,
-    "artistId": "morbid-angel",
-    "date": "1995-05-09",
-    "datePrecision": "day",
-    "type": "album",
-    "landmark": false,
-    "note": "Erik Rutan joins and the sound turns huge and groovy. 'Where the Slime Live' crawls, and it crawls magnificently.",
-    "dateNote": null,
-    "inList": false,
-    "wiki": "Domination (Morbid Angel album)"
-  },
-  {
     "id": "immortal-battles-in-the-north",
     "title": "Battles in the North",
     "listTitle": null,
@@ -7634,8 +7634,8 @@
     "title": "Draconian Times",
     "listTitle": null,
     "artistId": "paradise-lost",
-    "date": "1995-06-01",
-    "datePrecision": "month",
+    "date": "1995-06-12",
+    "datePrecision": "day",
     "type": "album",
     "landmark": false,
     "note": "Clean, big and full of choruses, with a debt to Metallica in the vocals. 'The Last Time' and 'Forever Failure' earn the polish.",
