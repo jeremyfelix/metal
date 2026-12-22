@@ -12,7 +12,7 @@ const load = (f) => {
 };
 const artists = load("artists.json"), releases = load("releases.json"), events = load("events.json");
 
-const GENRES = ["proto", "punk", "hard-rock", "heavy-metal", "nwobhm", "thrash", "death", "extreme"];
+const GENRES = ["proto", "punk", "hard-rock", "heavy-metal", "doom", "nwobhm", "thrash", "death", "extreme"];
 const TYPES = ["album", "ep", "demo", "live", "compilation"];
 const CATS = ["formation", "lineup", "concert", "death", "scene", "industry", "release", "world"];
 const PRECS = ["day", "month", "year"];
@@ -42,6 +42,7 @@ for (const a of artists) {
   if (!GENRES.includes(a.genre)) err(`artist ${a.id}: bad genre ${a.genre}`);
   if (!formedOk(a.formed)) err(`artist ${a.id}: bad formed ${a.formed}`);
   if (a.ended !== null && !formedOk(String(a.ended))) err(`artist ${a.id}: bad ended`);
+  if (a.laneFrom !== undefined && !formedOk(a.laneFrom)) err(`artist ${a.id}: bad laneFrom`);
   if (typeof a.inList !== "boolean") err(`artist ${a.id}: inList must be boolean`);
   if (typeof a.wiki !== "string" || !a.wiki.trim()) err(`artist ${a.id}: wiki must be a non-empty string`);
 }
