@@ -7,7 +7,7 @@ export const songPlaylists = [
   after: "roots-of-thrash",
   title: "Roots of Thrash: The Songs",
   description: "The single tracks that pointed the way, including plenty from albums that otherwise headed somewhere else. In release order.",
-  appleUrl: null,
+  appleUrl: "https://music.apple.com/us/playlist/roots-of-thrash/pl.u-qxEYDTDvKk7",
   items: [
     ["Fireball", "deep-purple-fireball", "Ian Paice plays it with a second kick drum, reportedly borrowed from Keith Moon's kit, and the band hangs on for dear life."],
     ["Children of the Grave", "black-sabbath-master-of-reality", "Iommi tunes down and gallops anyway. Half of heavy metal's right-hand technique is in here."],
