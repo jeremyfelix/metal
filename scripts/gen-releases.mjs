@@ -99,7 +99,7 @@ export const meta = {
 "Shout at the Devil": [A,A,A,false,"Pentagram on the sleeve, bubblegum in the choruses. 'Looks That Kill' has a mean riff, and the 'Helter Skelter' cover is louder than it is necessary, which suits them.",A],
 "Bark at the Moon": [A,A,A,false,"Jake E. Lee had impossible shoes to fill and plays like he knows it. The title track is a howler; the ballads and keyboards are the dead weight.",A],
 "Earth A.D./Wolfs Blood": [A,A,"month",false,"Horror punk runs headlong into hardcore, so fast that Danzig can barely fit the words in. 'Green Hell' and 'Death Comes Ripping' point straight at thrash.",A],
-"Show No Mercy": [A,A,A,true,"Maiden harmonies played by people in a terrible hurry, wrapped in eyeliner and pentagrams. 'Black Magic' and 'Die by the Sword' already have the Slayer bite, even if the budget plainly did not.",A],
+"Show No Mercy": [A,A,A,true,"Maiden harmonies played by people in a terrible hurry, with Satan on every page of the lyric sheet. 'Black Magic' and 'Die by the Sword' already have the Slayer bite, even if the budget plainly did not.",A],
 "1984": [A,A,A,false,"Synths through the front door with 'Jump', and it works. 'Panama' and 'Hot for Teacher' remind everyone who plays guitar here, then Roth leaves for ages.",A],
 "Fistful of Metal": [A,A,A,false,"Neil Turbin shrieks, Dan Lilker rumbles and everything runs a bit hot. 'Metal Thrashing Mad' is the keeper; the Alice Cooper cover is optional.",A],
 "At War with Satan": [A,A,A,false,"Venom tries a side-long epic, a bit like a bulldog attempting ballet. The title track is silly and ambitious, and the short songs on the flip land harder.",A],
