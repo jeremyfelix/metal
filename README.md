@@ -45,7 +45,7 @@ assets/js/
   theme-init.js         applies the saved theme before first paint
 data/                   artists.json, releases.json, events.json  (the real content)
 fixtures/               small sample data for development (incl. a placeholder images.json)
-scripts/                data tooling (generators, validate-data.mjs, fetch-images.mjs, fetch-apple-links.mjs)
+scripts/                data tooling (generators, validate-data.mjs, fetch-images.mjs, fetch-apple-links.mjs, fetch-apple-songs.mjs)
 .github/workflows/      GitHub Pages deployment
 ```
 
@@ -121,21 +121,27 @@ node scripts/fetch-images.mjs
 
 ### `links.json` (optional)
 
-Exact Apple Music album URLs, so the "Apple Music" listen link opens the album instead of an empty search page (a problem on iPhone).
+Exact Apple Music album and song URLs, so the "Apple Music" listen link opens the album or song instead of an empty search page (a problem on iPhone).
 
 ```json
 { "generated": "2026-11-27",
-  "apple": { "slayer-reign-in-blood": "https://music.apple.com/us/album/reign-in-blood/1440765558" } }
+  "apple": { "slayer-reign-in-blood": "https://music.apple.com/us/album/reign-in-blood/1440765558" },
+  "songs": { "queen--stone-cold-crazy": "https://music.apple.com/us/album/stone-cold-crazy/6781078345?i=6781078574" } }
 ```
 
 Only URLs matching `^https://music\.apple\.com/[a-z]{2}/album/[^?#]+/\d+$` are used; anything else is ignored. Releases without an entry fall back to the Apple Music search URL. A missing file is fine.
+
+`songs` is keyed by the `songId` of a song playlist item. Only URLs matching `^https://music\.apple\.com/[a-z]{2}/album/[^?#]+/\d+\?i=\d+$` are used; other songs fall back to a search for "artist song".
 
 Regenerate it (network access to Apple's iTunes Search API required) with:
 
 ```sh
 node scripts/fetch-apple-links.mjs            # look up every release again
 node scripts/fetch-apple-links.mjs --missing  # keep existing links, only look up releases without one
+node scripts/fetch-apple-songs.mjs            # song links (run generate-data.mjs first); takes --missing too
 ```
+
+Each script keeps the other's map. Both accept `--report path` and the `APPLE_CACHE_DIR` variable; the request code they share is in `scripts/apple-client.mjs`. Check the song script's output: it prints the Apple track chosen for each song.
 
 ### `playlists.json` (optional)
 
@@ -147,7 +153,17 @@ Curated playlists shown under "From Speed Kills". If the file is missing the sec
                { "releaseId": "slayer-reign-in-blood", "note": null } ] } ]
 ```
 
-To add a curated playlist, append an object with a unique `id` and its `items` in listening order. `releaseId` must match a release `id`; items that do not resolve are ignored, and a playlist with no valid items is hidden.
+There are two kinds. An album playlist (above, no `kind`) lists releases. A song playlist has `"kind": "songs"` and lists single tracks:
+
+```json
+{ "id": "roots-of-thrash-songs", "title": "…", "description": "…", "kind": "songs", "appleUrl": null,
+  "items": [ { "songId": "queen--stone-cold-crazy", "song": "Stone Cold Crazy", "artist": "Queen",
+               "album": "Sheer Heart Attack", "year": 1974, "releaseId": null, "note": "…" } ] }
+```
+
+`releaseId` is `null` when the album is not on the timeline. `appleUrl` is the share link of a matching Apple Music playlist, or `null`; when set, the page shows **Play in Apple Music**. To get it, open the playlist in Apple Music and choose Share > Copy Link.
+
+`data/playlists.json` is generated: edit `scripts/gen-playlists.mjs` (albums) or `scripts/gen-song-playlists.mjs` (songs; `after` names the album playlist it follows), then run `node scripts/generate-data.mjs`. `releaseId` must match a release `id`; items that do not resolve are ignored, and a playlist with no valid items is hidden.
 
 ### Adding an album or event
 
@@ -170,12 +186,13 @@ Genre groups collapse (click or press Enter on a group header; **Collapse all / 
 ## Playlists
 
 - **Curated lists** come from `playlists.json`. Open one to see its releases in order with covers, notes and "listen on" links. **Duplicate** makes an editable copy.
+- **Song playlists** are curated lists of single tracks. They have no **Duplicate** (your own playlists hold albums), **Copy share link** links to the list itself, and **Show on timeline** shows the albums that are there, each once.
 - **Your playlists are saved in this browser only** (`localStorage`, key `speedkills:playlists:v1`). They are not synced anywhere; clearing site data removes them. If storage is blocked the site still works and says so: lists then last only for the session. Use **Copy share link** to keep or send one.
 - Add a release from its details panel with **Add to playlist** (pick a list or create one inline). In a personal list you can rename, remove items, reorder (drag on desktop, or the up/down buttons) and delete (with an inline confirmation).
 - **Share links** encode the title and release ids in the URL hash (`#view=playlists&sh=Title~id1,id2,...`, at most 60 items, no notes). Opening one shows the list read-only with **Save to my playlists**. Everything parsed from the hash is validated: unknown ids are dropped, titles are length-capped, and text is only ever inserted as text.
 - **Show on timeline** dims everything except the playlist's releases, draws a thin numbered dashed path through them in order, and shows a banner with **Clear** (`hl=` in the hash).
-- **Copy as text** copies lines like `Artist – Album (Year)`; if the clipboard is unavailable a text box is selected for manual copying.
-- **Listen on** links open a search for "artist title" on Spotify, Apple Music and YouTube Music in a new tab. They are plain search links, not integrations.
+- **Copy as text** copies lines like `Artist – Album (Year)` (song lists: `Song – Artist (Album, Year)`); if the clipboard is unavailable a text box is selected for manual copying.
+- **Listen on** links open Spotify, Apple Music and YouTube Music in a new tab, searching for "artist title". Apple Music opens the exact album or song when `links.json` has it. They are plain links, not integrations.
 
 ## Keyboard
 

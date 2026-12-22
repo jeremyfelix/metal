@@ -18,6 +18,7 @@ import { events3 } from "./gen-events3.mjs";
 import { events4 } from "./gen-events4.mjs";
 import { artistWiki, releaseWiki } from "./gen-wiki.mjs";
 import { playlists } from "./gen-playlists.mjs";
+import { songPlaylists } from "./gen-song-playlists.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const out = (f, d) => fs.writeFileSync(path.join(root, "data", f), JSON.stringify(d, null, 2) + "\n");
@@ -98,5 +99,25 @@ const lists = playlists.map((p) => {
     .map(({ releaseId, note }) => ({ releaseId, note }));
   return { id: p.id, title: p.title, description: p.description, items };
 });
-out("playlists.json", lists);
+
+// Song playlists (kind "songs") sit right after the album playlist named in `after`.
+const relById = new Map(releases.map((r) => [r.id, r]));
+const artistName = new Map(artistRows.map((a) => [a.id, a.name]));
+const songLists = songPlaylists.map((p) => {
+  if (!lists.some((l) => l.id === p.after)) throw new Error(`playlist ${p.id}: unknown \`after\` playlist ${p.after}`);
+  const items = p.items.map(([song, src, note], i) => {
+    let artist, album, date, releaseId = null, at;
+    if (typeof src === "string") {
+      const r = relById.get(src);
+      if (!r) throw new Error(`playlist ${p.id}: unknown release ${src}`);
+      [releaseId, artist, album, date, at] = [r.id, artistName.get(r.artistId), r.title, r.date, sortDate(r)];
+    } else {
+      ({ artist, album, date } = src);
+      at = sortDate({ date: full(date), datePrecision: precOf(date) });
+    }
+    return { at, i, item: { songId: `${slug(artist)}--${slug(song)}`, song, artist, album, year: +date.slice(0, 4), releaseId, note } };
+  }).sort((a, b) => a.at.localeCompare(b.at) || a.i - b.i).map((x) => x.item);
+  return { after: p.after, list: { id: p.id, title: p.title, description: p.description, kind: "songs", appleUrl: p.appleUrl ?? null, items } };
+});
+out("playlists.json", lists.flatMap((l) => [l, ...songLists.filter((s) => s.after === l.id).map((s) => s.list)]));
 console.log(`artists ${artistRows.length}, releases ${releases.length}, events ${evs.length}`);

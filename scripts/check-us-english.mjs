@@ -28,7 +28,7 @@ const ALLOW = new Set([
 ]);
 
 const fields = [];
-for (const p of playlists) { fields.push([`playlist ${p.id}.title`, p.title]); fields.push([`playlist ${p.id}.description`, p.description]); for (const it of p.items) fields.push([`playlist ${p.id}.${it.releaseId}`, it.note]); }
+for (const p of playlists) { fields.push([`playlist ${p.id}.title`, p.title]); fields.push([`playlist ${p.id}.description`, p.description]); for (const it of p.items) fields.push([`playlist ${p.id}.${it.songId || it.releaseId}`, it.note]); }
 for (const a of artists) fields.push([`artist ${a.id}.blurb`, a.blurb]);
 for (const r of releases) { fields.push([`release ${r.id}.note`, r.note]); fields.push([`release ${r.id}.dateNote`, r.dateNote]); }
 for (const e of events) { fields.push([`event ${e.id}.title`, e.title]); fields.push([`event ${e.id}.description`, e.description]); }

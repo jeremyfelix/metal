@@ -2,12 +2,15 @@
 // and a read-only shared list (from the URL). All text is inserted with textContent.
 import { formatDate } from './dates.js';
 import { makeImg } from './images.js';
-import { decodeShare, shareUrl, playlistText, copyText, listenLinks, MAX_TITLE } from './playlists.js';
+import { decodeShare, shareUrl, curatedUrl, releasesOf, playlistText, songsText, copyText, listenLinks, MAX_TITLE } from './playlists.js';
 
 const h = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 const btn = (text, cls, onClick) => { const b = h('button', cls || 'btn', text); b.type = 'button'; if (onClick) b.addEventListener('click', onClick); return b; };
 
-/** Resolve a playlist reference ('c:ID' | 'u:ID' | 's') to {ref, kind, title, description, items:[{rel, note}]} or null. */
+/**
+ * Resolve a playlist reference ('c:ID' | 'u:ID' | 's') to {ref, kind, title, description, items:[{rel, note}]} or null.
+ * A curated song playlist also has songs:true, appleUrl and items[].song, and its items' `rel` may be null.
+ */
 export function resolvePlaylist(ref, { model, playlists, state }) {
   if (!ref) return null;
   if (ref === 's') {
@@ -16,7 +19,7 @@ export function resolvePlaylist(ref, { model, playlists, state }) {
   }
   if (ref.startsWith('c:')) {
     const p = model.playlists.find((x) => x.id === ref.slice(2));
-    return p ? { ref, kind: 'curated', title: p.title, description: p.description, items: p.items } : null;
+    return p ? { ref, kind: 'curated', id: p.id, title: p.title, description: p.description, items: p.items, songs: p.kind === 'songs', appleUrl: p.appleUrl } : null;
   }
   if (ref.startsWith('u:')) {
     const l = playlists.get(ref.slice(2));
@@ -111,7 +114,8 @@ export function createPlaylistsView({ root, model, store, playlists, onOpenItem,
       main.appendChild(h('p', 'pl-empty big', playlists.all().length || model.playlists.length ? 'Choose a playlist.' : 'No playlists yet. Create one, or open any release and choose “Add to playlist”.'));
       return;
     }
-    const rels = pl.items.map((i) => i.rel);
+    const rels = releasesOf(pl.items);
+    const count = pl.items.length;
     const editable = pl.kind === 'personal';
     const head = h('header', 'pl-head');
     head.appendChild(btn('← All playlists', 'link-btn pl-back', backToList));
@@ -128,23 +132,31 @@ export function createPlaylistsView({ root, model, store, playlists, onOpenItem,
     } else {
       const t = h('h2', 'pl-title', pl.title); head.appendChild(t);
     }
-    head.appendChild(h('p', 'pl-meta', `${rels.length} release${rels.length === 1 ? '' : 's'}` + (pl.kind === 'curated' ? ' · curated' : pl.kind === 'shared' ? ' · shared, read-only' : ' · yours')));
+    head.appendChild(h('p', 'pl-meta', `${count} ${pl.songs ? 'song' : 'release'}${count === 1 ? '' : 's'}` + (pl.kind === 'curated' ? ' · curated' : pl.kind === 'shared' ? ' · shared, read-only' : ' · yours')));
     if (pl.description) head.appendChild(h('p', 'pl-desc', pl.description));
     main.appendChild(head);
 
     // actions
     const acts = h('div', 'pl-actions');
-    const showB = btn('Show on timeline', 'btn primary', () => onShow(pl.ref)); showB.disabled = !rels.length;
+    if (pl.appleUrl) { // song lists only: the real Apple Music playlist is the main action
+      const play = h('a', 'btn primary', 'Play in Apple Music');
+      play.href = pl.appleUrl; play.target = '_blank'; play.rel = 'noopener noreferrer';
+      play.setAttribute('aria-label', 'Play in Apple Music (opens in a new tab)');
+      acts.appendChild(play);
+    }
+    const showB = btn('Show on timeline', pl.appleUrl ? 'btn' : 'btn primary', () => onShow(pl.ref)); showB.disabled = !rels.length;
     const copyB = btn('Copy as text', 'btn', async () => {
-      const r = await copyText(playlistText(rels), main.querySelector('.pl-fallback'));
+      const text = pl.songs ? songsText(pl.items.map((i) => i.song)) : playlistText(rels);
+      const r = await copyText(text, main.querySelector('.pl-fallback'));
       flash(r === 'copied' ? 'Copied' : 'Select the text below and copy it');
-    }); copyB.disabled = !rels.length;
+    }); copyB.disabled = !count;
     const linkB = btn('Copy share link', 'btn', async () => {
-      const r = await copyText(shareUrl(pl.title, rels.map((x) => x.id)), main.querySelector('.pl-fallback'));
+      const url = pl.songs ? curatedUrl(pl.id) : shareUrl(pl.title, rels.map((x) => x.id));
+      const r = await copyText(url, main.querySelector('.pl-fallback'));
       flash(r === 'copied' ? 'Link copied' : 'Select the link below and copy it');
-    }); linkB.disabled = !rels.length;
+    }); linkB.disabled = !count;
     acts.append(showB, copyB, linkB);
-    if (pl.kind === 'curated') acts.appendChild(btn('Duplicate', 'btn', () => { const l = playlists.create(pl.title + ' (copy)', rels.map((x) => x.id)); onSelectRef('u:' + l.id); }));
+    if (pl.kind === 'curated' && !pl.songs) acts.appendChild(btn('Duplicate', 'btn', () => { const l = playlists.create(pl.title + ' (copy)', rels.map((x) => x.id)); onSelectRef('u:' + l.id); }));
     if (pl.kind === 'shared') acts.appendChild(btn('Save to my playlists', 'btn', () => { const l = playlists.create(pl.title, rels.map((x) => x.id)); flash('Saved'); onSelectRef('u:' + l.id); }));
     if (editable) {
       const rn = btn('Rename', 'btn', () => { renaming = true; render(); }); rn.id = 'pl-rename-btn'; acts.appendChild(rn);
@@ -163,20 +175,42 @@ export function createPlaylistsView({ root, model, store, playlists, onOpenItem,
     const fb = h('textarea', 'pl-fallback'); fb.readOnly = true; fb.hidden = true; fb.rows = 4; fb.setAttribute('aria-label', 'Text to copy'); main.appendChild(fb);
 
     // rows
-    if (!rels.length) { main.appendChild(h('p', 'pl-empty', editable ? 'This playlist is empty. Open any release and choose “Add to playlist”.' : 'Nothing here.')); return; }
+    if (!count) { main.appendChild(h('p', 'pl-empty', editable ? 'This playlist is empty. Open any release and choose “Add to playlist”.' : 'Nothing here.')); return; }
     const ol = h('ol', 'pl-rows');
-    pl.items.forEach((it, i) => ol.appendChild(buildRow(pl, it, i, editable)));
+    pl.items.forEach((it, i) => ol.appendChild(pl.songs ? buildSongRow(it, i) : buildRow(pl, it, i, editable)));
     main.appendChild(ol);
     if (editable) enableDrag(ol, pl);
   }
 
-  function buildRow(pl, it, i, editable) {
-    const r = it.rel;
+  /** Number and cover (an empty box when there is none): the start of every row. */
+  function rowStart(r, i) {
     const li = h('li', 'pl-row'); li.dataset.i = i;
     li.appendChild(h('span', 'pl-num', String(i + 1)));
     const thumb = h('span', 'pl-thumb');
-    if (r.img) thumb.appendChild(makeImg(r.img, `Cover of ${r.title}${r.artist ? ' by ' + r.artist.name : ''}`, 'pl-thumb-img', 48, 48)); else thumb.classList.add('empty');
+    if (r && r.img) thumb.appendChild(makeImg(r.img, `Cover of ${r.title}${r.artist ? ' by ' + r.artist.name : ''}`, 'pl-thumb-img', 48, 48)); else thumb.classList.add('empty');
     li.appendChild(thumb);
+    return li;
+  }
+
+  /** A song row: the title opens its album's panel, or is plain text when the album is not on the site. */
+  function buildSongRow({ rel, song, note }, i) {
+    const li = rowStart(rel, i);
+    const body = h('div', 'pl-body');
+    if (rel) {
+      const t = h('button', 'pl-row-title', song.title); t.type = 'button';
+      t.addEventListener('click', () => onOpenItem(rel.key));
+      body.appendChild(t);
+    } else body.appendChild(h('div', 'pl-row-title is-plain', song.title));
+    body.appendChild(h('div', 'pl-row-sub', `${song.artist} · ${song.album} · ${song.year}`));
+    if (note) body.appendChild(h('div', 'pl-note-text', note));
+    body.appendChild(listenLinks(song, 'compact'));
+    li.appendChild(body);
+    return li;
+  }
+
+  function buildRow(pl, it, i, editable) {
+    const r = it.rel;
+    const li = rowStart(r, i);
     const body = h('div', 'pl-body');
     const t = h('button', 'pl-row-title', r.title); t.type = 'button';
     t.addEventListener('click', () => onOpenItem(r.key));
