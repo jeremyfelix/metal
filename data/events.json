@@ -561,9 +561,10 @@
     "date": "1978-01-01",
     "datePrecision": "year",
     "title": "Stephen King publishes The Stand",
-    "description": "King's post-apocalyptic novel about a deadly pandemic and its survivors was first published in 1978. Anthrax's title track 'Among the Living' (1987) draws on it.",
+    "description": "King's post-apocalyptic novel about a deadly pandemic and its survivors was first published in 1978. Kirk Hammett found the phrase 'ride the lightning' in its pages, giving Metallica's 1984 album its name, and Anthrax's title track 'Among the Living' (1987) draws on the story.",
     "category": "world",
     "artistIds": [
+      "metallica",
       "anthrax"
     ],
     "importance": 1
