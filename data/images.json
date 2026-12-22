@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-17",
+  "generated": "2026-12-22",
   "artists": {
     "jimi-hendrix": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jimi_Hendrix_%281967%29_%28cropped%29.jpg/960px-Jimi_Hendrix_%281967%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -295,7 +295,7 @@
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Raven-66_%2853071007752%29.jpg/960px-Raven-66_%2853071007752%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "width": 640,
       "height": 426,
-      "page": "https://en.wikipedia.org/wiki/Raven_(British_band)",
+      "page": "https://en.wikipedia.org/wiki/Raven_(band)",
       "file": "https://commons.wikimedia.org/wiki/File:Raven-66_(53071007752).jpg",
       "credit": "Dario De Marco",
       "license": "Public domain",
@@ -1040,6 +1040,376 @@
       "credit": "letsoulfly's stuff",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "pentagram": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Pentagram_live_2009.jpg/960px-Pentagram_live_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 480,
+      "page": "https://en.wikipedia.org/wiki/Pentagram_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Pentagram_live_2009.jpg",
+      "credit": "brandi666",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "saint-vitus": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Saint_Vitus_in_Memphis.jpg/960px-Saint_Vitus_in_Memphis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 361,
+      "page": "https://en.wikipedia.org/wiki/Saint_Vitus_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Saint_Vitus_in_Memphis.jpg",
+      "credit": "Debbie Ramone",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "trouble": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Trouble_-_Jalometalli_2008_-_02.jpg/960px-Trouble_-_Jalometalli_2008_-_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 368,
+      "page": "https://en.wikipedia.org/wiki/Trouble_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Trouble_-_Jalometalli_2008_-_02.jpg",
+      "credit": "Cecil",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "candlemass": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Candlemass_at_Inferno_Metal_Festival_Norway_2024_%2853627528728%29_%28cropped%29.jpg/960px-Candlemass_at_Inferno_Metal_Festival_Norway_2024_%2853627528728%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 361,
+      "page": "https://en.wikipedia.org/wiki/Candlemass_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Candlemass_at_Inferno_Metal_Festival_Norway_2024_(53627528728)_(cropped).jpg",
+      "credit": "Birgit Fostervold from Arendal, Norge",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "cathedral": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Cathedral_band_%28cropped%29.JPG/960px-Cathedral_band_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 318,
+      "page": "https://en.wikipedia.org/wiki/Cathedral_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Cathedral_band_(cropped).JPG",
+      "credit": "HeavyMezza89",
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    "paradise-lost": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Paradise_Lost_Rockharz_2026_20.jpg/960px-Paradise_Lost_Rockharz_2026_20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Paradise_Lost_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Paradise_Lost_Rockharz_2026_20.jpg",
+      "credit": "S. Bollmann@S._Bollmann",
+      "license": "Attribution",
+      "licenseUrl": null
+    },
+    "my-dying-bride": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/My_Dying_Bride_at_Midgardsblot_2023_%2853162575800%29.jpg/960px-My_Dying_Bride_at_Midgardsblot_2023_%2853162575800%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 426,
+      "page": "https://en.wikipedia.org/wiki/My_Dying_Bride",
+      "file": "https://commons.wikimedia.org/wiki/File:My_Dying_Bride_at_Midgardsblot_2023_(53162575800).jpg",
+      "credit": "Birgit Fostervold from Arendal, Norge",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "type-o-negative": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Type_O_Negative_in_performance_%28Columbiahalle%2C_Berlin_-_15_June_2007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 776,
+      "height": 529,
+      "page": "https://en.wikipedia.org/wiki/Type_O_Negative",
+      "file": "https://commons.wikimedia.org/wiki/File:Type_O_Negative_in_performance_(Columbiahalle,_Berlin_-_15_June_2007).jpg",
+      "credit": "melle , slight crop by User:Wickethewok",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "sleep": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Sleep_at_the_Filmore_Detroit%2C_March_31%2C_2018.jpg/960px-Sleep_at_the_Filmore_Detroit%2C_March_31%2C_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 360,
+      "page": "https://en.wikipedia.org/wiki/Sleep_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Sleep_at_the_Filmore_Detroit,_March_31,_2018.jpg",
+      "credit": "Austincxiv",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "queensryche": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Queensr%C3%BFche_-_2019214115613_2019-08-02_Wacken_-_0055_-_5DSR3553_%28cropped%29.jpg/960px-Queensr%C3%BFche_-_2019214115613_2019-08-02_Wacken_-_0055_-_5DSR3553_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 278,
+      "page": "https://en.wikipedia.org/wiki/Queensr%C3%BFche",
+      "file": "https://commons.wikimedia.org/wiki/File:Queensr%C3%BFche_-_2019214115613_2019-08-02_Wacken_-_0055_-_5DSR3553_(cropped).jpg",
+      "credit": "Sven Mandel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "savatage": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Savatage_-_Wacken_Open_Air_2015-0996_%28cropped%29.jpg/960px-Savatage_-_Wacken_Open_Air_2015-0996_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 360,
+      "page": "https://en.wikipedia.org/wiki/Savatage",
+      "file": "https://commons.wikimedia.org/wiki/File:Savatage_-_Wacken_Open_Air_2015-0996_(cropped).jpg",
+      "credit": "Andreas Lawen, Fotandi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "fates-warning": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Fates_Warning_in_Bratislava_%282017%29_%28cropped%29.jpg/960px-Fates_Warning_in_Bratislava_%282017%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 363,
+      "page": "https://en.wikipedia.org/wiki/Fates_Warning",
+      "file": "https://commons.wikimedia.org/wiki/File:Fates_Warning_in_Bratislava_(2017)_(cropped).jpg",
+      "credit": "PAG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "wasp": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/W.A.S.P._Rockharz_2015_07.jpg/960px-W.A.S.P._Rockharz_2015_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 406,
+      "page": "https://en.wikipedia.org/wiki/W.A.S.P._(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:W.A.S.P._Rockharz_2015_07.jpg",
+      "credit": "S. Bollmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "riot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Riot_V_-_Wacken_Open_Air_2018_00.jpg/960px-Riot_V_-_Wacken_Open_Air_2018_00.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Riot_V",
+      "file": "https://commons.wikimedia.org/wiki/File:Riot_V_-_Wacken_Open_Air_2018_00.jpg",
+      "credit": "Frank Schwichtenberg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "dream-theater": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dream_Theater-30_%2854625184939%29_%28cropped%29.jpg/960px-Dream_Theater-30_%2854625184939%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 360,
+      "page": "https://en.wikipedia.org/wiki/Dream_Theater",
+      "file": "https://commons.wikimedia.org/wiki/File:Dream_Theater-30_(54625184939)_(cropped).jpg",
+      "credit": "Dario De Marco",
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    "quiet-riot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Quiet_Riot_since_2026_collage.jpg/960px-Quiet_Riot_since_2026_collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 640,
+      "page": "https://en.wikipedia.org/wiki/Quiet_Riot",
+      "file": "https://commons.wikimedia.org/wiki/File:Quiet_Riot_since_2026_collage.jpg",
+      "credit": "Kitkattest123",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "twisted-sister": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Twisted_Sister_-_Wacken_Open_Air_2016-AL3864.jpg/960px-Twisted_Sister_-_Wacken_Open_Air_2016-AL3864.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 443,
+      "page": "https://en.wikipedia.org/wiki/Twisted_Sister",
+      "file": "https://commons.wikimedia.org/wiki/File:Twisted_Sister_-_Wacken_Open_Air_2016-AL3864.jpg",
+      "credit": "Andreas Lawen, Fotandi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "darkthrone": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Darkthrone_crop.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 766,
+      "height": 560,
+      "page": "https://en.wikipedia.org/wiki/Darkthrone",
+      "file": "https://commons.wikimedia.org/wiki/File:Darkthrone_crop.png",
+      "credit": "Dan A. Nachtnebel ( flickr profile)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "burzum": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Varg_Vikernes.jpg/960px-Varg_Vikernes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 426,
+      "page": "https://en.wikipedia.org/wiki/Burzum",
+      "file": "https://commons.wikimedia.org/wiki/File:Varg_Vikernes.jpg",
+      "credit": "Рустем Адагамов (Rustem Adagamov) ( drugoi )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "emperor": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Emperor_at_Midgardsblot_2024.jpg/960px-Emperor_at_Midgardsblot_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 426,
+      "page": "https://en.wikipedia.org/wiki/Emperor_(Norwegian_band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Emperor_at_Midgardsblot_2024.jpg",
+      "credit": "Birgit Fostervold",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "immortal": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Immortal_live_%40_Hole_in_the_Sky.jpg/960px-Immortal_live_%40_Hole_in_the_Sky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Immortal_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Immortal_live_@_Hole_in_the_Sky.jpg",
+      "credit": "Jarlehm",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "enslaved": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Enslaved_2026.jpg/960px-Enslaved_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Enslaved_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Enslaved_2026.jpg",
+      "credit": "Birgit Fostervold",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "satyricon": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Satyricon_%40_Elbriot_2018_01_%28cropped%29.jpg/960px-Satyricon_%40_Elbriot_2018_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 360,
+      "page": "https://en.wikipedia.org/wiki/Satyricon_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Satyricon_@_Elbriot_2018_01_(cropped).jpg",
+      "credit": "Frank Schwichtenberg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "rotting-christ": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Rotting_Christ_ToR_2024.jpg/960px-Rotting_Christ_ToR_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Rotting_Christ",
+      "file": "https://commons.wikimedia.org/wiki/File:Rotting_Christ_ToR_2024.jpg",
+      "credit": "Birgit Fostervold",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "blasphemy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2009-10-25blasphemy.JPG/960px-2009-10-25blasphemy.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 480,
+      "page": "https://en.wikipedia.org/wiki/Blasphemy_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:2009-10-25blasphemy.JPG",
+      "credit": "EfAston",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "dismember": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Matti_k%C3%A4rki_dismember_trastockfestivalen2005.jpg/960px-Matti_k%C3%A4rki_dismember_trastockfestivalen2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 504,
+      "page": "https://en.wikipedia.org/wiki/Dismember_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Matti_k%C3%A4rki_dismember_trastockfestivalen2005.jpg",
+      "credit": "Mattias Hedström",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "at-the-gates": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/At_The_Gates_-_Wacken_Open_Air_2022_03.jpg/960px-At_The_Gates_-_Wacken_Open_Air_2022_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 418,
+      "page": "https://en.wikipedia.org/wiki/At_the_Gates",
+      "file": "https://commons.wikimedia.org/wiki/File:At_The_Gates_-_Wacken_Open_Air_2022_03.jpg",
+      "credit": "Frank Schwichtenberg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "suffocation": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Suffocation_Rock_unter_den_Eichen_2018_06.jpg/960px-Suffocation_Rock_unter_den_Eichen_2018_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Suffocation_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Suffocation_Rock_unter_den_Eichen_2018_06.jpg",
+      "credit": "S. Bollmann",
+      "license": "Attribution",
+      "licenseUrl": null
+    },
+    "immolation": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Immolation_Metal_Frenzy_2019_06.jpg/960px-Immolation_Metal_Frenzy_2019_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Immolation_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Immolation_Metal_Frenzy_2019_06.jpg",
+      "credit": "S. Bollmann",
+      "license": "Attribution",
+      "licenseUrl": null
+    },
+    "incantation": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Incantation_Party.San_Metal_Open_Air_2019_02.jpg/960px-Incantation_Party.San_Metal_Open_Air_2019_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Incantation_(American_band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Incantation_Party.San_Metal_Open_Air_2019_02.jpg",
+      "credit": "S. Bollmann",
+      "license": "Attribution",
+      "licenseUrl": null
+    },
+    "grave": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Grave_Metal_Frenzy_2018_30.jpg/960px-Grave_Metal_Frenzy_2018_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Grave_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Grave_Metal_Frenzy_2018_30.jpg",
+      "credit": "S. Bollmann",
+      "license": "Attribution",
+      "licenseUrl": null
+    },
+    "in-flames": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/In_Flames_-_2017153171434_2017-06-02_Rock_am_Ring_-_Sven_-_1D_X_II_-_1069_-_AK8I7011.jpg/960px-In_Flames_-_2017153171434_2017-06-02_Rock_am_Ring_-_Sven_-_1D_X_II_-_1069_-_AK8I7011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/In_Flames",
+      "file": "https://commons.wikimedia.org/wiki/File:In_Flames_-_2017153171434_2017-06-02_Rock_am_Ring_-_Sven_-_1D_X_II_-_1069_-_AK8I7011.jpg",
+      "credit": "Sven Mandel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "dark-tranquillity": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Dark_Tranquillity_at_Le_Bikini%2C_2024-11-11_233110_%28cropped%29.jpg/960px-Dark_Tranquillity_at_Le_Bikini%2C_2024-11-11_233110_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 360,
+      "page": "https://en.wikipedia.org/wiki/Dark_Tranquillity",
+      "file": "https://commons.wikimedia.org/wiki/File:Dark_Tranquillity_at_Le_Bikini,_2024-11-11_233110_(cropped).jpg",
+      "credit": "Don-vip",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "asphyx": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/AsphyxBand.jpg/960px-AsphyxBand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Asphyx",
+      "file": "https://commons.wikimedia.org/wiki/File:AsphyxBand.jpg",
+      "credit": "Hervegirod at English Wikipedia",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "exhorder": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Exhorder_-_Turock_Open_Air_2018_-_Essen_-_054416440982_-_Leonhard_Kreissig_-_Canon_EOS_60D.jpg/960px-Exhorder_-_Turock_Open_Air_2018_-_Essen_-_054416440982_-_Leonhard_Kreissig_-_Canon_EOS_60D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Exhorder",
+      "file": "https://commons.wikimedia.org/wiki/File:Exhorder_-_Turock_Open_Air_2018_-_Essen_-_054416440982_-_Leonhard_Kreissig_-_Canon_EOS_60D.jpg",
+      "credit": "leokreissig.de for Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "machine-head": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Machine_Head_en_concert_%C3%A0_La_Rochelle_en_2018_%28cropped%29.jpg/960px-Machine_Head_en_concert_%C3%A0_La_Rochelle_en_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 414,
+      "page": "https://en.wikipedia.org/wiki/Machine_Head_(band)",
+      "file": "https://commons.wikimedia.org/wiki/File:Machine_Head_en_concert_%C3%A0_La_Rochelle_en_2018_(cropped).jpg",
+      "credit": "Tilly antoine",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "demolition-hammer": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Demolition_Hammer_Party.San_Metal_Open_Air_2017_09.jpg/960px-Demolition_Hammer_Party.San_Metal_Open_Air_2017_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 427,
+      "page": "https://en.wikipedia.org/wiki/Demolition_Hammer",
+      "file": "https://commons.wikimedia.org/wiki/File:Demolition_Hammer_Party.San_Metal_Open_Air_2017_09.jpg",
+      "credit": "S. Bollmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   },
   "releases": {
@@ -1133,6 +1503,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Band_of_Gypsys"
     },
+    "the-who-live-at-leeds": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/30/The_who_live_at_leeds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Live_at_Leeds"
+    },
     "uriah-heep-very-eavy-very-umble": {
       "src": "https://upload.wikimedia.org/wikipedia/en/2/25/VeryEavyVeryUmble.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
@@ -1168,6 +1544,12 @@
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Led_Zeppelin_III"
+    },
+    "david-bowie-the-man-who-sold-the-world": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/da/MWSTWUS2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_World_(album)"
     },
     "alice-cooper-love-it-to-death": {
       "src": "https://upload.wikimedia.org/wikipedia/en/7/77/Love_It_To_Death_%28Alice_Cooper_album_-_cover_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1829,6 +2211,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Killers_(Iron_Maiden_album)"
     },
+    "riot-fire-down-under": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/5/50/RiotFDUnder.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Fire_Down_Under"
+    },
     "rush-moving-pictures": {
       "src": "https://upload.wikimedia.org/wikipedia/en/4/4a/Moving_Pictures.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -1943,6 +2331,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Troops_of_Tomorrow"
     },
+    "witchfinder-general-death-penalty": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/4/49/Witchfinder_General.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Death_Penalty_(album)"
+    },
     "bad-brains-bad-brains": {
       "src": "https://upload.wikimedia.org/wikipedia/en/b/bc/Badbrainsbadbrains.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 208,
@@ -2021,6 +2415,12 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Screaming_for_Vengeance"
     },
+    "twisted-sister-under-the-blade": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/0/0b/TS_UnderBlade1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Under_the_Blade"
+    },
     "tank-power-of-the-hunter": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/5c/Powerofthehunter.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
@@ -2081,6 +2481,36 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Let's_Start_a_War"
     },
+    "witchfinder-general-friends-of-hell": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c9/Witchfinder_General_Friends_of_Hell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Friends_of_Hell"
+    },
+    "queensryche-queensryche": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/5/57/Queensryche_-_Queensryche_EP_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Queensr%C3%BFche_(EP)"
+    },
+    "savatage-sirens": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/d2/Savatage_Sirens_original_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 318,
+      "height": 318,
+      "page": "https://en.wikipedia.org/wiki/Sirens_(Savatage_album)"
+    },
+    "twisted-sister-you-cant-stop-rock-n-roll": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/7c/You_Can%27t_Stop_Rock_%27N%27_Roll.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 260,
+      "height": 253,
+      "page": "https://en.wikipedia.org/wiki/You_Can't_Stop_Rock_'n'_Roll"
+    },
+    "black-sabbath-live-evil": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/0/01/BlackSabbath-LiveEvil-Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 320,
+      "page": "https://en.wikipedia.org/wiki/Live_Evil_(Black_Sabbath_album)"
+    },
     "def-leppard-pyromania": {
       "src": "https://upload.wikimedia.org/wikipedia/en/a/a7/Def_Leppard_-_Pyromania.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -2092,6 +2522,12 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Subterranean_Jungle"
+    },
+    "quiet-riot-metal-health": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/7a/MetalHealthQuietRiot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Metal_Health"
     },
     "saxon-power-and-the-glory": {
       "src": "https://upload.wikimedia.org/wikipedia/en/a/a5/Power_%26_the_Glory_Saxon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -2231,6 +2667,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Victim_in_Pain"
     },
+    "saint-vitus-saint-vitus": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c3/Saint_Vitus_Debut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Saint_Vitus_(1984_album)"
+    },
     "van-halen-1984": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/5f/Van_Halen_-_1984.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 320,
@@ -2285,11 +2727,23 @@
       "height": 295,
       "page": "https://en.wikipedia.org/wiki/Apocalyptic_Raids"
     },
+    "trouble-psalm-9": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/b/bf/Trouble_-_Psalm_9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 250,
+      "height": 246,
+      "page": "https://en.wikipedia.org/wiki/Psalm_9_(album)"
+    },
     "venom-at-war-with-satan": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/50/Venomatwarwithsatan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
       "height": 302,
       "page": "https://en.wikipedia.org/wiki/At_War_with_Satan"
+    },
+    "twisted-sister-stay-hungry": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/60/Twister_Sister_-_Stay_Hungry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Stay_Hungry_(album)"
     },
     "slayer-haunting-the-chapel": {
       "src": "https://upload.wikimedia.org/wikipedia/en/0/08/Slayer-HauntingTheChapel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -2315,6 +2769,12 @@
       "height": 315,
       "page": "https://en.wikipedia.org/wiki/Ride_the_Lightning"
     },
+    "wasp-w-a-s-p": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/30/Wasp-first-album.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/W.A.S.P._(album)"
+    },
     "voivod-war-and-pain": {
       "src": "https://upload.wikimedia.org/wikipedia/en/7/79/Voivod_-_War_%26_Pain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
@@ -2332,6 +2792,12 @@
       "width": 317,
       "height": 317,
       "page": "https://en.wikipedia.org/wiki/Don't_Break_the_Oath"
+    },
+    "queensryche-the-warning": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/89/Queensryche_-_The_Warning_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Warning_(Queensr%C3%BFche_album)"
     },
     "ramones-too-tough-to-die": {
       "src": "https://upload.wikimedia.org/wikipedia/en/b/bb/Ramones_-_Too_Tough_to_Die_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -2387,6 +2853,30 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Fear_of_Tomorrow"
     },
+    "pentagram-relentless": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/de/Pentagram_st.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 312,
+      "page": "https://en.wikipedia.org/wiki/Relentless_(Pentagram_album)"
+    },
+    "saint-vitus-hallows-victim": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/cc/Vitus_hallow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Hallow's_Victim"
+    },
+    "trouble-the-skull": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/a/a3/Trouble_-_The_Skull.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Skull_(album)"
+    },
+    "wasp-the-last-command": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/7f/Lastcommand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Last_Command_(album)"
+    },
     "anthrax-armed-and-dangerous": {
       "src": "https://upload.wikimedia.org/wikipedia/en/f/f8/AnthraxArmedAndDangerous.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 313,
@@ -2440,6 +2930,12 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Infernal_Overkill"
+    },
+    "bathory-the-return": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/3d/The_Return_of_the_Darkness_and_Evil_coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 250,
+      "height": 250,
+      "page": "https://en.wikipedia.org/wiki/The_Return......"
     },
     "megadeth-killing-is-my-business-and-business-is-good": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/54/Combat_KIMB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -2495,6 +2991,12 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/To_Mega_Therion_(album)"
     },
+    "fates-warning-the-spectre-within": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/b/b0/The_spectre_within_%28Fates_Warning_album_-_cover_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Spectre_Within"
+    },
     "iron-maiden-live-after-death": {
       "src": "https://upload.wikimedia.org/wikipedia/en/c/c9/Iron_Maiden_-_Live_After_Death.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -2543,6 +3045,18 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Cause_for_Alarm_(album)"
     },
+    "saint-vitus-born-too-late": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/d6/Saint_Vitus_-_Born_Too_Late.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Born_Too_Late"
+    },
+    "queensryche-rage-for-order": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/1/1a/Queensryche_-_Rage_for_Order_cover_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Rage_for_Order"
+    },
     "whiplash-power-and-pain": {
       "src": "https://upload.wikimedia.org/wikipedia/en/a/af/Whiplash_power.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 301,
@@ -2573,6 +3087,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Fatal_Portrait"
     },
+    "voivod-rrroooaaarrr": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/e/e0/Voivod%27s_2nd_Album.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Rrr%C3%B6%C3%B6%C3%B6aaarrr"
+    },
     "van-halen-5150": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/12/VanHalen_5150_fcover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -2602,6 +3122,12 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Who_Made_Who"
+    },
+    "candlemass-epicus-doomicus-metallicus": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/76/Candlemass-album-epicus-doomicus-metalicus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 315,
+      "page": "https://en.wikipedia.org/wiki/Epicus_Doomicus_Metallicus"
     },
     "tankard-zombie-attack": {
       "src": "https://upload.wikimedia.org/wikipedia/en/e/e6/Zombie_Attack.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -2675,6 +3201,12 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Pleasure_to_Kill"
     },
+    "fates-warning-awaken-the-guardian": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/9/98/Awaken_the_guardian.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Awaken_the_Guardian"
+    },
     "sepultura-morbid-visions": {
       "src": "https://upload.wikimedia.org/wikipedia/en/c/cd/Morbid_visions.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
@@ -2692,6 +3224,24 @@
       "width": 300,
       "height": 297,
       "page": "https://en.wikipedia.org/wiki/I_Against_I"
+    },
+    "pentagram-day-of-reckoning": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/f7/Pentagram_Day_of_Reckoning.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 320,
+      "page": "https://en.wikipedia.org/wiki/Day_of_Reckoning_(Pentagram_album)"
+    },
+    "trouble-run-to-the-light": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/d0/Trouble_-_Run_To_The_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Run_to_the_Light"
+    },
+    "motorhead-rock-n-roll": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/a/ad/Mot%C3%B6rhead_-_Rock_n_Roll_%281987%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 250,
+      "height": 250,
+      "page": "https://en.wikipedia.org/wiki/Rock_'n'_Roll_(Mot%C3%B6rhead_album)"
     },
     "helloween-keeper-of-the-seven-keys-part-i": {
       "src": "https://upload.wikimedia.org/wikipedia/en/8/8b/Keeper_of_the_Seven_Keys_Part_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -2825,6 +3375,12 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/The_%245.98_E.P._%E2%80%93_Garage_Days_Re-Revisited"
     },
+    "savatage-hall-of-the-mountain-king": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/8e/SavatageMountainKing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Hall_of_the_Mountain_King_(album)"
+    },
     "ramones-halfway-to-sanity": {
       "src": "https://upload.wikimedia.org/wikipedia/en/b/be/Ramones_-_Halfway_to_Sanity_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 317,
@@ -2873,6 +3429,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Calm_Before_the_Storm_(Venom_album)"
     },
+    "candlemass-nightfall": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/5/5e/CandlemassNightfall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 315,
+      "page": "https://en.wikipedia.org/wiki/Nightfall_(Candlemass_album)"
+    },
     "sodom-persecution-mania": {
       "src": "https://upload.wikimedia.org/wikipedia/en/2/2e/SodomPersecutionmania.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
@@ -2890,6 +3452,12 @@
       "width": 318,
       "height": 312,
       "page": "https://en.wikipedia.org/wiki/I'm_the_Man_(EP)"
+    },
+    "sadus-illusions": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/4/4d/Sadus-Illusions.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Illusions_(Sadus_album)"
     },
     "sabbat-history-of-a-time-to-come": {
       "src": "https://upload.wikimedia.org/wikipedia/en/f/f6/Shoat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -2909,6 +3477,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/So_Far,_So_Good..._So_What!"
     },
+    "riot-thundersteel": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/64/Thundersteel_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 230,
+      "height": 230,
+      "page": "https://en.wikipedia.org/wiki/Thundersteel"
+    },
     "iron-maiden-seventh-son-of-a-seventh-son": {
       "src": "https://upload.wikimedia.org/wikipedia/en/c/c0/Iron_Maiden_-_Seventh_Son_Of_A_Seventh_Son.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -2920,6 +3494,12 @@
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Power_Metal_(album)"
+    },
+    "queensryche-operation-mindcrime": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/f7/Queensryche_-_Operation_Mindcrime_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Operation:_Mindcrime"
     },
     "testament-the-new-order": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/5d/The_New_Order.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3059,11 +3639,23 @@
       "height": 298,
       "page": "https://en.wikipedia.org/wiki/Blood_Fire_Death"
     },
-    "obituary-slowly-we-rot": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/f/fd/Slowly_We_Rot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "candlemass-ancient-dreams": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c4/CandlemassAncientdreams.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 315,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Ancient_Dreams"
+    },
+    "candlemass-tales-of-creation": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/b/b9/Candlemass_talesofcreation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Tales_of_Creation"
+    },
+    "evildead-annihilation-of-civilization": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/a/ae/Annihilation_of_Civilization.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
       "height": 300,
-      "page": "https://en.wikipedia.org/wiki/Slowly_We_Rot"
+      "page": "https://en.wikipedia.org/wiki/Annihilation_of_Civilization"
     },
     "dark-angel-leave-scars": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/5e/Leavescars.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3082,6 +3674,12 @@
       "width": 322,
       "height": 309,
       "page": "https://en.wikipedia.org/wiki/Blessing_in_Disguise_(Metal_Church_album)"
+    },
+    "wasp-the-headless-children": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Headless_Children_%28W.A.S.P._album_-_cover_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Headless_Children"
     },
     "sepultura-beneath-the-remains": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/51/Sepultura_-_Beneath_the_Remains.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3131,6 +3729,12 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Agent_Orange_(album)"
     },
+    "obituary-slowly-we-rot": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/fd/Slowly_We_Rot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Slowly_We_Rot"
+    },
     "kreator-extreme-aggression": {
       "src": "https://upload.wikimedia.org/wikipedia/en/c/c7/Extreme_Aggression.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -3148,6 +3752,12 @@
       "width": 313,
       "height": 319,
       "page": "https://en.wikipedia.org/wiki/Rotting_(EP)"
+    },
+    "fates-warning-perfect-symmetry": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/b/bc/Perfect_symmetry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Perfect_Symmetry_(Fates_Warning_album)"
     },
     "testament-practice-what-you-preach": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/1a/Testament_-_Practice_What_You_Preach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3214,6 +3824,36 @@
       "width": 280,
       "height": 280,
       "page": "https://en.wikipedia.org/wiki/World_Downfall"
+    },
+    "savatage-gutter-ballet": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/b/bc/Gutterballlet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Gutter_Ballet"
+    },
+    "saint-vitus-v": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/8d/Saint_Vitus_-_V.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/V_(Saint_Vitus_album)"
+    },
+    "trouble-trouble": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/db/Trouble_-_Trouble.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 280,
+      "height": 280,
+      "page": "https://en.wikipedia.org/wiki/Trouble_(Trouble_album)"
+    },
+    "demolition-hammer-tortured-existence": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/e/e0/Tortured_Existence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Tortured_Existence"
+    },
+    "sadus-swallowed-in-black": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/b/b9/Sadus-sib.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 315,
+      "page": "https://en.wikipedia.org/wiki/Swallowed_in_Black"
     },
     "death-spiritual-healing": {
       "src": "https://upload.wikimedia.org/wikipedia/en/0/06/Spiritual_Healing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3293,6 +3933,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Harmony_Corruption"
     },
+    "queensryche-empire": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c2/Queensryche_-_Empire_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Empire_(Queensr%C3%BFche_album)"
+    },
     "annihilator-never-neverland": {
       "src": "https://upload.wikimedia.org/wikipedia/en/0/06/Never%2C_Neverland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -3359,11 +4005,23 @@
       "height": 314,
       "page": "https://en.wikipedia.org/wiki/Souls_of_Black"
     },
+    "exhorder-slaughter-in-the-vatican": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/2/2d/Exhorder_-_Slaughter_in_the_Vatican.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Slaughter_in_the_Vatican"
+    },
     "kreator-coma-of-souls": {
       "src": "https://upload.wikimedia.org/wikipedia/en/2/2b/Kreator-coma_of_souls.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Coma_of_Souls"
+    },
+    "darkthrone-soulside-journey": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/d7/Darkthrone_-_Soulside_Journey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Soulside_Journey"
     },
     "motorhead-1916": {
       "src": "https://upload.wikimedia.org/wikipedia/en/d/df/Mot%C3%B6rhead_-_1916_%281991%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3382,6 +4040,18 @@
       "width": 319,
       "height": 313,
       "page": "https://en.wikipedia.org/wiki/Time_Does_Not_Heal"
+    },
+    "paradise-lost-gothic": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/3d/Paraside_Lost_-_Gothic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Gothic_(Paradise_Lost_album)"
+    },
+    "asphyx-the-rack": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/a/a9/Aspyhx_-_The_Rack.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/The_Rack_(album)"
     },
     "sepultura-arise": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/15/Sepultura_-_Arise_1991.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3407,6 +4077,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Blessed_Are_the_Sick"
     },
+    "dismember-like-an-ever-flowing-stream": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/78/DismemberLikeanEverFlowingStream.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Like_an_Ever_Flowing_Stream"
+    },
     "van-halen-for-unlawful-carnal-knowledge": {
       "src": "https://upload.wikimedia.org/wikipedia/en/7/71/Van_Halen_-_For_Unlawful_Carnal_Knowledge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -3419,6 +4095,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Butchered_at_Birth"
     },
+    "grave-into-the-grave": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/8b/IntoTheGraveAlbumCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 307,
+      "page": "https://en.wikipedia.org/wiki/Into_the_Grave"
+    },
     "metallica-metallica": {
       "src": "https://upload.wikimedia.org/wikipedia/en/2/2c/Metallica_-_Metallica_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -3430,6 +4112,12 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Mental_Vortex"
+    },
+    "immolation-dawn-of-possession": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/38/Immolationdawnofpossession.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 314,
+      "page": "https://en.wikipedia.org/wiki/Dawn_of_Possession"
     },
     "atheist-unquestionable-presence": {
       "src": "https://upload.wikimedia.org/wikipedia/en/7/7d/Unquestionablepresence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3448,6 +4136,18 @@
       "width": 316,
       "height": 315,
       "page": "https://en.wikipedia.org/wiki/No_More_Tears"
+    },
+    "savatage-streets-a-rock-opera": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/81/StreetsARockOpera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Streets:_A_Rock_Opera"
+    },
+    "suffocation-effigy-of-the-forgotten": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/1/11/EffigyoftheForgotten.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 304,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Effigy_of_the_Forgotten"
     },
     "death-human": {
       "src": "https://upload.wikimedia.org/wikipedia/en/a/a9/Human_Album.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3485,17 +4185,53 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Clandestine_(album)"
     },
+    "cathedral-forest-of-equilibrium": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/2/27/CathedralForestOfEquilibrium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Forest_of_Equilibrium"
+    },
+    "exhorder-the-law": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/fd/Exhorder_-_The_Law.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 315,
+      "height": 315,
+      "page": "https://en.wikipedia.org/wiki/The_Law_(Exhorder_album)"
+    },
+    "demolition-hammer-epidemic-of-violence": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c6/EpidemicOfViolence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 320,
+      "page": "https://en.wikipedia.org/wiki/Epidemic_of_Violence"
+    },
     "pantera-vulgar-display-of-power": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/12/PanteraVulgarDisplayofPower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Vulgar_Display_of_Power"
     },
+    "darkthrone-a-blaze-in-the-northern-sky": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/d3/Darkthrone_-_A_Blaze_in_the_Northern_Sky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 317,
+      "page": "https://en.wikipedia.org/wiki/A_Blaze_in_the_Northern_Sky"
+    },
+    "burzum-burzum": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/83/Burzum-1992-Burzum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Burzum_(album)"
+    },
     "obituary-the-end-complete": {
       "src": "https://upload.wikimedia.org/wikipedia/en/d/d1/The_End_Complete_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/The_End_Complete"
+    },
+    "incantation-onward-to-golgotha": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/5/53/Incantation_onward.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Onward_to_Golgotha"
     },
     "iron-maiden-fear-of-the-dark": {
       "src": "https://upload.wikimedia.org/wikipedia/en/e/eb/Iron_Maiden_-_Fear_Of_The_Dark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3515,11 +4251,29 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Utopia_Banished"
     },
+    "my-dying-bride-as-the-flower-withers": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/7d/As_the_Flower_Withers_Album_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/As_the_Flower_Withers"
+    },
+    "wasp-the-crimson-idol": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/75/Waspcrimsonidol.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 288,
+      "height": 286,
+      "page": "https://en.wikipedia.org/wiki/The_Crimson_Idol"
+    },
     "deicide-legion": {
       "src": "https://upload.wikimedia.org/wikipedia/en/e/e9/Deicidelegion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Legion_(Deicide_album)"
+    },
+    "trouble-manic-frustration": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/ca/Trouble_-_Manic_Frustration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 320,
+      "page": "https://en.wikipedia.org/wiki/Manic_Frustration"
     },
     "black-sabbath-dehumanizer": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/12/Black-sabbath-dehumanizer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3527,11 +4281,35 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Dehumanizer"
     },
+    "kyuss-blues-for-the-red-sun": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/e/e3/KyussBluesfortheRedSun.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 311,
+      "page": "https://en.wikipedia.org/wiki/Blues_for_the_Red_Sun"
+    },
+    "dream-theater-images-and-words": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dream_Theater_-_Images_and_Words.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Images_and_Words"
+    },
+    "immortal-diabolical-fullmoon-mysticism": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/6f/DiabolicalFullmoonMysticism.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Diabolical_Fullmoon_Mysticism"
+    },
     "megadeth-countdown-to-extinction": {
       "src": "https://upload.wikimedia.org/wikipedia/en/0/00/Countdown_album_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Countdown_to_Extinction"
+    },
+    "at-the-gates-the-red-in-the-sky-is-ours": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/60/AtTheGates_TheRedInTheSkyIsOurs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Red_in_the_Sky_Is_Ours"
     },
     "sodom-tapping-the-vein": {
       "src": "https://upload.wikimedia.org/wikipedia/en/2/2f/Tapping_the_Vein_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3569,11 +4347,35 @@
       "height": 313,
       "page": "https://en.wikipedia.org/wiki/Renewal_(Kreator_album)"
     },
+    "sleep-sleeps-holy-mountain": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/62/Sleep%27s_Holy_Mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 301,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Sleep's_Holy_Mountain"
+    },
+    "bolt-thrower-the-ivth-crusade": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/5/5a/The_IVth_Crusade_%28Bolt_Thrower_album_cover%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 317,
+      "page": "https://en.wikipedia.org/wiki/The_IVth_Crusade"
+    },
+    "darkthrone-under-a-funeral-moon": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/db/Darkthrone_-_Under_a_Funeral_Moon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 317,
+      "page": "https://en.wikipedia.org/wiki/Under_a_Funeral_Moon"
+    },
     "overkill-i-hear-black": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/11/Hearblack.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
       "height": 314,
       "page": "https://en.wikipedia.org/wiki/I_Hear_Black"
+    },
+    "cathedral-the-ethereal-mirror": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/d5/CathedralEtherealMirror.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/The_Ethereal_Mirror"
     },
     "anthrax-sound-of-white-noise": {
       "src": "https://upload.wikimedia.org/wikipedia/en/c/c4/AnthraxSoundOfWhiteNoise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3593,11 +4395,35 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Individual_Thought_Patterns"
     },
+    "mayhem-live-in-leipzig": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/4/49/Live_in_Leipzig_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Live_in_Leipzig"
+    },
+    "type-o-negative-bloody-kisses": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/f7/Bloodykiss.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Bloody_Kisses"
+    },
+    "burzum-det-som-engang-var": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/8f/Burzum_-_1993_-_Det_Som_Engang_Var.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Det_som_engang_var"
+    },
     "entombed-wolverine-blues": {
       "src": "https://upload.wikimedia.org/wikipedia/en/9/9e/Wolverine_Blues_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Wolverine_Blues"
+    },
+    "paradise-lost-icon": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/0/0f/Paradise_Lost_-_Icon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 314,
+      "page": "https://en.wikipedia.org/wiki/Icon_(Paradise_Lost_album)"
     },
     "motorhead-bastards": {
       "src": "https://upload.wikimedia.org/wikipedia/en/f/fc/Mot%C3%B6rhead_-_Bastards_%281993%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3611,11 +4437,53 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Chaos_A.D."
     },
+    "my-dying-bride-turn-loose-the-swans": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/2/2d/Turn_Loose_the_Swans_Album_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Turn_Loose_the_Swans"
+    },
     "carcass-heartwork": {
       "src": "https://upload.wikimedia.org/wikipedia/en/6/65/Carcass_Heartwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Heartwork"
+    },
+    "satyricon-dark-medieval-times": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/4/41/Satyricon_darkmedievaltimes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Dark_Medieval_Times"
+    },
+    "immortal-pure-holocaust": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/db/Pure_Holocaust.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Pure_Holocaust"
+    },
+    "rotting-christ-thy-mighty-contract": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/0/06/Thymighty2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 304,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Thy_Mighty_Contract"
+    },
+    "darkthrone-transilvanian-hunger": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/6e/Darkthrone_-_Transilvanian_Hunger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 317,
+      "page": "https://en.wikipedia.org/wiki/Transilvanian_Hunger"
+    },
+    "emperor-in-the-nightside-eclipse": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/6a/Inthenightsideclipseemperor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 315,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/In_the_Nightside_Eclipse"
+    },
+    "enslaved-vikingligr-veldi": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/1/1c/Enslaved_%E2%80%93_Vikingligr_Veldi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Vikingligr_Veldi"
     },
     "motley-crue-motley-crue": {
       "src": "https://upload.wikimedia.org/wikipedia/en/0/0a/M%C3%B6tley_Cr%C3%BCe_album_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3628,6 +4496,12 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Far_Beyond_Driven"
+    },
+    "burzum-hvis-lyset-tar-oss": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Hvis_lyset_tar_oss%2C_1994.jpg/330px-Hvis_lyset_tar_oss%2C_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 300,
+      "height": 278,
+      "page": "https://en.wikipedia.org/wiki/Hvis_lyset_tar_oss"
     },
     "cannibal-corpse-the-bleeding": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/55/The_bleeding-alt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3647,6 +4521,36 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/De_Mysteriis_Dom_Sathanas"
     },
+    "kyuss-welcome-to-sky-valley": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/9/91/Kyuss_Welcome_to_Sky_Valley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Welcome_to_Sky_Valley"
+    },
+    "at-the-gates-terminal-spirit-disease": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/e/e9/Terminal-spirit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Terminal_Spirit_Disease"
+    },
+    "enslaved-frost": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/e/ed/Enslaved_frost.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Frost_(album)"
+    },
+    "machine-head-burn-my-eyes": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/5/51/Machine_Head_-_Burn_My_Eyes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Burn_My_Eyes"
+    },
+    "obituary-world-demise": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/7f/Worlddemise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/World_Demise"
+    },
     "slayer-divine-intervention": {
       "src": "https://upload.wikimedia.org/wikipedia/en/2/24/Slayer-DivineIntervention.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -3664,6 +4568,12 @@
       "width": 316,
       "height": 314,
       "page": "https://en.wikipedia.org/wiki/Low_(Testament_album)"
+    },
+    "dream-theater-awake": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/65/Dream_Theater_-_Awake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Awake_(Dream_Theater_album)"
     },
     "megadeth-youthanasia": {
       "src": "https://upload.wikimedia.org/wikipedia/en/2/24/Megadeth-Youthanasia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3683,11 +4593,47 @@
       "height": 314,
       "page": "https://en.wikipedia.org/wiki/Symbolic_(Death_album)"
     },
+    "deicide-once-upon-the-cross": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/b/b4/Once_upon_the_cross.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 320,
+      "page": "https://en.wikipedia.org/wiki/Once_upon_the_Cross"
+    },
+    "morbid-angel-domination": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/f6/Morbid_Angel_-_Domination.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Domination_(Morbid_Angel_album)"
+    },
+    "immortal-battles-in-the-north": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c8/Battles_In_The_North.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Battles_in_the_North"
+    },
+    "suffocation-pierced-from-within": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/7f/PiercedFromWithin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 297,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Pierced_from_Within"
+    },
+    "paradise-lost-draconian-times": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/3b/Paradise_Lost_Draconian_Times.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Draconian_Times"
+    },
     "ramones-adios-amigos": {
       "src": "https://upload.wikimedia.org/wikipedia/en/e/e6/Ramones_-_Adios_Amigos_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Adios_Amigos_(Ramones_album)"
+    },
+    "kreator-cause-for-conflict": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/0/06/Kreator-Cause_for_Conflict.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 315,
+      "page": "https://en.wikipedia.org/wiki/Cause_for_Conflict"
     },
     "ac-dc-ballbreaker": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/52/Ballbreaker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3707,11 +4653,41 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Stomp_442"
     },
+    "at-the-gates-slaughter-of-the-soul": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c0/Slaughter_of_the_Soul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Slaughter_of_the_Soul"
+    },
+    "dark-tranquillity-the-gallery": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/5/55/The_Gallery_album_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Gallery_(album)"
+    },
+    "burzum-filosofem": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Filosofem.jpg/330px-Filosofem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Filosofem"
+    },
     "sepultura-roots": {
       "src": "https://upload.wikimedia.org/wikipedia/en/c/cf/Sepultura_-_Roots.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Roots_(Sepultura_album)"
+    },
+    "in-flames-the-jester-race": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/39/In_Flames-The_Jester_Race.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Jester_Race"
+    },
+    "satyricon-nemesis-divina": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/8e/Nemesis_divina_-_satyricon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Nemesis_Divina"
     },
     "the-exploited-beat-the-bastards": {
       "src": "https://upload.wikimedia.org/wikipedia/en/8/89/Exploited_-_Beat_the_Bastards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3736,6 +4712,12 @@
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Load_(album)"
+    },
+    "type-o-negative-october-rust": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/78/Octoberrust.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/October_Rust"
     }
   }
 }
