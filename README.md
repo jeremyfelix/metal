@@ -141,7 +141,7 @@ node scripts/fetch-apple-links.mjs --missing  # keep existing links, only look u
 node scripts/fetch-apple-songs.mjs            # song links (run generate-data.mjs first); takes --missing too
 ```
 
-Each script keeps the other's map. Both accept `--report path` and the `APPLE_CACHE_DIR` variable; the request code they share is in `scripts/apple-client.mjs`. Check the song script's output: it prints the Apple track chosen for each song.
+Each script keeps the other's map. Both accept `--report path` and the `APPLE_CACHE_DIR` variable; the request code they share is in `scripts/apple-client.mjs`. Check the song script's output: it prints the Apple track chosen for each song. If Apple's API does not list a song, add its URL under `songs` in `scripts/apple-overrides.json`.
 
 ### `playlists.json` (optional)
 

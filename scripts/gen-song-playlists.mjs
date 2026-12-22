@@ -12,6 +12,7 @@ export const songPlaylists = [
     ["Fireball", "deep-purple-fireball", "Ian Paice plays it with a second kick drum, reportedly borrowed from Keith Moon's kit, and the band hangs on for dear life."],
     ["Children of the Grave", "black-sabbath-master-of-reality", "Iommi tunes down and gallops anyway. Half of heavy metal's right-hand technique is in here."],
     ["Breadfan", "budgie-never-turn-your-back-on-a-friend", "A frantic, circling riff from a Welsh trio in 1973. Metallica covered it and hardly had to change a thing."],
+    ["Shylock", { artist: "Buffalo", album: "Volcanic Rock", date: "1973-08" }, "Sydney's answer to Sabbath, with a fast, crunchy riff that gets to 'Symptom of the Universe' territory two years early."],
     ["Stone Cold Crazy", { artist: "Queen", album: "Sheer Heart Attack", date: "1974-11-08" }, "Yes, Queen. Two minutes of clipped, breathless riffing in 1974, and Metallica later won a Grammy with it."],
     ["Symptom of the Universe", "black-sabbath-sabotage", "Chug, chug, stab. If you had to name one riff as thrash's grandfather, start the argument here."],
     ["Achilles Last Stand", "led-zeppelin-presence", "Ten minutes at a flat gallop, with Bonham kicking holes in the floor. Zeppelin's most metal moment by a distance."],

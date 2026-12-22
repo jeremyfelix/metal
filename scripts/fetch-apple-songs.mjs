@@ -15,6 +15,7 @@ const songs = new Map(readJson("data/playlists.json").filter((p) => p.kind === "
 const linksFile = path.join(root, "data/links.json");
 const links = fs.existsSync(linksFile) ? readJson("data/links.json") : {};
 const previous = links.songs ?? {};
+const fixed = readJson("scripts/apple-overrides.json").songs ?? {}; // hand-checked URLs for songs Apple's API does not list
 const reportArg = process.argv.indexOf("--report");
 const reportPath = reportArg > 0 ? process.argv[reportArg + 1] : null;
 const onlyMissing = process.argv.includes("--missing");
@@ -54,6 +55,7 @@ const length = (ms) => `${Math.floor(ms / 60000)}:${String(Math.floor(ms / 1000)
 const out = {}, report = [];
 for (const [id, s] of songs) {
   const ours = `${s.artist} - ${s.song} (${s.album}, ${s.year})`;
+  if (fixed[id]) { out[id] = fixed[id]; console.log(`${ours} => ${out[id]} [override]`); continue; }
   if (onlyMissing && previous[id]) { out[id] = previous[id]; continue; }
   const { hit, via } = await match(s);
   const entry = { id, ours, via, previous: previous[id] ?? null };
