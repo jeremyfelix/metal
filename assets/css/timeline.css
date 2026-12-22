@@ -9,7 +9,7 @@
 .tl-head { flex: none; border-bottom: 2px solid var(--line-2); background: var(--surface); }
 .tl-body { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; scrollbar-width: thin; }
 .tl-svg { display: block; touch-action: pan-y; max-width: none; }
-.tl-empty { position: absolute; inset: 160px 0 auto; text-align: center; color: var(--ink-2); padding: 24px; }
+.tl-empty { position: absolute; inset: 240px 0 auto; text-align: center; color: var(--ink-2); padding: 24px; }
 
 .head-bg { fill: var(--surface); }
 .gutter-bg { fill: var(--bg); }
@@ -89,6 +89,12 @@
 .ev:hover .ev-shape, .ev.is-selected .ev-shape { stroke: var(--ink); stroke-width: 2; }
 .ev.c-release:hover .ev-shape, .ev.c-release.is-selected .ev-shape { stroke: var(--ink); }
 .ev.is-selected .ev-shape { stroke: var(--accent); stroke-width: 2.6; }
+/* count badge for key events that do not fit */
+.badge-shape { fill: var(--surface-2); stroke: var(--ink); stroke-width: 1.5; }
+.badge-count { font: 700 11px var(--font-mono); fill: var(--ink); text-anchor: middle; pointer-events: none; }
+.ev-badge:hover .badge-shape { fill: var(--bg); stroke-width: 2.2; }
+.ev-badge.is-selected .badge-shape { stroke: var(--accent); stroke-width: 2.6; }
+.ev-badge.is-match .badge-shape { stroke: var(--focus); stroke-width: 3; }
 .ev-tick .tick-shape { fill: var(--c); }
 .ev-tick:hover .tick-shape, .ev-tick.is-selected .tick-shape { fill: var(--ink); }
 .ev-tick.is-selected .tick-shape { fill: var(--accent); }

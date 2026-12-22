@@ -19,15 +19,17 @@ const el = (tag, attrs, parent) => {
 // Geometry
 const ERA_H = 20, AXIS_TOP = 22, AXIS_BOT = 46;
 // Events track: one band per importance level. Crowded bands spill into extra sub-rows; once those are
-// full, lower-importance events are hidden until you zoom in (see packEvents()). Capped, never unbounded.
+// full, lower-importance events are hidden until you zoom in, and key events merge into count badges
+// (see packEvents()). Capped, never unbounded.
 const EV_LAYOUT = {
   // w = world events (outside music), kept on their own row above the music events
-  wide: { head: 206, rows: { w: [64, 81], 3: [105], 2: [127, 142, 157], 1: [178, 192] } },
-  narrow: { head: 164, rows: { w: [64], 3: [86], 2: [108, 123], 1: [145] } },
+  wide: { head: 225, rows: { w: [64, 81], 3: [105, 124], 2: [146, 161, 176], 1: [197, 211] } },
+  narrow: { head: 183, rows: { w: [64], 3: [86, 105], 2: [127, 142], 1: [164] } },
 };
 let HEAD_H = EV_LAYOUT.wide.head;
 let EV_ROW_Y = EV_LAYOUT.wide.rows;
 const EV_R = { 3: 8, 2: 6, 1: 4.4 };
+const BADGE_R = 9;
 const GROUP_H = 30, SUM_H = 30, LANE_H = 36, TOP_PAD = 4, BOTTOM_PAD = 20;
 const MIN_SPAN = 100 * DAY;
 
@@ -80,6 +82,10 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
   let navRows = [];
   let rowsForLabels = []; // arrays of marker nodes per label row
   let evNodes = [];
+  const badges = new Map(); // first member's key -> count badge standing in for colliding key events
+  let badgeList = [];       // badges currently in use
+  let homeGroup = null;     // genre group the page opened on (keeps the Tab stop there across rebuilds)
+  let focusAfterZoom = null; // event to focus once a keyboard-activated badge has split
   let rafId = 0, anim = 0;
   let roving = null;
   let suppressClick = false;
@@ -141,7 +147,7 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     measureEnv();
     // clear previous
     nodes = []; byKey.clear(); groupY = new Map(); lanes = []; rowsForLabels = []; navRows = []; roving = null;
-    evG.replaceChildren(); evLabelG.replaceChildren();
+    evG.replaceChildren(); evLabelG.replaceChildren(); badges.clear(); badgeList = [];
 
     // --- events track nodes
     evNodes = [];
@@ -155,7 +161,8 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
       addByKey(it.key, n);
     }
     for (const i of ['w', 3, 2, 1]) rowsForLabels.push({ nodes: evRows[i], y: EV_ROW_Y[i][0], kind: 'event' });
-    navRows.push({ nodes: evNodes.slice(), isEvents: true });
+    // the events row is read live: members of a badge are represented by the badge
+    navRows.push({ isEvents: true, get nodes() { return [...evNodes.filter((n) => !n.ph), ...badgeList].sort((a, b) => a.t - b.t); } });
     const rw = EV_ROW_Y.w, r2 = EV_ROW_Y[2], r1 = EV_ROW_Y[1];
     const sepW = (rw[rw.length - 1] + EV_ROW_Y[3][0]) / 2;
     evRowLines.setAttribute('d', `M${G} ${sepW}H${W}M${G} ${(EV_ROW_Y[3][0] + r2[0]) / 2}H${W}M${G} ${(r2[r2.length - 1] + r1[0]) / 2}H${W}`);
@@ -181,7 +188,8 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
       if (st.hg.has(gid)) continue;
       const arts = model.laneArtists.filter((a) => a.genre === gid && a.releases.some(layoutPass));
       if (!arts.length) continue;
-      arts.sort((a, b) => a.releases[0].t - b.releases[0].t || a.name.localeCompare(b.name)); // by first release
+      const laneT = (a) => (Number.isFinite(a.laneT) ? a.laneT : a.releases[0].t);
+      arts.sort((a, b) => laneT(a) - laneT(b) || a.name.localeCompare(b.name)); // by first release, or laneFrom
       const gm = genreMeta(gid);
       const gcls = genreClass(gid);
       const collapsed = st.cg.has(gid);
@@ -213,8 +221,8 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     empty.hidden = laneCount > 0;
     body.scrollTop = scrollTop;
 
-    // roving tabindex: first lane marker (or the events track)
-    const firstNode = (navRows[1] && navRows[1].nodes[0]) || navRows[0].nodes[0];
+    // roving tabindex: the group the page opened on, else the first lane marker (or the events track)
+    const firstNode = nodes.find((n) => n.isGroup && n.gid === homeGroup) || (navRows[1] && navRows[1].nodes[0]) || navRows[0].nodes[0];
     if (firstNode) setRoving(firstNode);
     refresh();
     buildPath();
@@ -391,7 +399,7 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
       n.el.classList.toggle('is-selected', !!sel);
     }
   }
-  function setSelected(key) { selectedKey = key; applySelected(); }
+  function setSelected(key) { selectedKey = key; applySelected(); schedule(); }
 
   // ---------- rendering ----------
   function schedule() { if (!rafId) rafId = requestAnimationFrame(render); }
@@ -448,31 +456,118 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     layoutLabels(ppy, xmax);
     renderGrid(X, ppy);
     renderPath();
+    if (focusAfterZoom && !anim) {
+      const n = focusAfterZoom, heir = n.cluster || n;
+      focusAfterZoom = null;
+      setRoving(heir); heir.el.focus({ preventScroll: true });
+    }
   }
 
   /**
    * Greedy sub-row packing for the events track: nodes are in time order, so each one goes into the
-   * first sub-row of its importance band that has room (otherwise the least crowded one).
+   * first sub-row of its band that has room. When none has, a key event is merged with its neighbor into
+   * a count badge (nothing key ever disappears); lesser events wait for more zoom. Everything that passes
+   * the filters is packed, on screen or not, so the result does not change while panning.
    */
   function packEvents(X) {
+    const groups = [];
     for (const rk of ['w', 3, 2, 1]) {
       const rows = EV_ROW_Y[rk];
-      const last = rows.map(() => -1e9), lastR = rows.map(() => 0);
+      const slots = rows.map(() => null); // last thing placed in each sub-row: {x, r, items}
       for (const n of evNodes) {
-        if (n.rk !== rk || n.hidden || !n.vis) continue;
-        let j = last.findIndex((l, k) => n.x - l >= n.r + lastR[k] + 2);
-        let ph = false;
-        if (j < 0) { // no free sub-row: key music events always stay (overlap), the rest wait for more zoom
-          if (rk === 3) j = last.indexOf(Math.min(...last)); else { ph = true; j = 0; }
-        }
-        if (!ph) { last[j] = n.x; lastR[j] = n.r; }
-        if (ph !== !!n.ph) { n.ph = ph; setDisp(n); if (ph) setLabel(n, false); }
-        if (ph) continue;
-        n.sub = j;
-        const y = rows[j];
-        if (n.y !== y) { n.y = y; n.el.setAttribute('transform', `translate(${n.x.toFixed(1)} ${y})`); n.label.setAttribute('y', y + 4); }
+        if (n.rk !== rk) continue;
+        n.cluster = null;
+        if (n.hidden) { setPacked(n, false); continue; }
+        let j = slots.findIndex((s) => !s || n.x - s.x >= n.r + s.r + 2);
+        if (j >= 0) {
+          slots[j] = { x: n.x, r: n.r, items: [n], sub: j };
+          if (rk === 3) groups.push(slots[j]);
+          setPacked(n, false); moveEvent(n, j, rows[j]);
+        } else if (rk === 3) {
+          // join a badge if one is in the way, else the nearest glyph
+          const s = slots.reduce((best, c) => (((c.items.length > 1) - (best.items.length > 1) || c.x - best.x) > 0 ? c : best));
+          s.items.push(n);
+          s.x = (s.items[0].x + n.x) / 2; s.r = BADGE_R;
+          moveEvent(n, s.sub, rows[s.sub]);
+        } else setPacked(n, true);
       }
     }
+    renderBadges(groups.filter((g) => g.items.length > 1), X);
+  }
+  function setPacked(n, ph) {
+    if (ph === !!n.ph) return;
+    n.ph = ph; setDisp(n); if (ph) setLabel(n, false);
+  }
+  function moveEvent(n, sub, y) {
+    n.sub = sub;
+    if (n.y !== y) { n.y = y; n.el.setAttribute('transform', `translate(${n.x.toFixed(1)} ${y})`); n.label.setAttribute('y', y + 4); }
+  }
+
+  /** Create/update the count badges. Elements are reused (keyed by first member) so focus survives a frame. */
+  function renderBadges(groups) {
+    const searching = filter.searching();
+    const used = new Set();
+    badgeList = groups.map((g) => {
+      const first = g.items[0], key = first.item.key;
+      used.add(key);
+      let b = badges.get(key);
+      if (!b) {
+        const node = el('g', { class: 'node ev-badge', tabindex: -1, role: 'button', 'data-cluster': key }, evG);
+        el('circle', { class: 'hit', r: BADGE_R + 4 }, node);
+        el('circle', { class: 'badge-shape', r: BADGE_R }, node);
+        b = { el: node, text: el('text', { class: 'badge-count', y: 3.8 }, node), isBadge: true, hidden: false, sig: '' };
+        node._node = b; badges.set(key, b);
+      }
+      b.items = g.items; b.sub = g.sub; b.x = g.x; b.y = EV_ROW_Y[3][g.sub];
+      b.t = (first.t + g.items[g.items.length - 1].t) / 2;
+      for (const n of g.items) { n.cluster = b; setPacked(n, true); }
+      const items = g.items.map((n) => n.item);
+      const matches = searching ? items.filter((it) => filter.matches(it)).length : 0;
+      const sig = items.map((it) => it.key).join() + '|' + matches;
+      if (sig !== b.sig) {
+        b.sig = sig;
+        const y0 = new Date(items[0].t).getUTCFullYear(), y1 = new Date(items[items.length - 1].t).getUTCFullYear();
+        b.years = y0 === y1 ? String(y0) : `${y0} to ${y1}`;
+        b.text.textContent = String(items.length);
+        b.el.setAttribute('aria-label', `${items.length} key events, ${b.years}${matches ? `, ${matches} matching the search` : ''}. Activate to zoom in.`);
+        if (tipFor === b.el) hideTip();
+      }
+      b.el.classList.toggle('is-dim', !matches && items.every((it) => filter.dimmed(it)));
+      b.el.classList.toggle('is-match', matches > 0);
+      b.el.classList.toggle('is-selected', items.some((it) => it.key === selectedKey));
+      const vis = b.x > G - 16 && b.x < W + 16;
+      b.el.setAttribute('display', vis ? '' : 'none');
+      if (vis) b.el.setAttribute('transform', `translate(${b.x.toFixed(1)} ${b.y})`);
+      return b;
+    });
+    // drop stale badges, handing keyboard focus / the Tab stop to the first member or its new badge
+    for (const [key, b] of badges) {
+      if (used.has(key)) continue;
+      const heir = b.items[0].cluster || b.items[0];
+      const focused = document.activeElement === b.el;
+      if (tipFor === b.el) hideTip();
+      badges.delete(key);
+      if (roving === b) { roving = null; setRoving(heir); }
+      b.el.remove();
+      if (focused) heir.el.focus({ preventScroll: true });
+    }
+    // a focused or Tab-stop event that has just been merged passes that on to its badge
+    if (roving && roving.cluster) {
+      const heir = roving.cluster, focused = document.activeElement === roving.el;
+      setRoving(heir);
+      if (focused) heir.el.focus({ preventScroll: true });
+    }
+  }
+
+  /** Zoom in until a badge's events come apart. If no more zoom is possible, open the first one instead. */
+  function openBadge(b, viaKeyboard) {
+    const span = view.t1 - view.t0;
+    if (span <= MIN_SPAN * 1.05) { onSelect(b.items[0].item.key); return; }
+    const lo = b.items[0].t, hi = b.items[b.items.length - 1].t;
+    const ns = Math.max(MIN_SPAN, Math.min((hi - lo) * 2, span / 2));
+    hideTip();
+    focusAfterZoom = viaKeyboard ? b.items[0] : null;
+    animateTo((lo + hi - ns) / 2, (lo + hi + ns) / 2);
   }
 
   /** Year/month ticks, grid lines and axis labels. */
@@ -549,6 +644,7 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
             // next non-hidden node in this row
             let nx = Infinity;
             for (let j = i + 1; j < list.length; j++) if (!list[j].hidden && !list[j].ph && (row.kind !== 'event' || list[j].sub === n.sub || !list[j].vis)) { nx = list[j].x; break; }
+            if (row.kind === 'event' && n.imp === 3) for (const b of badgeList) if (b.sub === n.sub && b.x > n.x) nx = Math.min(nx, b.x - BADGE_R + 2);
             const start = n.x + n.r + (n.item.landmark && n.kind === 'release' ? 9 : 5);
             const need = n.labW + 6;
             show = start + need <= nx - (list[i + 1] ? 3 : -1e9) && start + need <= W - 4;
@@ -596,6 +692,7 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
       const c = c0 + (c1 - c0) * e, s = Math.exp(s0 + (s1 - s0) * e);
       setView(c - s / 2, c + s / 2);
       anim = p < 1 ? requestAnimationFrame(tick) : 0;
+      if (!anim) schedule(); // one more frame now that the animation is over (see focusAfterZoom)
     };
     anim = requestAnimationFrame(tick);
   }
@@ -687,9 +784,10 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     if (suppressClick) { suppressClick = false; return; }
     const node = e.target.closest('.node') || e.target.closest('[data-group]');
     if (!node || !root.contains(node)) return;
-    activate(node);
+    activate(node, e.detail === 0);
   });
-  function activate(domNode) {
+  function activate(domNode, viaKeyboard) {
+    if (domNode.dataset.cluster) { openBadge(domNode._node, viaKeyboard); return; }
     if (domNode.dataset.group) { pendingFocusGroup = domNode.dataset.group; onToggleGroup(domNode.dataset.group); return; }
     if (domNode.dataset.artist) { onArtist(domNode.dataset.artist); return; }
     const key = domNode.dataset.key;
@@ -702,6 +800,12 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     const frag = document.createDocumentFragment();
     const text = document.createElement('div'); text.className = 'tip-text';
     const add = (cls, t) => { const d = document.createElement('div'); d.className = cls; d.textContent = t; text.appendChild(d); };
+    if (node.isBadge) {
+      add('tip-title', `${node.items.length} key events, ${node.years}`);
+      for (const n of node.items.slice(0, 12)) add('tip-artist', `${n.item.title} (${formatDate(n.item.date, n.item.prec)})`);
+      if (node.items.length > 12) add('tip-artist', `and ${node.items.length - 12} more`);
+      add('tip-meta', 'Click to zoom in'); frag.appendChild(text); return frag;
+    }
     if (node.isGroup) { const g = genreMeta(node.gid); add('tip-title', g.label); add('tip-date', 'Click to expand or collapse'); frag.appendChild(text); return frag; }
     if (node.isLabel) { add('tip-title', node.artist.name); add('tip-meta', `${genreMeta(node.artist.genre).label} · ${node.artist.origin || ''}`.replace(/ · $/, '')); add('tip-date', 'Click for artist details'); frag.appendChild(text); return frag; }
     add('tip-title', it.title);
@@ -757,7 +861,11 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
   function ensureVisible(n) {
     if (n.isLabel || !Number.isFinite(n.t)) { scrollLaneIntoView(n); return; }
     const x = G + (n.t - view.t0) * (plotW / (view.t1 - view.t0));
-    if (x < G + 24 || x > W - 24) { const half = (view.t1 - view.t0) / 2; setView(n.t - half, n.t + half); }
+    if (x < G + 24 || x > W - 24) {
+      const half = (view.t1 - view.t0) / 2;
+      setView(n.t - half, n.t + half);
+      cancelAnimationFrame(rafId); render(); // off-screen marks are display:none, which cannot take focus
+    }
     scrollLaneIntoView(n);
   }
   function scrollLaneIntoView(n) {
@@ -784,7 +892,7 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
       else if (k === 'ArrowDown') { e.preventDefault(); body.scrollTop += 80; }
       return;
     }
-    if (k === 'Enter' || k === ' ') { e.preventDefault(); activate(d); return; }
+    if (k === 'Enter' || k === ' ') { e.preventDefault(); activate(d, true); return; }
     const ri = rowIndexOf(n);
     const row = visibleRowNodes(ri);
     const idx = row.indexOf(n);
@@ -808,7 +916,21 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
   });
 
   // ---------- public helpers ----------
-  function fit(instant) { if (instant) setView(D0, D1); else animateTo(D0, D1); }
+  /** Whole history, lanes back at the top. */
+  function fit(instant) {
+    wantLane = null; homeGroup = null;
+    body.scrollTo({ top: 0, behavior: instant || reducedMotion() ? 'auto' : 'smooth' });
+    if (instant) setView(D0, D1); else animateTo(D0, D1);
+  }
+  /** First paint: jump (no animation) to an era with its genre group on top. False if that group is not shown. */
+  function openOn({ from, to, genre }) {
+    if (!groupY.has(genre)) return false;
+    homeGroup = genre;
+    setView(fromDecimalYear(from), fromDecimalYear(to));
+    body.scrollTop = Math.max(0, groupY.get(genre) - 2);
+    setRoving(nodes.find((n) => n.isGroup && n.gid === genre));
+    return true;
+  }
   function goTo(fromYear, toYear, genre) {
     animateTo(fromDecimalYear(fromYear), fromDecimalYear(toYear));
     // optionally bring the relevant genre group to the top of the lanes
@@ -834,7 +956,10 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
       const top = n.lane.y - GROUP_H - 4, bottom = n.lane.y + (n.lane.h || LANE_H) + 8;
       if (top < body.scrollTop || bottom > body.scrollTop + visibleH) body.scrollTo({ top: Math.max(0, n.lane.y - visibleH / 2 + LANE_H / 2), behavior: reducedMotion() ? 'auto' : 'smooth' });
     }
-    if (flash) { n.el.classList.remove('flash'); void n.el.getBoundingClientRect(); n.el.classList.add('flash'); setTimeout(() => n.el.classList.remove('flash'), 1600); }
+    if (flash) {
+      const mark = n.cluster ? n.cluster.el : n.el; // a merged key event lights up its badge
+      mark.classList.remove('flash'); void mark.getBoundingClientRect(); mark.classList.add('flash'); setTimeout(() => mark.classList.remove('flash'), 1600);
+    }
     return true;
   }
 
@@ -849,7 +974,7 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
   root.setAttribute('aria-label', 'Timeline. Arrow keys pan, plus and minus zoom, zero fits everything. Focus a marker with Tab, then use arrow keys to move between marks.');
 
   return {
-    rebuild, refresh, fit, goTo, reveal, setSelected, setPath, scrollToLane,
+    rebuild, refresh, fit, openOn, goTo, reveal, setSelected, setPath, scrollToLane,
     zoomBy: (f) => zoomAt(plotW / 2, f, true),
     setViewYears(a, b) { setView(fromDecimalYear(a), fromDecimalYear(b)); },
     getViewYears: () => [toDecimalYear(view.t0), toDecimalYear(view.t1)],

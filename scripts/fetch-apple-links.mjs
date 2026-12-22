@@ -1,5 +1,6 @@
 // Builds data/links.json (direct Apple Music album URLs) from Apple's public iTunes Search API.
-// Usage: node scripts/fetch-apple-links.mjs [--report path]   (APPLE_CACHE_DIR sets the cache directory)
+// Usage: node scripts/fetch-apple-links.mjs [--missing] [--report path]   (--missing keeps existing links, only looks up new releases)
+//   (APPLE_CACHE_DIR sets the cache directory)
 // Only confident matches are written; anything else gets no entry (the site falls back to search). Never guesses.
 import fs from "node:fs";
 import os from "node:os";
@@ -146,12 +147,14 @@ async function streamInfo(collectionId) {
 const mostlyStreamable = (i) => i.total > 0 && i.streamable * 2 >= i.total;
 const idOfUrl = (u) => (u.match(/\/(\d+)$/) || [])[1];
 
+const onlyMissing = process.argv.includes("--missing");
 const links = {}, report = [];
 let done = 0;
 for (const r of releases) {
   done++;
   const a = artists.get(r.artistId);
   const entry = { id: r.id, ours: `${a.name} - ${r.title} (${r.date.slice(0, 4)})`, previous: previous[r.id] ?? null };
+  if (onlyMissing && previous[r.id]) { links[r.id] = previous[r.id]; continue; }
   if (overrides.skip.includes(r.id)) { entry.result = "skipped (override)"; report.push(entry); continue; }
   if (overrides.url[r.id]) {
     links[r.id] = overrides.url[r.id]; entry.result = "override url"; entry.url = links[r.id];

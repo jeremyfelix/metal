@@ -569,6 +569,18 @@
     "importance": 1
   },
   {
+    "id": "saint-vitus-formed",
+    "date": "1978-01-01",
+    "datePrecision": "year",
+    "title": "Saint Vitus forms in Los Angeles",
+    "description": "Dave Chandler's band starts out as Tyrant, then takes its name from a Black Sabbath song. Slow and fuzzy on a punk label, SST, it went firmly against the grain.",
+    "category": "formation",
+    "artistIds": [
+      "saint-vitus"
+    ],
+    "importance": 1
+  },
+  {
     "id": "sex-pistols-split",
     "date": "1978-01-14",
     "datePrecision": "day",
@@ -1468,6 +1480,18 @@
     "importance": 1
   },
   {
+    "id": "candlemass-formed",
+    "date": "1984-01-01",
+    "datePrecision": "year",
+    "title": "Candlemass forms in Sweden",
+    "description": "Bassist Leif Edling starts the band near Stockholm after the end of Nemesis. Epicus Doomicus Metallicus follows in 1986 and gives epic doom metal its blueprint.",
+    "category": "formation",
+    "artistIds": [
+      "candlemass"
+    ],
+    "importance": 2
+  },
+  {
     "id": "spinal-tap-film",
     "date": "1984-03-02",
     "datePrecision": "day",
@@ -2006,6 +2030,19 @@
     "importance": 2
   },
   {
+    "id": "peaceville-doom-death",
+    "date": "1990-01-01",
+    "datePrecision": "year",
+    "title": "Peaceville becomes home to northern doom-death",
+    "description": "Paradise Lost's debut Lost Paradise appears on the Yorkshire label. With My Dying Bride and Anathema, the label's roster went on to define a slow, mournful English strain of death metal.",
+    "category": "scene",
+    "artistIds": [
+      "paradise-lost",
+      "my-dying-bride"
+    ],
+    "importance": 2
+  },
+  {
     "id": "priest-subliminal-trial",
     "date": "1990-08-01",
     "datePrecision": "month",
@@ -2055,6 +2092,44 @@
     "importance": 2
   },
   {
+    "id": "helvete-shop-opens",
+    "date": "1991-01-01",
+    "datePrecision": "year",
+    "title": "Euronymous opens Helvete in Oslo",
+    "description": "The Mayhem guitarist's record shop, also home to his label Deathlike Silence, becomes the meeting place for young Norwegian black metal musicians. It closes in early 1993.",
+    "category": "scene",
+    "artistIds": [
+      "mayhem",
+      "emperor",
+      "burzum"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "darkthrone-turns-black",
+    "date": "1991-01-01",
+    "datePrecision": "year",
+    "title": "Darkthrone turns from death metal to black metal",
+    "description": "The Kolbotn band drops the technical death metal of Soulside Journey, adopts corpse paint and records A Blaze in the Northern Sky in a deliberately cold, stripped style.",
+    "category": "scene",
+    "artistIds": [
+      "darkthrone"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "emperor-formed",
+    "date": "1991-01-01",
+    "datePrecision": "year",
+    "title": "Emperor forms in Notodden",
+    "description": "Ihsahn and Samoth start the band in their Norwegian hometown, with Mortiis soon joining on bass. Their keyboard-laden approach became a model for the symphonic side of black metal.",
+    "category": "formation",
+    "artistIds": [
+      "emperor"
+    ],
+    "importance": 1
+  },
+  {
     "id": "world-gulf-war",
     "date": "1991-01-17",
     "datePrecision": "day",
@@ -2074,6 +2149,18 @@
     "description": "The videotaped beating caused national outrage. Body Count's heavy metal song 'Cop Killer' (1992) names King and police chief Daryl Gates and became a national controversy.",
     "category": "world",
     "artistIds": [],
+    "importance": 2
+  },
+  {
+    "id": "mayhem-dead-dies",
+    "date": "1991-04-08",
+    "datePrecision": "day",
+    "title": "Dead of Mayhem dies",
+    "description": "Per Yngve Ohlin, Mayhem's Swedish singer, known as Dead, dies by suicide at 22. His death deeply marked the small Norwegian black metal circle around the band.",
+    "category": "death",
+    "artistIds": [
+      "mayhem"
+    ],
     "importance": 2
   },
   {
@@ -2135,6 +2222,16 @@
       "anthrax"
     ],
     "importance": 1
+  },
+  {
+    "id": "fantoft-stave-church-fire",
+    "date": "1992-06-06",
+    "datePrecision": "day",
+    "title": "Fantoft Stave Church burns",
+    "description": "The historic wooden church near Bergen is destroyed by arson. A wave of church fires follows in Norway, several of which courts later tied to people in the black metal scene.",
+    "category": "scene",
+    "artistIds": [],
+    "importance": 2
   },
   {
     "id": "hetfield-burned-montreal",
@@ -2208,6 +2305,31 @@
     "importance": 1
   },
   {
+    "id": "euronymous-murdered",
+    "date": "1993-08-10",
+    "datePrecision": "day",
+    "title": "Euronymous is murdered in Oslo",
+    "description": "Øystein Aarseth, Mayhem's guitarist, known as Euronymous, is killed at 25 by Varg Vikernes of Burzum. The killing and the church arsons brought police and international press down on the scene.",
+    "category": "death",
+    "artistIds": [
+      "mayhem",
+      "burzum"
+    ],
+    "importance": 3
+  },
+  {
+    "id": "criss-oliva-dies",
+    "date": "1993-10-17",
+    "datePrecision": "day",
+    "title": "Savatage guitarist Criss Oliva is killed",
+    "description": "Oliva, 30, dies when a drunk driver hits his car head-on in Florida. His brother Jon and the band carried on without the guitarist who defined their sound.",
+    "category": "death",
+    "artistIds": [
+      "savatage"
+    ],
+    "importance": 2
+  },
+  {
     "id": "far-beyond-driven",
     "date": "1994-03-22",
     "datePrecision": "day",
@@ -2227,6 +2349,33 @@
     "description": "Nirvana's singer was found dead on April 8, with the death dated to April 5. His death marked the end of the grunge breakthrough.",
     "category": "death",
     "artistIds": [],
+    "importance": 2
+  },
+  {
+    "id": "vikernes-convicted",
+    "date": "1994-05-16",
+    "datePrecision": "day",
+    "title": "Vikernes is convicted of murder and arson",
+    "description": "A Norwegian court convicts Varg Vikernes of murdering Aarseth, of several church arsons and of explosives offenses. He receives 21 years, the country's maximum sentence.",
+    "category": "scene",
+    "artistIds": [
+      "burzum",
+      "mayhem"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "gothenburg-sound",
+    "date": "1995-01-01",
+    "datePrecision": "year",
+    "title": "The Gothenburg sound takes shape",
+    "description": "At the Gates and Dark Tranquillity record at Fredrik Nordström's Studio Fredman, and In Flames follows. Twin-guitar melody over death metal becomes a Swedish export.",
+    "category": "scene",
+    "artistIds": [
+      "at-the-gates",
+      "dark-tranquillity",
+      "in-flames"
+    ],
     "importance": 2
   },
   {

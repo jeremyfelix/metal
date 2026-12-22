@@ -51,6 +51,10 @@ export function createControls({ model, store, tl, onJump, onClear }) {
 
   // ---- search ----
   const q = $('q');
+  // the "/" shortcut hint only makes sense with a keyboard
+  const small = matchMedia('(max-width: 640px), (pointer: coarse)');
+  const paintHint = () => { q.placeholder = 'Search albums, bands, events' + (small.matches ? '' : '   ( / )'); };
+  small.addEventListener('change', paintHint); paintHint();
   let timer = 0;
   q.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => store.set({ q: q.value.trim() }), 140); });
   q.addEventListener('keydown', (e) => {

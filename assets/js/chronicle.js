@@ -35,7 +35,7 @@ export function createChronicle({ root, model, getState, filter, onSelect }) {
       const y = new Date(it.t).getUTCFullYear();
       if (y !== curYear) {
         curYear = y; years.push(y);
-        const sec = h('section', 'chr-year'); sec.id = 'y' + y; sec.setAttribute('aria-labeledby', 'yh' + y);
+        const sec = h('section', 'chr-year'); sec.id = 'y' + y; sec.setAttribute('aria-labelledby', 'yh' + y);
         const hd = h('h3', 'chr-year-h', String(y)); hd.id = 'yh' + y; sec.appendChild(hd);
         ul = h('ul', 'chr-items'); sec.appendChild(ul); list.appendChild(sec);
       }

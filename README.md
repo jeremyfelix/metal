@@ -1,4 +1,4 @@
-# Speed Kills: a heavy metal timeline (1967–1994)
+# Speed Kills: a heavy metal timeline (1964–1996)
 
 An interactive, static website that charts the history of heavy metal, with the emphasis on thrash. Three views (the first two share the same filters and search):
 
@@ -45,7 +45,7 @@ assets/js/
   theme-init.js         applies the saved theme before first paint
 data/                   artists.json, releases.json, events.json  (the real content)
 fixtures/               small sample data for development (incl. a placeholder images.json)
-scripts/                data tooling (generators, validate-data.mjs, fetch-images.mjs)
+scripts/                data tooling (generators, validate-data.mjs, fetch-images.mjs, fetch-apple-links.mjs)
 .github/workflows/      GitHub Pages deployment
 ```
 
@@ -60,7 +60,8 @@ The site loads three files from `data/` (all URLs are relative, so it works from
   "formed": "1981", "ended": null, "genre": "thrash", "blurb": "…", "inList": true }
 ```
 
-- `genre`: `proto`, `hard-rock`, `punk`, `heavy-metal`, `nwobhm`, `thrash`, `death` or `extreme` (shown as "Black / grind"). Unknown values get a neutral "Other" lane group.
+- `genre`: `proto`, `hard-rock`, `punk`, `heavy-metal`, `doom`, `nwobhm`, `thrash`, `death` or `extreme` (shown as "Black / grind"). Unknown values get a neutral "Other" lane group.
+- `laneFrom` (optional, `YYYY`): where the lane sorts inside its genre group, instead of the date of the first release. For a band whose earliest record is not where its story in that genre starts (Pantera has `1990`).
 - `wiki`: English Wikipedia article title, or `null`. Used for the "Wikipedia" link in panels.
 - `formed` / `ended`: `YYYY`, `YYYY-MM` or `YYYY-MM-DD`; `ended` may be `null` (the active bar then runs to the end of the axis).
 - `inList`: the artist has releases in the owner's personal list. **Lanes are shown for any artist that has at least one release**, whatever this flag says; artists without releases exist only so events can reference them.
@@ -129,6 +130,13 @@ Exact Apple Music album URLs, so the "Apple Music" listen link opens the album i
 
 Only URLs matching `^https://music\.apple\.com/[a-z]{2}/album/[^?#]+/\d+$` are used; anything else is ignored. Releases without an entry fall back to the Apple Music search URL. A missing file is fine.
 
+Regenerate it (network access to Apple's iTunes Search API required) with:
+
+```sh
+node scripts/fetch-apple-links.mjs            # look up every release again
+node scripts/fetch-apple-links.mjs --missing  # keep existing links, only look up releases without one
+```
+
 ### `playlists.json` (optional)
 
 Curated playlists shown under "From Speed Kills". If the file is missing the section is simply not shown.
@@ -151,9 +159,13 @@ To add a curated playlist, append an object with a unique `id` and its `items` i
 
 Everything shareable is in the hash, e.g. `#hg=punk&cg=nwobhm&ol=1&tf=1&q=slayer&sel=r:slayer-reign-in-blood&x=1983.00-1988.00` (hidden genres, collapsed genre groups, My list only, thrash focus, search, selected item, visible years, `view=chronicle` or `view=playlists`, plus `pl=` open playlist, `hl=` highlighted playlist and `sh=` shared playlist).
 
+## Default view
+
+With no view state in the URL (no `x`, `sel`, `q`, `hl`, `pl` or `sh`), the timeline opens on the thrash era (1983–1992) with the Thrash group at the top of the lanes, and the address stays bare until the view is changed. **Fit all** (or `0`) shows the whole history from the top; the **Roots** button jumps back to the beginning. Hiding Thrash (`hg=thrash`), or data without a thrash group, opens on everything instead.
+
 ## Using the timeline at scale
 
-Genre groups collapse (click or press Enter on a group header; **Collapse all / Expand all** in the toolbar). A collapsed group becomes one thin row with all of that genre's releases compressed onto it, so the shape of the era stays visible. The era buttons re-expand the relevant group. Lanes within a group are ordered by first release date. At full zoom the events track hides the lowest-importance events that cannot fit; zoom in to reveal them.
+Genre groups collapse (click or press Enter on a group header; **Collapse all / Expand all** in the toolbar). A collapsed group becomes one thin row with all of that genre's releases compressed onto it, so the shape of the era stays visible. The era buttons re-expand the relevant group. Lanes within a group are ordered by first release date (or `laneFrom`). When the events track is crowded it hides minor and notable events that cannot fit; zoom in to reveal them. Key events are never hidden: those that collide are merged into a numbered badge, which names them on hover and zooms in to their span on click, tap or `Enter` (at the closest zoom it opens the first one instead).
 
 ## Playlists
 

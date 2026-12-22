@@ -7,6 +7,7 @@ import { createChronicle } from './chronicle.js';
 import { createPanel } from './panel.js';
 import { createControls } from './controls.js';
 import { toDecimalYear } from './dates.js';
+import { ERAS } from './meta.js';
 import { createPlaylistStore } from './playlists.js';
 import { createPlaylistsView, resolvePlaylist } from './playlists-view.js';
 
@@ -68,6 +69,7 @@ function init(model) {
   const closePanel = () => store.set({ sel: null });
 
   let tl; // assigned below
+  let homeX = null; // visible years of the default opening view
   const playlists = createPlaylistStore(model);
   const panel = createPanel({ root: panelEl, model, playlists, onSelect: (k) => { select(k); revealSelected(); }, onArtist: (id) => { selectArtist(id); revealSelected(); }, onClose: closePanel });
   const chronicle = createChronicle({ root: $('view-chronicle'), model, getState: get, filter, onSelect: select });
@@ -75,7 +77,13 @@ function init(model) {
     root: $('tl'), model, getState: get, filter, tooltip: $('tooltip'), reducedMotion,
     onSelect: select, onArtist: selectArtist,
     onToggleGroup: (gid) => { const cg = new Set(get().cg); cg.has(gid) ? cg.delete(gid) : cg.add(gid); store.set({ cg }); },
-    onViewChange: (x) => { store.set({ x }, { quiet: true }); writeHash(false); },
+    onViewChange: (x) => {
+      store.set({ x }, { quiet: true });
+      // leave the address bare while the opening view is untouched, so a reload opens the same way
+      if (homeX && x.every((v, i) => Math.abs(v - homeX[i]) < 0.005)) return;
+      homeX = null;
+      writeHash(false);
+    },
   });
   const controls = createControls({ model, store, tl, onJump: (d) => jump(d), onClear: () => store.set({ hg: new Set(), hc: new Set(), lm: false, tf: false, ol: false, q: '' }) });
 
@@ -244,7 +252,11 @@ function init(model) {
   // ---------- initial paint ----------
   const s0 = get();
   tl.rebuild();
-  if (s0.x) tl.setViewYears(s0.x[0], s0.x[1]); else tl.fit(true);
+  // With no view state in the URL the timeline opens on the thrash era; otherwise as linked (or everything).
+  const fresh = s0.view === 'timeline' && !(s0.x || s0.sel || s0.q || s0.hl || s0.pl || s0.sh);
+  if (s0.x) tl.setViewYears(s0.x[0], s0.x[1]);
+  else if (fresh && tl.openOn(ERAS.find((e) => e.id === 'thrash'))) homeX = tl.getViewYears();
+  else tl.fit(true);
   controls.sync(s0);
   updateSearchStatus();
   applyView();

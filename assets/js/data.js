@@ -51,6 +51,8 @@ export function buildModel(rawArtists, rawReleases, rawEvents, base = '', rawIma
     art.genreMeta = genreMeta(art.genre);
     art.formedT = art.formed ? periodStart(art.formed) : NaN;
     art.endedT = art.ended ? periodEnd(art.ended) : NaN;
+    // optional: orders the lane within its genre group instead of the first release (e.g. a band reinvented later)
+    art.laneT = a.laneFrom ? periodStart(str(a.laneFrom)) : NaN;
     artists.push(art); artistById.set(id, art);
   }
 

@@ -9,7 +9,7 @@
     "genre": "proto",
     "inList": true,
     "wiki": "Jimi Hendrix",
-    "blurb": "Redefined what an electric guitar could do with feedback, distortion and sheer volume. His sound is a direct ancestor of heavy metal guitar."
+    "blurb": "Plays feedback and distortion like extra strings, and everything loud afterward starts from there. Metal guitarists who never learned 'Purple Haze' are working from his notes anyway."
   },
   {
     "id": "led-zeppelin",
@@ -21,7 +21,7 @@
     "genre": "proto",
     "inList": true,
     "wiki": "Led Zeppelin",
-    "blurb": "Blueprint for hard rock and heavy metal: crushing riffs, thunderous drums and a mythic stage presence. They disbanded after drummer John Bonham's death in 1980."
+    "blurb": "Bonham's kick, Page's riffs and Plant's wail set the scale for how big rock could sound. They disbanded after Bonham's death in 1980, and arenas are still measuring."
   },
   {
     "id": "the-stooges",
@@ -33,7 +33,7 @@
     "genre": "punk",
     "inList": true,
     "wiki": "The Stooges",
-    "blurb": "Raw, abrasive proto-punk that prefigured both punk and the rawer edges of metal. Iggy Pop's confrontational stage act became a template."
+    "blurb": "Ann Arbor's finest troublemakers: simple riffs, ugly noise and Iggy Pop treating the stage as a hazard. Punk starts here, and the nastier end of metal owes them too."
   },
   {
     "id": "black-sabbath",
@@ -45,7 +45,7 @@
     "genre": "heavy-metal",
     "inList": true,
     "wiki": "Black Sabbath",
-    "blurb": "Their dark, down-tuned, doom-laden sound is widely regarded as the birth of heavy metal. Almost every later metal subgenre traces back to Tony Iommi's riffs."
+    "blurb": "Four kids from Birmingham slow the blues down until it turns evil. Iommi's riffs are the trunk of this whole family tree; doom, thrash and death all hang off it."
   },
   {
     "id": "the-who",
@@ -57,7 +57,7 @@
     "genre": "proto",
     "inList": true,
     "wiki": "The Who",
-    "blurb": "Pioneers of loud, aggressive power-chord rock and the guitar-smashing stage show. Their volume and rock-opera ambition shaped hard rock."
+    "blurb": "Windmill power chords, smashed guitars, Keith Moon flattening every bar line and Entwistle's bass clanking like a second lead. They proved sheer volume could be a whole show."
   },
   {
     "id": "david-bowie",
@@ -69,7 +69,7 @@
     "genre": "proto",
     "inList": true,
     "wiki": "David Bowie",
-    "blurb": "Glam-era shape-shifter whose Ziggy Stardust persona influenced the theatrical side of rock and metal. He also produced and championed the Stooges."
+    "blurb": "Glam's shape-shifter brought costumes, characters and theater to loud guitars. He also mixed the Stooges' Raw Power, which puts his fingerprints on punk and a good deal after."
   },
   {
     "id": "ac-dc",
@@ -81,7 +81,7 @@
     "genre": "hard-rock",
     "inList": true,
     "wiki": "AC/DC",
-    "blurb": "Stripped-down, blues-based hard rock built on Angus Young's riffs and showmanship. Back in Black is one of the best-selling albums ever made."
+    "blurb": "Angus and Malcolm Young prove a riff with air around it beats twenty crowded ones. No ballads worth mentioning, no detours, and every drummer learns what restraint sounds like."
   },
   {
     "id": "judas-priest",
@@ -93,7 +93,7 @@
     "genre": "heavy-metal",
     "inList": true,
     "wiki": "Judas Priest",
-    "blurb": "Defined the leather-and-studs look and the twin-guitar sound of heavy metal. Their lean, fast approach shaped both NWOBHM and thrash."
+    "blurb": "Twin lead guitars, Halford's siren and the leather-and-studs uniform: much of what people picture as heavy metal comes from here. They also cut the blues loose and pick up speed."
   },
   {
     "id": "ramones",
@@ -105,7 +105,7 @@
     "genre": "punk",
     "inList": true,
     "wiki": "Ramones",
-    "blurb": "Fast, minimal, three-chord songs that kicked off punk rock. Their speed and brevity fed straight into thrash metal's DNA."
+    "blurb": "Count to four, downstroke like mad, get out in two minutes. Punk kids worshiped them, and so did the metalheads who took that right hand and invented thrash with it."
   },
   {
     "id": "motorhead",
@@ -117,7 +117,7 @@
     "genre": "nwobhm",
     "inList": true,
     "wiki": "Motörhead",
-    "blurb": "Lemmy's band fused punk speed and metal heaviness before the term crossover existed. A direct influence on thrash and speed metal."
+    "blurb": "Lemmy's trio is the bridge punks and headbangers could both cross. Overdriven Rickenbacker bass, galloping double kick and no patience at all, years before anyone said crossover."
   },
   {
     "id": "sex-pistols",
@@ -129,7 +129,7 @@
     "genre": "punk",
     "inList": true,
     "wiki": "Sex Pistols",
-    "blurb": "Brought punk to the British mainstream with notoriety and one studio album. Their short-lived rebellion shook rock's establishment."
+    "blurb": "One studio album, a national scandal and a sneer that made every polished rock band look old. The young metal bands heard the urgency, whether they admit it or not."
   },
   {
     "id": "van-halen",
@@ -141,7 +141,7 @@
     "genre": "hard-rock",
     "inList": true,
     "wiki": "Van Halen",
-    "blurb": "Eddie Van Halen's two-handed tapping and virtuosity raised the bar for rock and metal guitar. They made flashy technique a mainstream ideal."
+    "blurb": "Eddie's tapping and brown-sound tone reset what a guitarist was expected to do. Add David Lee Roth's carnival barking and hard rock suddenly has fireworks and a grin."
   },
   {
     "id": "saxon",
@@ -153,7 +153,7 @@
     "genre": "nwobhm",
     "inList": true,
     "wiki": "Saxon (band)",
-    "blurb": "One of the bands most closely identified with the New Wave of British Heavy Metal. Their working-class anthems found a huge audience."
+    "blurb": "Yorkshire's road warriors sing about motorcycles, trains and the kids in denim. Less fancy than Maiden, sturdier than most, and central to the New Wave of British Heavy Metal."
   },
   {
     "id": "iron-maiden",
@@ -165,7 +165,7 @@
     "genre": "nwobhm",
     "inList": true,
     "wiki": "Iron Maiden",
-    "blurb": "The flagship band of the NWOBHM, mixing galloping rhythms, twin-guitar harmonies and epic storytelling. One of metal's biggest touring acts."
+    "blurb": "Steve Harris's galloping bass, harmonized guitars and songs stuffed with history and monsters. The New Wave of British Heavy Metal's flag bearer, and a school for half the bands that follow."
   },
   {
     "id": "misfits",
@@ -177,7 +177,7 @@
     "genre": "punk",
     "inList": true,
     "wiki": "Misfits (band)",
-    "blurb": "Horror-punk pioneers whose imagery and melodic hardcore influenced Metallica, Slayer and many others. Metallica later covered their songs."
+    "blurb": "Jersey horror punks with devilocks, B-movie lyrics and singalong hooks. Metallica wore the shirts and covered the songs, which sent a generation of thrashers digging for the originals."
   },
   {
     "id": "ozzy-osbourne",
@@ -189,7 +189,7 @@
     "genre": "heavy-metal",
     "inList": true,
     "wiki": "Ozzy Osbourne",
-    "blurb": "Sabbath's original singer rebuilt his career as a solo star, with Randy Rhoads' neo-classical playing at the front. A defining figure of 1980s metal."
+    "blurb": "Fired from Sabbath and written off, he comes back with Randy Rhoads and owns the 1980s. His solo bands are a showcase for guitar heroes, one after another."
   },
   {
     "id": "motley-crue",
@@ -201,7 +201,7 @@
     "genre": "hard-rock",
     "inList": true,
     "wiki": "Mötley Crüe",
-    "blurb": "Leading band of the Sunset Strip glam-metal scene. Their image and platinum albums made hard rock a 1980s MTV staple."
+    "blurb": "The Sunset Strip in full war paint. Big choruses, bigger hair and MTV saturation: the version of metal that thrash kids defined themselves by loudly hating."
   },
   {
     "id": "venom",
@@ -213,7 +213,7 @@
     "genre": "nwobhm",
     "inList": true,
     "wiki": "Venom (band)",
-    "blurb": "Raw, Satanic-themed and deliberately extreme, they gave black metal its name. A huge influence on thrash, death and black metal."
+    "blurb": "Three Newcastle louts play too fast, too dirty and too Satanic, and name black metal on the way. Thrash, death and black metal all picked through the wreckage."
   },
   {
     "id": "metallica",
@@ -225,7 +225,7 @@
     "genre": "thrash",
     "inList": true,
     "wiki": "Metallica",
-    "blurb": "Took thrash from the underground to arenas. Their 1983-1988 run of albums defined the genre."
+    "blurb": "Tape-trading kids who weld British riffcraft to punk speed, then drag thrash from clubs to arenas. The run from 1983 to 1988 is the spine of this story."
   },
   {
     "id": "slayer",
@@ -237,7 +237,7 @@
     "genre": "thrash",
     "inList": true,
     "wiki": "Slayer",
-    "blurb": "The darkest and fastest of the Big Four. Reign in Blood set a benchmark for extreme metal."
+    "blurb": "King and Hanneman's shrieking solos, Araya's bark and Lombardo's feet. The darkest of the Big Four, and the band that shows death metal how far things can go."
   },
   {
     "id": "anthrax",
@@ -249,7 +249,7 @@
     "genre": "thrash",
     "inList": true,
     "wiki": "Anthrax (American band)",
-    "blurb": "Bridged thrash with humor and hardcore, and later crossed over with rap. Part of the Big Four."
+    "blurb": "New York's contribution to the Big Four: Scott Ian's crunch, gang shouts, comic books and skate shorts. Later they team up with Public Enemy, proving thrash can leave the clubhouse."
   },
   {
     "id": "megadeth",
@@ -261,7 +261,7 @@
     "genre": "thrash",
     "inList": true,
     "wiki": "Megadeth",
-    "blurb": "Dave Mustaine's technical, aggressive answer to his old band. Part of the Big Four."
+    "blurb": "Mustaine gets thrown out of Metallica and answers with faster hands and nastier words. Jazz-trained rhythm sections and serpentine riffs make this the Big Four's trickiest band."
   },
   {
     "id": "exodus",
@@ -273,7 +273,7 @@
     "genre": "thrash",
     "inList": true,
     "wiki": "Exodus (American band)",
-    "blurb": "Bay Area thrash pioneers and an incubator for Kirk Hammett. Bonded by Blood is a genre classic."
+    "blurb": "Richmond's pit instigators, with Gary Holt's chainsaw rhythm playing. Kirk Hammett started here before Metallica called, and Bonded by Blood shows exactly what the Bay Area sounded like."
   },
   {
     "id": "death",
@@ -285,7 +285,7 @@
     "genre": "death",
     "inList": true,
     "wiki": "Death (metal band)",
-    "blurb": "Chuck Schuldiner's band is often called the founder of death metal and evolved toward progressive complexity."
+    "blurb": "Chuck Schuldiner's band helps invent death metal in Florida, then refuses to stay put, turning gore into philosophy and brute riffs into intricate, shifting songs."
   },
   {
     "id": "sod",
@@ -297,7 +297,7 @@
     "genre": "thrash",
     "inList": true,
     "wiki": "Stormtroopers of Death",
-    "blurb": "Stormtroopers of Death mixed thrash with hardcore and dark humor. Speak English or Die helped invent crossover."
+    "blurb": "Anthrax members and friends blow off steam, mashing hardcore into thrash with jokes of varying quality. Speak English or Die is one of the places crossover gets its shape."
   },
   {
     "id": "possessed",
@@ -309,7 +309,7 @@
     "genre": "death",
     "inList": true,
     "wiki": "Possessed (band)",
-    "blurb": "Jeff Becerra's band helped give death metal its name and sound. Seven Churches is a foundational album."
+    "blurb": "Bay Area kids who push thrash into something uglier. Jeff Becerra's growl and a song called 'Death Metal' give a whole style its voice and, arguably, its name."
   },
   {
     "id": "sepultura",
@@ -321,7 +321,7 @@
     "genre": "thrash",
     "inList": true,
     "wiki": "Sepultura",
-    "blurb": "Brazil's thrash and death metal giants brought extreme metal to a global audience."
+    "blurb": "Four kids from Belo Horizonte, far from the scenes that mattered, out-hustle most of them. They prove extreme metal can come from anywhere and still flatten everyone."
   },
   {
     "id": "the-exploited",
@@ -333,7 +333,7 @@
     "genre": "punk",
     "inList": true,
     "wiki": "The Exploited",
-    "blurb": "Loud, aggressive Scottish punk that helped build the crossover between punk and metal."
+    "blurb": "Edinburgh's mohawked loudmouths play punk fast and hostile. They are part of the noise that thrash bands borrowed from, and their later records lean openly toward metal."
   },
   {
     "id": "deep-purple",
@@ -345,7 +345,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Deep Purple",
-    "blurb": "Alongside Sabbath and Zeppelin, one of the pioneers of hard rock and heavy metal, with Ritchie Blackmore's riffs and organ-driven power."
+    "blurb": "Blackmore's riffs, Jon Lord's snarling organ and Ian Gillan's scream. With Sabbath and Zeppelin they form the early heavy trinity; 'Highway Star' is practically speed metal in 1972."
   },
   {
     "id": "hawkwind",
@@ -357,7 +357,7 @@
     "genre": "proto",
     "inList": false,
     "wiki": "Hawkwind",
-    "blurb": "Space-rock pioneers, and the band Lemmy played bass for before founding Motörhead."
+    "blurb": "Space rock that repeats one groove until the walls breathe. Lemmy played bass and sang 'Silver Machine' here before getting sacked and naming his next band after a song."
   },
   {
     "id": "raven",
@@ -369,7 +369,7 @@
     "genre": "nwobhm",
     "inList": false,
     "wiki": "Raven (British band)",
-    "blurb": "Fast, high-energy NWOBHM band who toured with early Metallica and influenced American speed and thrash metal."
+    "blurb": "Newcastle's hyperactive trio play as if the building were collapsing. They took Metallica on tour in 1983, and American speed merchants paid close attention to the pace."
   },
   {
     "id": "diamond-head",
@@ -381,7 +381,7 @@
     "genre": "nwobhm",
     "inList": false,
     "wiki": "Diamond Head (British band)",
-    "blurb": "NWOBHM band whose riffs deeply influenced Metallica, who covered several of their songs."
+    "blurb": "Stourbridge's great near-miss. Brian Tatler's riffs taught Metallica how to build a song in sections, and 'Am I Evil?' became better known through the students than the teachers."
   },
   {
     "id": "discharge",
@@ -393,7 +393,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "Discharge (band)",
-    "blurb": "Created the fast, relentless d-beat style that shaped crust, grindcore and thrash."
+    "blurb": "Stoke punks who strip everything to a pounding d-beat, buzzsaw guitar and barked slogans. Thrash, crust and grindcore all lifted that engine and kept it running."
   },
   {
     "id": "mercyful-fate",
@@ -405,7 +405,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Mercyful Fate",
-    "blurb": "King Diamond's falsetto and occult imagery, plus intricate twin-guitar writing, influenced thrash and black metal."
+    "blurb": "King Diamond's falsetto and face paint over twisting twin-guitar epics from Denmark. Melissa and Don't Break the Oath taught thrash and black metal that songs could have trapdoors."
   },
   {
     "id": "overkill",
@@ -417,7 +417,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Overkill (band)",
-    "blurb": "East Coast thrash stalwarts with a long career built on relentless intensity."
+    "blurb": "New Jersey lifers with Bobby Blitz's rusty-nail shriek and D.D. Verni's clanking bass. Never invited into the Big Four, never slowed by it, and reliably mean on record."
   },
   {
     "id": "dark-angel",
@@ -429,7 +429,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Dark Angel (band)",
-    "blurb": "Technical, brutal thrash from California. Darkness Descends set a high bar for speed."
+    "blurb": "Los Angeles thrash at its most punishing. Darkness Descends, with Gene Hoglan hammering the kit, set a speed mark that left plenty of louder names looking polite."
   },
   {
     "id": "testament",
@@ -441,7 +441,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Testament (band)",
-    "blurb": "Bay Area thrash band, formed as Legacy, whose melodic leads and Chuck Billy's vocals kept them in the first rank."
+    "blurb": "Started as Legacy, then arrived with Alex Skolnick's fluid leads and Chuck Billy's huge bark. The Bay Area's best argument that the second wave could outplay the first."
   },
   {
     "id": "kreator",
@@ -453,7 +453,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Kreator",
-    "blurb": "One of the German thrash trio. Pleasure to Kill helped lay foundations for death metal."
+    "blurb": "Essen teenagers who lead the German charge alongside Sodom and Destruction. Mille Petrozza's snarl and the frenzy of Pleasure to Kill push thrash to the edge of death metal."
   },
   {
     "id": "celtic-frost",
@@ -465,7 +465,7 @@
     "genre": "extreme",
     "inList": false,
     "wiki": "Celtic Frost",
-    "blurb": "Evolved from Hellhammer into one of extreme metal's most innovative bands, pushing into avant-garde territory."
+    "blurb": "Swiss oddballs risen from Hellhammer, with Tom G. Warrior's grunts and a guitar tone like wet concrete. Then come French horns and strange detours that extreme metal still mines."
   },
   {
     "id": "bathory",
@@ -477,7 +477,7 @@
     "genre": "extreme",
     "inList": false,
     "wiki": "Bathory (band)",
-    "blurb": "Quorthon's one-man project is regarded as a forefather of black metal and later Viking metal."
+    "blurb": "Quorthon's Stockholm project turns Venom's racket into something colder and bleaker, then heads off toward Viking epics. Black metal's Scandinavian chapter starts on these records."
   },
   {
     "id": "pantera",
@@ -489,7 +489,8 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Pantera",
-    "blurb": "Reinvented themselves as a groove-heavy metal band with Cowboys from Hell and became 1990s metal's biggest act."
+    "blurb": "Texas glam hopefuls who toughen up, hire Phil Anselmo and find the groove. Cowboys from Hell shows Dimebag Darrell's way forward for metal after thrash peaks.",
+    "laneFrom": "1990"
   },
   {
     "id": "cream",
@@ -501,7 +502,7 @@
     "genre": "proto",
     "inList": false,
     "wiki": "Cream (band)",
-    "blurb": "Clapton, Bruce and Baker pioneered the loud, improvisational power-trio format that Hendrix, Zeppelin and later heavy bands built on."
+    "blurb": "Clapton, Bruce and Baker proved three players could make a huge noise and stretch a blues until it broke. Every heavy power trio owes them for the volume."
   },
   {
     "id": "blue-cheer",
@@ -513,7 +514,7 @@
     "genre": "proto",
     "inList": false,
     "wiki": "Blue Cheer",
-    "blurb": "Played so loud and distorted that their 1968 cover of 'Summertime Blues' is often named as an early heavy-metal record."
+    "blurb": "Volume was the whole idea. Their 1968 stomp through 'Summertime Blues' is about as close to heavy metal as anyone got before Sabbath, only messier."
   },
   {
     "id": "mc5",
@@ -525,7 +526,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "MC5",
-    "blurb": "Detroit's high-energy, politically charged rock band, a close cousin of the Stooges and a punk forerunner."
+    "blurb": "Detroit's loudest rabble-rousers, running on free jazz, politics and Wayne Kramer and Fred Smith's guitars. Alongside the Stooges, they lit the fuse for punk."
   },
   {
     "id": "alice-cooper",
@@ -537,7 +538,7 @@
     "genre": "hard-rock",
     "inList": false,
     "wiki": "Alice Cooper",
-    "blurb": "Brought theatrical shock-rock to hard rock, with a stage show of gore and horror that heavy metal acts later borrowed."
+    "blurb": "The guillotine, the snake and the eyeliner start here. Behind the stage blood was a tough hard rock band, and metal borrowed both the songs and the show."
   },
   {
     "id": "budgie",
@@ -549,7 +550,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Budgie (band)",
-    "blurb": "A Welsh power trio whose heavy riffing and sudden dynamics influenced Metallica and Iron Maiden, who both covered their songs."
+    "blurb": "A Welsh trio with monster riffs and silly song titles. Metallica and Iron Maiden both covered them, which is all the reference letter anyone needs."
   },
   {
     "id": "thin-lizzy",
@@ -561,7 +562,7 @@
     "genre": "hard-rock",
     "inList": false,
     "wiki": "Thin Lizzy",
-    "blurb": "Their twin-lead-guitar harmonies, pioneered by Scott Gorham and Brian Robertson, became a hallmark of NWOBHM bands such as Iron Maiden."
+    "blurb": "Phil Lynott wrote like a novelist while two guitars sang in harmony behind him. Iron Maiden's galloping twin leads are unthinkable without this band."
   },
   {
     "id": "ufo",
@@ -573,7 +574,7 @@
     "genre": "hard-rock",
     "inList": false,
     "wiki": "UFO (band)",
-    "blurb": "Their 1970s records, with Michael Schenker's guitar, were a major influence on the NWOBHM and on Iron Maiden and Metallica."
+    "blurb": "Phil Mogg's swagger plus Michael Schenker's guitar gave the British new wave its favorite homework. Iron Maiden still walks on stage after 'Doctor Doctor' plays."
   },
   {
     "id": "rainbow",
@@ -585,7 +586,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Rainbow (rock band)",
-    "blurb": "Ritchie Blackmore's post-Deep Purple band mixed classical-flavored riffs with fantasy lyrics, a template for power and neo-classical metal."
+    "blurb": "Blackmore left Purple to chase castles and classical runs, and found Dio to sing about them. Power metal and neoclassical shred both grow from this soil."
   },
   {
     "id": "scorpions",
@@ -597,7 +598,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Scorpions (band)",
-    "blurb": "Germany's biggest metal export, they conquered America in the early 1980s with melodic hard rock and metal."
+    "blurb": "Germany's great export: Klaus Meine's siren voice, Rudolf Schenker's right hand and choruses built for arenas. They showed continental bands could conquer America."
   },
   {
     "id": "rush",
@@ -609,7 +610,7 @@
     "genre": "hard-rock",
     "inList": false,
     "wiki": "Rush (band)",
-    "blurb": "Canadian trio whose technical prowess and long-form compositions inspired generations of progressive and thrash musicians."
+    "blurb": "Three Canadians playing enough parts for six. Geddy Lee's bass and Neil Peart's drums taught a generation of thrashers that odd time could hit hard."
   },
   {
     "id": "kiss",
@@ -621,7 +622,7 @@
     "genre": "hard-rock",
     "inList": false,
     "wiki": "Kiss (band)",
-    "blurb": "Their makeup, pyrotechnics and merchandising turned hard rock into a stadium spectacle, and inspired much of the 1980s image of metal."
+    "blurb": "Face paint, fire, blood and lunchboxes. The songs are simple on purpose, and countless future metal musicians picked up an instrument because of that show."
   },
   {
     "id": "blue-oyster-cult",
@@ -633,7 +634,7 @@
     "genre": "hard-rock",
     "inList": false,
     "wiki": "Blue Öyster Cult",
-    "blurb": "Intelligent, occult-tinged hard rock that fed into Sabbath-style metal's dark imagery and later thrash cover choices."
+    "blurb": "Critics, poets and bikers in one band, with a taste for the occult. They proved heavy rock could be sly, and Metallica covered 'Astronomy' to say thanks."
   },
   {
     "id": "uriah-heep",
@@ -645,7 +646,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Uriah Heep (band)",
-    "blurb": "Organ-driven, gothic-tinged heavy rock with big vocal harmonies, one of the early 1970s' leading heavy bands."
+    "blurb": "Hensley's growling organ and Byron's high drama, with harmonies stacked to the ceiling. Often mocked, frequently copied, and essential to the fantasy side of metal."
   },
   {
     "id": "angel-witch",
@@ -657,7 +658,7 @@
     "genre": "nwobhm",
     "inList": false,
     "wiki": "Angel Witch",
-    "blurb": "Their 1980 debut and title track are NWOBHM classics, covered by Metallica and others."
+    "blurb": "Kevin Heybourne's band made one near-perfect 1980 debut of dark, melodic riffing. Lineup chaos stalled them, but doom and thrash players kept the record close."
   },
   {
     "id": "tygers-of-pan-tang",
@@ -669,7 +670,7 @@
     "genre": "nwobhm",
     "inList": false,
     "wiki": "Tygers of Pan Tang",
-    "blurb": "A first-wave NWOBHM band that brought a young Jess Cox and John Sykes into the 1980 scene."
+    "blurb": "Whitley Bay's contribution to the new wave, loud, eager and early to the party. John Sykes passed through on his way to Thin Lizzy and Whitesnake."
   },
   {
     "id": "tank",
@@ -681,7 +682,7 @@
     "genre": "nwobhm",
     "inList": false,
     "wiki": "Tank (band)",
-    "blurb": "Algy Ward's Motörhead-influenced NWOBHM band, with the raw 1982 albums Filth Hounds of Hades and Power of the Hunter."
+    "blurb": "Algy Ward, late of the Damned, built a punk-metal trio in Motörhead's shadow and toured with them. The 1982 albums are grimy fun with real hooks."
   },
   {
     "id": "girlschool",
@@ -693,7 +694,7 @@
     "genre": "nwobhm",
     "inList": false,
     "wiki": "Girlschool",
-    "blurb": "An all-female NWOBHM group who toured and recorded with Motörhead."
+    "blurb": "Kim McAuliffe and Kelly Johnson played the new wave loud and straight, toured with Motörhead and shared an EP with them. Novelty never entered into it."
   },
   {
     "id": "def-leppard",
@@ -705,7 +706,7 @@
     "genre": "hard-rock",
     "inList": false,
     "wiki": "Def Leppard",
-    "blurb": "Started in the NWOBHM and became one of the biggest bands of the 1980s with polished, melodic hard rock."
+    "blurb": "Teenagers from Sheffield who came up through the new wave and aimed straight at American radio. With Mutt Lange they rebuilt what a hard rock record sounded like."
   },
   {
     "id": "accept",
@@ -717,7 +718,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Accept (band)",
-    "blurb": "German heavy metal pioneers whose staccato riffs and gang vocals influenced thrash and power metal."
+    "blurb": "Short riffs like rivets, gang choruses and Udo's gargle. Germany's toughest export drew the line from Priest to speed metal and power metal."
   },
   {
     "id": "dio",
@@ -729,7 +730,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Dio (band)",
-    "blurb": "Ronnie James Dio's solo band, formed after leaving Black Sabbath, gave 1980s fantasy metal some of its biggest records."
+    "blurb": "The biggest voice in the smallest frame, finally running his own band. Dio's early albums are the template for metal that means every word about dragons."
   },
   {
     "id": "king-diamond",
@@ -741,7 +742,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "King Diamond",
-    "blurb": "The Mercyful Fate singer's solo project turned horror stories into theatrical concept albums."
+    "blurb": "Mercyful Fate's face-painted frontman turns whole albums into horror stories, playing every character in falsetto, croak and croon. Metal theater with serious guitar players behind it."
   },
   {
     "id": "manowar",
@@ -753,7 +754,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Manowar",
-    "blurb": "Loud, bombastic and proudly 'true' heavy metal, with Joey DeMaio's bass and Eric Adams's vocals."
+    "blurb": "Swords, leather and volume, delivered without a wink. Joey DeMaio's bass and Eric Adams' lungs made them the sworn defenders of 'true' metal."
   },
   {
     "id": "exciter",
@@ -765,7 +766,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Exciter (band)",
-    "blurb": "Early Canadian speed metal band; Heavy Metal Maniac (1983) was a template for speed and thrash."
+    "blurb": "An Ottawa trio with a singing drummer, playing speed metal before the style had settled its name. Heavy Metal Maniac is a tape-trader staple."
   },
   {
     "id": "anvil",
@@ -777,7 +778,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Anvil (band)",
-    "blurb": "Fast, raw Canadian metal whose early albums influenced Metallica, Slayer and Anthrax."
+    "blurb": "Toronto's hard luck heroes. Robb Reiner's drumming and Lips' manic guitar on Metal on Metal gave young thrashers ideas, even while fame walked past."
   },
   {
     "id": "metal-church",
@@ -789,7 +790,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Metal Church",
-    "blurb": "Their 1984 debut was among the first American power/thrash records and Elektra's early metal signing."
+    "blurb": "From the Seattle area, long before flannel: sharp riffs, big dynamics and David Wayne's shriek. They sit right on the border between power metal and thrash."
   },
   {
     "id": "helloween",
@@ -801,7 +802,7 @@
     "genre": "heavy-metal",
     "inList": false,
     "wiki": "Helloween",
-    "blurb": "Their Keeper of the Seven Keys albums defined power metal's fast, melodic style."
+    "blurb": "Hamburg speed freaks who added melody, humor and then Michael Kiske. The Keeper albums are where European power metal starts counting."
   },
   {
     "id": "guns-n-roses",
@@ -813,7 +814,7 @@
     "genre": "hard-rock",
     "inList": false,
     "wiki": "Guns N' Roses",
-    "blurb": "Raw hard rock that outsold glam metal and helped end the Sunset Strip era."
+    "blurb": "Five scruffy players who brought danger back to Los Angeles rock. Appetite made the hairspray bands look like costume parties and sold by the truckload."
   },
   {
     "id": "gbh",
@@ -825,7 +826,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "G.B.H. (band)",
-    "blurb": "British hardcore punks whose fast, distorted sound was popular with early thrash fans."
+    "blurb": "Studded jackets, spiked hair and songs at a sprint. Birmingham's G.B.H. turns up on early thrashers' patches because their buzzsaw attack was worth stealing."
   },
   {
     "id": "black-flag",
@@ -837,7 +838,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "Black Flag (band)",
-    "blurb": "Pioneers of American hardcore whose relentless touring and heavy sound crossed into metal circles."
+    "blurb": "Greg Ginn's band slept on floors, toured nonstop and then slowed down when punk demanded speed. That heavy turn fed sludge, grunge and crossover."
   },
   {
     "id": "dead-kennedys",
@@ -849,7 +850,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "Dead Kennedys",
-    "blurb": "Jello Biafra's satirical hardcore band was a central voice of American punk, with songs often covered by thrash bands."
+    "blurb": "Jello Biafra's satire and East Bay Ray's twisted surf guitar made American punk smarter and nastier. Thrash kids wore the logo and learned the sneer."
   },
   {
     "id": "bad-brains",
@@ -861,7 +862,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "Bad Brains",
-    "blurb": "Black hardcore punk pioneers with extreme speed and technical skill, admired by metal and punk bands alike."
+    "blurb": "Jazz-fusion players from Washington who turned to punk and played it faster and better than anyone. Plenty of metal players went home and practiced harder."
   },
   {
     "id": "minor-threat",
@@ -873,7 +874,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "Minor Threat",
-    "blurb": "Their short, fast hardcore songs and straight edge ethos were widely imitated."
+    "blurb": "Ian MacKaye's band made short songs, a DIY label and straight edge matter. Slayer covered them, which tells you how far the noise traveled."
   },
   {
     "id": "suicidal-tendencies",
@@ -885,7 +886,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "Suicidal Tendencies",
-    "blurb": "Venice hardcore punks who became a crossover act, bridging skate punk and thrash metal."
+    "blurb": "Bandanas, skateboards and Mike Muir's motor mouth. They started as Venice hardcore punks and drifted into thrash, dragging a whole crowd across the line."
   },
   {
     "id": "dri",
@@ -897,7 +898,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "D.R.I. (band)",
-    "blurb": "Dirty Rotten Imbeciles' Crossover (1987) lent its name to the genre blending hardcore and thrash."
+    "blurb": "Texas punks who played absurdly fast, then added metal riffs and longer songs. Their 1987 album Crossover put the name on the meeting of the two scenes."
   },
   {
     "id": "corrosion-of-conformity",
@@ -909,7 +910,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "Corrosion of Conformity",
-    "blurb": "A hardcore band that moved toward heavy metal and Southern rock by the 1990s."
+    "blurb": "Raleigh hardcore kids who never hid their love of Sabbath. They went from crossover sprints to thick Southern grooves and sounded right doing both."
   },
   {
     "id": "cro-mags",
@@ -921,7 +922,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "Cro-Mags",
-    "blurb": "New York hardcore band whose heavy, metallic riffs shaped the metal-hardcore crossover."
+    "blurb": "Harley Flanagan and John Joseph brought street hardcore and metal muscle together on the Lower East Side. Every mosh breakdown since owes them something."
   },
   {
     "id": "agnostic-front",
@@ -933,7 +934,7 @@
     "genre": "punk",
     "inList": false,
     "wiki": "Agnostic Front",
-    "blurb": "The leading New York hardcore band, an early cross-over between the genres."
+    "blurb": "Roger Miret and Vinnie Stigma are New York hardcore's old guard. When they let thrash riffs in, the walls between the scenes got thinner."
   },
   {
     "id": "hellhammer",
@@ -945,7 +946,7 @@
     "genre": "extreme",
     "inList": false,
     "wiki": "Hellhammer",
-    "blurb": "Crude, murky and deliberately primitive, Hellhammer became one of the roots of black and death metal before evolving into Celtic Frost."
+    "blurb": "Tom Warrior's teenage noise machine was mocked on arrival and copied for decades. It became Celtic Frost, and black and death metal kept the demos."
   },
   {
     "id": "sodom",
@@ -957,7 +958,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Sodom (band)",
-    "blurb": "One of the German thrash trio, with raw, Venom-influenced early records."
+    "blurb": "Tom Angelripper's band started as Venom worshippers from coal country and became Germany's war-obsessed thrash bulldozer. With Kreator and Destruction, they make the big three."
   },
   {
     "id": "destruction",
@@ -969,7 +970,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Destruction (band)",
-    "blurb": "German thrash with a relentless, high-speed style led by Schmier."
+    "blurb": "Schmier's bark and Mike Sifringer's wiry riffs give German thrash its nervous energy. 'Mad Butcher' is the calling card, and it is still sharp."
   },
   {
     "id": "death-angel",
@@ -981,7 +982,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Death Angel",
-    "blurb": "Bay Area thrash band of Filipino-American cousins whose debut was made when they were teenagers."
+    "blurb": "Filipino-American cousins from the Bay Area who cut The Ultra-Violence with a 14-year-old on drums. They had more funk and imagination than most."
   },
   {
     "id": "nuclear-assault",
@@ -993,7 +994,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Nuclear Assault",
-    "blurb": "East Coast thrash with a mix of humor and politics from ex-Anthrax bassist Dan Lilker."
+    "blurb": "Dan Lilker left Anthrax and built something faster and angrier, with John Connelly shrieking about the bomb. The crossover crowd adopted them on sight."
   },
   {
     "id": "voivod",
@@ -1005,7 +1006,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Voivod (band)",
-    "blurb": "Canadian thrash band that moved into progressive and science-fiction themes."
+    "blurb": "Snow, science fiction and Piggy's dissonant chords. Voivod started as a noisy thrash gang from Quebec and turned into the strangest, smartest band in the room."
   },
   {
     "id": "flotsam-and-jetsam",
@@ -1017,7 +1018,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Flotsam and Jetsam (band)",
-    "blurb": "Phoenix thrash band, best known as the original home of Jason Newsted."
+    "blurb": "Too often filed as the band Jason Newsted left for Metallica. Doomsday for the Deceiver shows a tight, melodic thrash unit that deserves its own shelf space."
   },
   {
     "id": "forbidden",
@@ -1029,7 +1030,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Forbidden (band)",
-    "blurb": "Bay Area technical thrash band of the late-80s second wave."
+    "blurb": "Second-wave Bay Area players with chops to burn and Russ Anderson's high wail. Paul Bostaph drummed here before Slayer called."
   },
   {
     "id": "vio-lence",
@@ -1041,7 +1042,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Vio-lence",
-    "blurb": "Bay Area second-wave thrash whose singer Sean Killian and guitarist Phil Demmel later influenced the scene."
+    "blurb": "Frantic second-wave thrash with Sean Killian yapping over it. Guitarists Robb Flynn and Phil Demmel later turned up together in Machine Head."
   },
   {
     "id": "heathen",
@@ -1053,7 +1054,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Heathen (band)",
-    "blurb": "Bay Area thrash with a melodic, technical side."
+    "blurb": "Bay Area thrash for people who like melody and long solos. Lee Altus's riffing kept the band respected, and he later joined Exodus."
   },
   {
     "id": "sacred-reich",
@@ -1065,7 +1066,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Sacred Reich",
-    "blurb": "Phoenix thrash with socially conscious lyrics."
+    "blurb": "Phil Rind's Phoenix crew preferred politics to pentagrams and groove to blur. Ignorance is a lean, angry start that shows how far thrash spread."
   },
   {
     "id": "annihilator",
@@ -1077,7 +1078,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Annihilator (band)",
-    "blurb": "Jeff Waters' Canadian band, known for technical thrash with melody."
+    "blurb": "Jeff Waters is the band: riffs, leads and a revolving door of singers. Alice in Hell made Ottawa a stop on every guitar nerd's map."
   },
   {
     "id": "coroner",
@@ -1089,7 +1090,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Coroner (band)",
-    "blurb": "Swiss technical thrash trio with progressive leanings."
+    "blurb": "Former Celtic Frost roadies from Switzerland who played like conservatory dropouts with a grudge. Cold, precise and years ahead of the technical metal crowd."
   },
   {
     "id": "tankard",
@@ -1101,7 +1102,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Tankard (band)",
-    "blurb": "German thrash band known for beer-themed humor."
+    "blurb": "Frankfurt's beer enthusiasts, fronted by Gerre, have never pretended to be deep. The riffs are far tighter than the jokes, and the jokes keep coming."
   },
   {
     "id": "onslaught",
@@ -1113,7 +1114,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Onslaught (band)",
-    "blurb": "One of Britain's earliest and best thrash bands."
+    "blurb": "Bristol punks turned thrashers who gave Britain a horse in the race when most of the action was in California and Germany."
   },
   {
     "id": "sabbat",
@@ -1125,7 +1126,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Sabbat (English band)",
-    "blurb": "British thrash with fantasy and witchcraft themes."
+    "blurb": "Martin Walkyier crams pagan verse into every bar while Andy Sneap riffs underneath. Wordy British thrash, and Sneap went on to produce half of metal."
   },
   {
     "id": "artillery",
@@ -1137,7 +1138,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Artillery (band)",
-    "blurb": "Danish thrash band with a technical, European edge."
+    "blurb": "Denmark's thrash contenders, with twisting riffs and a taste for Eastern-sounding melody. By Inheritance is the one collectors pull out to show off."
   },
   {
     "id": "razor",
@@ -1149,7 +1150,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Razor (band)",
-    "blurb": "Canadian speed/thrash band, famed for its fast, raw sound."
+    "blurb": "Dave Carlo's downpicking hand is the attraction: Ontario speed metal with no frills and no brakes. Canada's thrash story is incomplete without them."
   },
   {
     "id": "whiplash",
@@ -1161,7 +1162,7 @@
     "genre": "thrash",
     "inList": false,
     "wiki": "Whiplash (band)",
-    "blurb": "Jersey thrash, inspired by early Slayer and Venom."
+    "blurb": "A New Jersey trio who heard Slayer and Venom and stepped on the gas. Power and Pain is primitive, breathless and exactly what the title promises."
   },
   {
     "id": "morbid-angel",
@@ -1173,7 +1174,7 @@
     "genre": "death",
     "inList": false,
     "wiki": "Morbid Angel",
-    "blurb": "Their technical, dark death metal, starting with Altars of Madness, helped define the Florida sound."
+    "blurb": "Trey Azagthoth's warped solos and Pete Sandoval's blast beats put Florida death metal in another league. Altars of Madness still sounds dangerous."
   },
   {
     "id": "napalm-death",
@@ -1185,7 +1186,7 @@
     "genre": "extreme",
     "inList": false,
     "wiki": "Napalm Death",
-    "blurb": "Their ultra-fast, short songs founded grindcore and made them a regular on John Peel's show."
+    "blurb": "Birmingham punks who shrank songs to seconds and gave grindcore its name and shape. John Peel loved them, and extreme metal has been catching up since."
   },
   {
     "id": "obituary",
@@ -1197,7 +1198,7 @@
     "genre": "death",
     "inList": false,
     "wiki": "Obituary (band)",
-    "blurb": "Their slow, groove-driven death metal, with John Tardy's distinctive voice, was one of the Florida scene's biggest sounds."
+    "blurb": "John Tardy's gurgling howl over slow, swampy grooves. Tampa had faster bands, but few hit this heavy, and Slowly We Rot set the tone."
   },
   {
     "id": "carcass",
@@ -1209,7 +1210,7 @@
     "genre": "extreme",
     "inList": false,
     "wiki": "Carcass (band)",
-    "blurb": "Grindcore band that moved into melodic death metal with Heartwork."
+    "blurb": "Medical-dictionary gore from Liverpool, followed by a real surprise: Bill Steer's melodies bloomed on Heartwork and helped invent melodic death metal."
   },
   {
     "id": "entombed",
@@ -1221,7 +1222,7 @@
     "genre": "death",
     "inList": false,
     "wiki": "Entombed (band)",
-    "blurb": "Their 1990 debut Left Hand Path defined the Swedish death metal sound."
+    "blurb": "Stockholm teenagers with a chainsaw guitar tone from Sunlight Studio. Left Hand Path gave Swedish death metal its sound, and half the world bought the pedal."
   },
   {
     "id": "deicide",
@@ -1233,7 +1234,7 @@
     "genre": "death",
     "inList": false,
     "wiki": "Deicide (band)",
-    "blurb": "Controversial Florida band known for blasphemous lyrics and fast, technical death metal."
+    "blurb": "Glen Benton's twin growl and shriek, the Hoffman brothers' frantic solos and blasphemy as a full-time job. The controversy was loud; the playing was tight."
   },
   {
     "id": "autopsy",
@@ -1245,7 +1246,7 @@
     "genre": "death",
     "inList": false,
     "wiki": "Autopsy (band)",
-    "blurb": "Their slow, gory, doom-inflected death metal was a landmark of the genre."
+    "blurb": "Chris Reifert drummed on Death's first album, then slowed things to a putrid crawl with his own band. Death-doom starts smelling right here."
   },
   {
     "id": "cannibal-corpse",
@@ -1257,7 +1258,7 @@
     "genre": "death",
     "inList": false,
     "wiki": "Cannibal Corpse",
-    "blurb": "Brutal death metal pioneers with graphic lyrics, long a top-selling extreme metal band."
+    "blurb": "Buffalo's most notorious export, with artwork that got them in trouble and riffs that kept them in business. Relentless, precise and enormously popular."
   },
   {
     "id": "bolt-thrower",
@@ -1269,7 +1270,7 @@
     "genre": "death",
     "inList": false,
     "wiki": "Bolt Thrower",
-    "blurb": "Warhammer-themed British death metal with heavy, mid-paced riffs."
+    "blurb": "Tank-tread riffs, Warhammer art and Jo Bench on bass. Coventry's war machine never chased speed for its own sake, which is why it hits so hard."
   },
   {
     "id": "atheist",
@@ -1281,7 +1282,7 @@
     "genre": "death",
     "inList": false,
     "wiki": "Atheist (band)",
-    "blurb": "Technical death metal pioneers with jazz influences."
+    "blurb": "Florida players who heard jazz and saw no reason to keep it out of death metal. Piece of Time is busy, odd and ahead of the pack."
   },
   {
     "id": "sarcofago",
@@ -1293,7 +1294,7 @@
     "genre": "extreme",
     "inList": false,
     "wiki": "Sarcófago",
-    "blurb": "Their 1987 debut I.N.R.I. was a notably extreme Brazilian record."
+    "blurb": "Corpse paint, bullet belts and blasphemy from Belo Horizonte. I.N.R.I. is crude as they come, and Norway's black metal kids were listening closely."
   },
   {
     "id": "mayhem",
@@ -1305,7 +1306,7 @@
     "genre": "extreme",
     "inList": false,
     "wiki": "Mayhem (band)",
-    "blurb": "One of the first Norwegian black metal bands, central to the genre's second wave."
+    "blurb": "Euronymous' cold, trebly riffing shaped the Norwegian sound. The band's history is grim and criminal; the music's place in black metal's second wave is beyond dispute."
   },
   {
     "id": "repulsion",
@@ -1317,7 +1318,7 @@
     "genre": "extreme",
     "inList": false,
     "wiki": "Repulsion (band)",
-    "blurb": "Their Horrified is an early grindcore and death metal landmark."
+    "blurb": "Flint kids who cut a filthy, blasting set in the mid-80s that surfaced as Horrified in 1989. Grindcore bands treat it like a manual."
   },
   {
     "id": "terrorizer",
@@ -1329,6 +1330,510 @@
     "genre": "extreme",
     "inList": false,
     "wiki": "Terrorizer (band)",
-    "blurb": "World Downfall (1989) is a landmark of American grindcore and death metal."
+    "blurb": "Jesse Pintado's riffs and Pete Sandoval's feet on World Downfall, one furious album that connects American death metal to grindcore."
+  },
+  {
+    "id": "pentagram",
+    "name": "Pentagram",
+    "origin": "Alexandria, Virginia, USA",
+    "country": "US",
+    "formed": "1971",
+    "ended": null,
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Pentagram (band)",
+    "blurb": "Bobby Liebling's band wrote Sabbath-weight riffs through the 1970s and barely got them out. The 1980s albums finally put Victor Griffin's enormous guitar on record."
+  },
+  {
+    "id": "saint-vitus",
+    "name": "Saint Vitus",
+    "origin": "Los Angeles, California, USA",
+    "country": "US",
+    "formed": "1978",
+    "ended": null,
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Saint Vitus (band)",
+    "blurb": "Played at a crawl on a punk label while California raced to thrash. Dave Chandler's fuzz and wah solos sound like an amp coming apart."
+  },
+  {
+    "id": "trouble",
+    "name": "Trouble",
+    "origin": "Aurora, Illinois, USA",
+    "country": "US",
+    "formed": "1979",
+    "ended": null,
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Trouble (band)",
+    "blurb": "Illinois doom with two guitars locked tight and Eric Wagner wailing over them. Sabbath is the root; the harmonies and the later psychedelia are their own."
+  },
+  {
+    "id": "candlemass",
+    "name": "Candlemass",
+    "origin": "Stockholm, Sweden",
+    "country": "SE",
+    "formed": "1984",
+    "ended": null,
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Candlemass (band)",
+    "blurb": "Leif Edling's Swedes made doom operatic: huge slow riffs, grand melodies and, once Messiah Marcolin arrived, a voice big enough to fill a cathedral."
+  },
+  {
+    "id": "witchfinder-general",
+    "name": "Witchfinder General",
+    "origin": "Stourbridge, England",
+    "country": "GB",
+    "formed": "1979",
+    "ended": "1984",
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Witchfinder General (band)",
+    "blurb": "The NWOBHM's doom holdouts, playing Sabbath worship while everyone else sped up. The sleeves caused more fuss than the riffs, which deserved better."
+  },
+  {
+    "id": "cathedral",
+    "name": "Cathedral",
+    "origin": "Coventry, England",
+    "country": "GB",
+    "formed": "1989",
+    "ended": "2013",
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Cathedral (band)",
+    "blurb": "Lee Dorrian quit Napalm Death, the fastest band around, and started one of the slowest. Later they found a swinging 1970s groove."
+  },
+  {
+    "id": "paradise-lost",
+    "name": "Paradise Lost",
+    "origin": "Halifax, England",
+    "country": "GB",
+    "formed": "1988",
+    "ended": null,
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Paradise Lost (band)",
+    "blurb": "Started in death-doom murk, then added strings, female vocals and Gregor Mackintosh's weeping lead lines. Much of gothic metal begins with that guitar."
+  },
+  {
+    "id": "my-dying-bride",
+    "name": "My Dying Bride",
+    "origin": "Bradford, England",
+    "country": "GB",
+    "formed": "1990",
+    "ended": null,
+    "genre": "doom",
+    "inList": false,
+    "wiki": "My Dying Bride",
+    "blurb": "Yorkshire misery done properly: death growls, spoken gloom, violin and very long songs. Aaron Stainthorpe sounds like he means every miserable line."
+  },
+  {
+    "id": "type-o-negative",
+    "name": "Type O Negative",
+    "origin": "Brooklyn, New York, USA",
+    "country": "US",
+    "formed": "1989",
+    "ended": "2010",
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Type O Negative",
+    "blurb": "Peter Steele's Brooklyn band crossed Sabbath sludge with Beatles melodies, goth keyboards and a very dry sense of humor. Miss the joke and you miss half."
+  },
+  {
+    "id": "sleep",
+    "name": "Sleep",
+    "origin": "San Jose, California, USA",
+    "country": "US",
+    "formed": "1990",
+    "ended": "1998",
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Sleep (band)",
+    "blurb": "Three Californians who took early Sabbath, turned the amps up and slowed everything further. Matt Pike's tone alone launched a lot of bands."
+  },
+  {
+    "id": "kyuss",
+    "name": "Kyuss",
+    "origin": "Palm Desert, California, USA",
+    "country": "US",
+    "formed": "1987",
+    "ended": "1995",
+    "genre": "doom",
+    "inList": false,
+    "wiki": "Kyuss",
+    "blurb": "Desert kids who played outdoor parties on generators. Josh Homme ran his guitar through bass amps, and stoner rock got its sound."
+  },
+  {
+    "id": "queensryche",
+    "name": "Queensrÿche",
+    "origin": "Bellevue, Washington, USA",
+    "country": "US",
+    "formed": "1981",
+    "ended": null,
+    "genre": "heavy-metal",
+    "inList": false,
+    "wiki": "Queensrÿche",
+    "blurb": "The thinking headbanger's band from the Seattle suburbs: Geoff Tate's siren of a voice, twin guitars and concepts that actually hold together."
+  },
+  {
+    "id": "savatage",
+    "name": "Savatage",
+    "origin": "Tarpon Springs, Florida, USA",
+    "country": "US",
+    "formed": "1979",
+    "ended": null,
+    "genre": "heavy-metal",
+    "inList": false,
+    "wiki": "Savatage",
+    "blurb": "Florida brothers Jon and Criss Oliva started as a bar-brawling metal band and grew into rock opera. Criss was a guitarist who deserved far more attention."
+  },
+  {
+    "id": "fates-warning",
+    "name": "Fates Warning",
+    "origin": "Hartford, Connecticut, USA",
+    "country": "US",
+    "formed": "1982",
+    "ended": null,
+    "genre": "heavy-metal",
+    "inList": false,
+    "wiki": "Fates Warning",
+    "blurb": "Began under Iron Maiden's spell and turned into progressive metal pioneers. Jim Matheos writes the twisting riffs; pick your singer, Arch or Alder."
+  },
+  {
+    "id": "wasp",
+    "name": "W.A.S.P.",
+    "origin": "Los Angeles, California, USA",
+    "country": "US",
+    "formed": "1982",
+    "ended": null,
+    "genre": "heavy-metal",
+    "inList": false,
+    "wiki": "W.A.S.P. (band)",
+    "blurb": "Blackie Lawless came on with raw meat and saw blades, then turned out to be a serious songwriter. Come for the shock, stay for the choruses."
+  },
+  {
+    "id": "riot",
+    "name": "Riot",
+    "origin": "New York City, USA",
+    "country": "US",
+    "formed": "1975",
+    "ended": null,
+    "genre": "heavy-metal",
+    "inList": false,
+    "wiki": "Riot V",
+    "blurb": "New York's great hard-luck band. Mark Reale kept it going through label trouble and singer changes, and the records are far better than the sales."
+  },
+  {
+    "id": "dream-theater",
+    "name": "Dream Theater",
+    "origin": "Boston, Massachusetts, USA",
+    "country": "US",
+    "formed": "1985",
+    "ended": null,
+    "genre": "heavy-metal",
+    "inList": false,
+    "wiki": "Dream Theater",
+    "blurb": "Berklee students with frightening chops who welded Rush and Iron Maiden together. The solos run long, but the hooks are better than detractors admit."
+  },
+  {
+    "id": "quiet-riot",
+    "name": "Quiet Riot",
+    "origin": "Los Angeles, California, USA",
+    "country": "US",
+    "formed": "1973",
+    "ended": null,
+    "genre": "heavy-metal",
+    "inList": false,
+    "wiki": "Quiet Riot",
+    "blurb": "Randy Rhoads's old band, rebuilt around Kevin DuBrow's big mouth. In 1983 they kicked the door open for the whole Sunset Strip."
+  },
+  {
+    "id": "twisted-sister",
+    "name": "Twisted Sister",
+    "origin": "Ho-Ho-Kus, New Jersey, USA",
+    "country": "US",
+    "formed": "1972",
+    "ended": "1988",
+    "genre": "heavy-metal",
+    "inList": false,
+    "wiki": "Twisted Sister",
+    "blurb": "Years of New York-area club work behind the makeup. Dee Snider writes shout-along anthems, and the band hits harder than the videos suggest."
+  },
+  {
+    "id": "darkthrone",
+    "name": "Darkthrone",
+    "origin": "Kolbotn, Norway",
+    "country": "NO",
+    "formed": "1986",
+    "ended": null,
+    "genre": "extreme",
+    "inList": false,
+    "wiki": "Darkthrone",
+    "blurb": "Began as a death metal band, then stripped everything to thin, cold black metal. Fenriz and Nocturno Culto made bad-sounding a deliberate art."
+  },
+  {
+    "id": "burzum",
+    "name": "Burzum",
+    "origin": "Bergen, Norway",
+    "country": "NO",
+    "formed": "1991",
+    "ended": null,
+    "genre": "extreme",
+    "inList": false,
+    "wiki": "Burzum",
+    "blurb": "One-man black metal of long, hypnotic songs, musically important. Its maker, Varg Vikernes, was convicted of murder and arson and has promoted racist views."
+  },
+  {
+    "id": "emperor",
+    "name": "Emperor",
+    "origin": "Notodden, Norway",
+    "country": "NO",
+    "formed": "1991",
+    "ended": null,
+    "genre": "extreme",
+    "inList": false,
+    "wiki": "Emperor (Norwegian band)",
+    "blurb": "Ihsahn and Samoth put keyboards on top of black metal fury and got something huge. Members were also caught up in the scene's violent crimes."
+  },
+  {
+    "id": "immortal",
+    "name": "Immortal",
+    "origin": "Bergen, Norway",
+    "country": "NO",
+    "formed": "1991",
+    "ended": null,
+    "genre": "extreme",
+    "inList": false,
+    "wiki": "Immortal (band)",
+    "blurb": "Abbath and Demonaz sing about the frozen realm of Blashyrkh, in full corpse paint, at tremendous speed, with more sense of fun than most of their neighbors."
+  },
+  {
+    "id": "enslaved",
+    "name": "Enslaved",
+    "origin": "Haugesund, Norway",
+    "country": "NO",
+    "formed": "1991",
+    "ended": null,
+    "genre": "extreme",
+    "inList": false,
+    "wiki": "Enslaved (band)",
+    "blurb": "Looked to Norse history instead of Satan, with long songs that already pointed toward the progressive band they later became."
+  },
+  {
+    "id": "satyricon",
+    "name": "Satyricon",
+    "origin": "Oslo, Norway",
+    "country": "NO",
+    "formed": "1991",
+    "ended": null,
+    "genre": "extreme",
+    "inList": false,
+    "wiki": "Satyricon (band)",
+    "blurb": "Satyr and Frost's band, which laced early black metal with acoustic guitar and medieval atmosphere before sharpening into something meaner."
+  },
+  {
+    "id": "rotting-christ",
+    "name": "Rotting Christ",
+    "origin": "Athens, Greece",
+    "country": "GR",
+    "formed": "1987",
+    "ended": null,
+    "genre": "extreme",
+    "inList": false,
+    "wiki": "Rotting Christ",
+    "blurb": "Sakis Tolis leads the flag bearers of Greek black metal: warmer, slower and far more melodic than the Norwegians were."
+  },
+  {
+    "id": "blasphemy",
+    "name": "Blasphemy",
+    "origin": "Vancouver, British Columbia, Canada",
+    "country": "CA",
+    "formed": "1984",
+    "ended": null,
+    "genre": "extreme",
+    "inList": false,
+    "wiki": "Blasphemy (band)",
+    "blurb": "Canadian savagery that piles black, death and grind into one blur. A starting point for what fans call war metal."
+  },
+  {
+    "id": "dismember",
+    "name": "Dismember",
+    "origin": "Stockholm, Sweden",
+    "country": "SE",
+    "formed": "1988",
+    "ended": null,
+    "genre": "death",
+    "inList": false,
+    "wiki": "Dismember (band)",
+    "blurb": "Stockholm death metal with the buzzsaw guitar tone turned all the way up and more melody than the gore suggests."
+  },
+  {
+    "id": "at-the-gates",
+    "name": "At the Gates",
+    "origin": "Gothenburg, Sweden",
+    "country": "SE",
+    "formed": "1990",
+    "ended": null,
+    "genre": "death",
+    "inList": false,
+    "wiki": "At the Gates",
+    "blurb": "Tomas Lindberg and the Björler brothers took death metal from knotty and strange to lean, melodic and lethal in just a few years."
+  },
+  {
+    "id": "suffocation",
+    "name": "Suffocation",
+    "origin": "Centereach, New York, USA",
+    "country": "US",
+    "formed": "1989",
+    "ended": null,
+    "genre": "death",
+    "inList": false,
+    "wiki": "Suffocation (band)",
+    "blurb": "Long Island band that welded technical riffing to crushing slowdowns. Every slam and brutal death metal act since owes it rent."
+  },
+  {
+    "id": "immolation",
+    "name": "Immolation",
+    "origin": "Yonkers, New York, USA",
+    "country": "US",
+    "formed": "1986",
+    "ended": null,
+    "genre": "death",
+    "inList": false,
+    "wiki": "Immolation (band)",
+    "blurb": "New York death metal that bends riffs into ugly, lopsided shapes. Ross Dolan's growl stays remarkably clear while Robert Vigna's guitar squeals."
+  },
+  {
+    "id": "incantation",
+    "name": "Incantation",
+    "origin": "Fair Lawn, New Jersey, USA",
+    "country": "US",
+    "formed": "1989",
+    "ended": null,
+    "genre": "death",
+    "inList": false,
+    "wiki": "Incantation (American band)",
+    "blurb": "John McEntee's band makes death metal from a cave floor: low, murky and lurching between blasting and doom without warning."
+  },
+  {
+    "id": "grave",
+    "name": "Grave",
+    "origin": "Visby, Sweden",
+    "country": "SE",
+    "formed": "1986",
+    "ended": null,
+    "genre": "death",
+    "inList": false,
+    "wiki": "Grave (band)",
+    "blurb": "From the island of Gotland with a guitar tone like a rusted plow. Less tune than Dismember, a good deal more weight."
+  },
+  {
+    "id": "in-flames",
+    "name": "In Flames",
+    "origin": "Gothenburg, Sweden",
+    "country": "SE",
+    "formed": "1990",
+    "ended": null,
+    "genre": "death",
+    "inList": false,
+    "wiki": "In Flames",
+    "blurb": "Put twin-guitar melodies and folk touches over death metal growls and helped give Gothenburg its signature sound, then kept moving toward bigger choruses."
+  },
+  {
+    "id": "dark-tranquillity",
+    "name": "Dark Tranquillity",
+    "origin": "Gothenburg, Sweden",
+    "country": "SE",
+    "formed": "1989",
+    "ended": null,
+    "genre": "death",
+    "inList": false,
+    "wiki": "Dark Tranquillity",
+    "blurb": "The most restless of the Gothenburg bands, with Mikael Stanne's rasp over guitar lines that rarely stop moving or repeat themselves."
+  },
+  {
+    "id": "asphyx",
+    "name": "Asphyx",
+    "origin": "Oldenzaal, Netherlands",
+    "country": "NL",
+    "formed": "1987",
+    "ended": null,
+    "genre": "death",
+    "inList": false,
+    "wiki": "Asphyx",
+    "blurb": "Dutch death metal that likes it slow and filthy, with Eric Daniels's cavernous riffs and Martin van Drunen's agonized shriek."
+  },
+  {
+    "id": "exhorder",
+    "name": "Exhorder",
+    "origin": "New Orleans, Louisiana, USA",
+    "country": "US",
+    "formed": "1986",
+    "ended": null,
+    "genre": "thrash",
+    "inList": false,
+    "wiki": "Exhorder",
+    "blurb": "New Orleans thrash with a swinging, down-tuned stomp. Play it next to Pantera and argue about who got there first."
+  },
+  {
+    "id": "holy-terror",
+    "name": "Holy Terror",
+    "origin": "Los Angeles, California, USA",
+    "country": "US",
+    "formed": "1985",
+    "ended": "1989",
+    "genre": "thrash",
+    "inList": false,
+    "wiki": "Holy Terror (band)",
+    "blurb": "Kurt Kilfelt left Agent Steel and built this: galloping speed metal with Keith Deen preaching over it like a street-corner prophet."
+  },
+  {
+    "id": "machine-head",
+    "name": "Machine Head",
+    "origin": "Oakland, California, USA",
+    "country": "US",
+    "formed": "1991",
+    "ended": null,
+    "genre": "thrash",
+    "inList": false,
+    "wiki": "Machine Head (band)",
+    "blurb": "Robb Flynn, formerly of Vio-lence, slowed thrash down, tuned it low and gave the 1990s a new kind of heavy."
+  },
+  {
+    "id": "demolition-hammer",
+    "name": "Demolition Hammer",
+    "origin": "Bronx, New York, USA",
+    "country": "US",
+    "formed": "1986",
+    "ended": null,
+    "genre": "thrash",
+    "inList": false,
+    "wiki": "Demolition Hammer",
+    "blurb": "Bronx thrash played with death metal force. Nothing subtle here, no ballads and no breathers, which is the entire appeal."
+  },
+  {
+    "id": "sadus",
+    "name": "Sadus",
+    "origin": "Antioch, California, USA",
+    "country": "US",
+    "formed": "1985",
+    "ended": null,
+    "genre": "thrash",
+    "inList": false,
+    "wiki": "Sadus",
+    "blurb": "Frantic Bay Area thrash built around Darren Travis's shriek and Steve Di Giorgio's fretless bass, which you can actually hear."
+  },
+  {
+    "id": "evildead",
+    "name": "Evildead",
+    "origin": "Los Angeles, California, USA",
+    "country": "US",
+    "formed": "1986",
+    "ended": null,
+    "genre": "thrash",
+    "inList": false,
+    "wiki": "Evildead",
+    "blurb": "Juan Garcia's post-Agent Steel thrash band: sharp, bouncy riffs and a comic-book sense of catastrophe, straight out of 1980s Los Angeles."
   }
 ]

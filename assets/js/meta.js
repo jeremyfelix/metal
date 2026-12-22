@@ -6,6 +6,7 @@ export const GENRES = [
   { id: 'hard-rock', label: 'Hard rock', short: 'Hard rock' },
   { id: 'punk', label: 'Punk', short: 'Punk' },
   { id: 'heavy-metal', label: 'Heavy metal', short: 'Heavy metal' },
+  { id: 'doom', label: 'Doom', short: 'Doom' },
   { id: 'nwobhm', label: 'NWOBHM', short: 'NWOBHM' },
   { id: 'thrash', label: 'Thrash', short: 'Thrash' },
   { id: 'death', label: 'Death metal', short: 'Death' },

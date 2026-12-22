@@ -7,10 +7,15 @@ import { artists } from "./gen-artists.mjs";
 import { meta } from "./gen-releases.mjs";
 import { events } from "./gen-events.mjs";
 import { artists2 } from "./gen-artists2.mjs";
+import { artists3 } from "./gen-artists3.mjs";
+import { artists4 } from "./gen-artists4.mjs";
 import { releases2a } from "./gen-releases2.mjs";
 import { releases2b } from "./gen-releases3.mjs";
+import { releases4 } from "./gen-releases4.mjs";
+import { releases5 } from "./gen-releases5.mjs";
 import { events2, removeEventIds } from "./gen-events2.mjs";
 import { events3 } from "./gen-events3.mjs";
+import { events4 } from "./gen-events4.mjs";
 import { artistWiki, releaseWiki } from "./gen-wiki.mjs";
 import { playlists } from "./gen-playlists.mjs";
 
@@ -28,8 +33,11 @@ const tsvArtists = new Set(tsv.map((l) => l.split("\t")[1]));
 const EXTREME = new Set(["celtic-frost", "bathory"]);
 const artistRows = artists.map(([id, name, origin, country, formed, ended, genre, inList, blurb]) =>
   ({ id, name, origin, country, formed, ended, genre: EXTREME.has(id) ? "extreme" : genre, inList, wiki: artistWiki[id], blurb }));
-for (const [id, name, origin, country, formed, ended, genre, blurb, wiki] of artists2)
+for (const [id, name, origin, country, formed, ended, genre, blurb, wiki] of [...artists2, ...artists3, ...artists4])
   artistRows.push({ id, name, origin, country, formed, ended, genre, inList: false, wiki, blurb });
+// Lanes sort by first release; these bands sort by a later year because their early records are a different genre.
+const LANE_FROM = { pantera: "1990" };
+for (const a of artistRows) if (LANE_FROM[a.id]) a.laneFrom = LANE_FROM[a.id];
 for (const a of artistRows) if (!a.wiki) throw new Error("no wiki for artist " + a.id);
 const byName = new Map(artistRows.map((a) => [a.name, a.id]));
 byName.set("Motley Crue", "motley-crue");
@@ -61,7 +69,7 @@ const releases = tsv.map((line) => {
 });
 if (!tsv.every((l) => l.split("\t")[0] in releaseWiki)) throw new Error("releaseWiki missing a TSV row");
 const known = new Set(releases.map((r) => r.id));
-for (const [artistId, title, d, type, lm, note, wiki] of [...releases2a, ...releases2b]) {
+for (const [artistId, title, d, type, lm, note, wiki] of [...releases2a, ...releases2b, ...releases4, ...releases5]) {
   const id = `${artistId}-${slug(title)}`;
   if (known.has(id)) throw new Error("duplicate release id " + id);
   known.add(id);
@@ -73,14 +81,16 @@ releases.sort((a, b) => a.date.localeCompare(b.date)); // stable: keeps TSV orde
 
 const drop = new Set(removeEventIds);
 for (const id of removeEventIds) if (!events.some((e) => e[0] === id)) throw new Error("no event " + id);
-const evs = [...events.filter((e) => !drop.has(e[0])), ...events2, ...events3].map(([id, d, title, description, category, artistIds, importance]) => ({
+const evs = [...events.filter((e) => !drop.has(e[0])), ...events2, ...events3, ...events4].map(([id, d, title, description, category, artistIds, importance]) => ({
   id, date: full(d), datePrecision: precOf(d), title, description, category, artistIds, importance }));
 evs.sort((a, b) => a.date.localeCompare(b.date));
 
 out("artists.json", artistRows);
 out("releases.json", releases);
 out("events.json", evs);
-const dateOf = new Map(releases.map((r) => [r.id, r.date]));
+// Partial dates sort mid-period, like the timeline does, so a year-only album does not jump to January.
+const sortDate = (r) => (r.datePrecision === "year" ? r.date.slice(0, 4) + "-07-02" : r.datePrecision === "month" ? r.date.slice(0, 7) + "-16" : r.date);
+const dateOf = new Map(releases.map((r) => [r.id, sortDate(r)]));
 const lists = playlists.map((p) => {
   for (const [rid] of p.items) if (!dateOf.has(rid)) throw new Error(`playlist ${p.id}: unknown release ${rid}`);
   const items = p.items.map(([releaseId, note], i) => ({ releaseId, note: note ?? null, i }))

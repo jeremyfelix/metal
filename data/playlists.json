@@ -2,566 +2,656 @@
   {
     "id": "roots-of-thrash",
     "title": "Roots of Thrash",
-    "description": "The records that the Big Four and the Bay Area bands grew up on, from Sabbath's doom to Venom's noise and the punk speed of Discharge. In release order.",
+    "description": "What the Big Four and the Bay Area kids had spinning: heavy riffs, British speed, punk spite and Satan. In release order.",
     "items": [
       {
         "releaseId": "deep-purple-deep-purple-in-rock",
-        "note": "Fast, aggressive guitar and organ, and Ian Gillan's screams."
+        "note": "Blackmore attacks, Gillan shrieks, and 'Speed King' announces the pace to beat."
       },
       {
         "releaseId": "black-sabbath-paranoid",
-        "note": "The template for heavy riffs and dark themes."
+        "note": "Start with Iommi. Every palm-muted chug on this list owes him rent."
       },
       {
         "releaseId": "budgie-never-turn-your-back-on-a-friend",
-        "note": "Includes 'Breadfan', which Metallica later covered."
+        "note": "Welsh power trio whose 'Breadfan' Metallica later borrowed and barely had to speed up."
       },
       {
         "releaseId": "judas-priest-sad-wings-of-destiny",
-        "note": "The twin-guitar attack and operatic vocals that became a metal template."
+        "note": "Two guitars trading jabs under Halford's siren. 'Victim of Changes' is the lesson."
       },
       {
         "releaseId": "ramones-ramones",
-        "note": "Fourteen songs in under thirty minutes: speed and brevity that thrash took up."
+        "note": "Downstrokes all the way. Thrash rhythm players learned their wrist work somewhere."
       },
       {
         "releaseId": "motorhead-overkill",
-        "note": "Its double-bass-drum title track is often cited as an ancestor of speed metal."
+        "note": "Philthy Animal's double kick on the title track is where the galloping turns into flooring it."
       },
       {
         "releaseId": "iron-maiden-iron-maiden",
-        "note": "NWOBHM energy with a punk edge."
+        "note": "Steve Harris up front, Di'Anno snarling, and songs like 'Phantom of the Opera' with many rooms."
       },
       {
         "releaseId": "diamond-head-lightning-to-the-nations",
-        "note": "Metallica covered songs from it, including 'Am I Evil?'."
+        "note": "Riffs that change gear mid-song. Metallica practically moved in, starting with 'Am I Evil?'."
       },
       {
         "releaseId": "venom-welcome-to-hell",
-        "note": "Raw and deliberately extreme, a blueprint for thrash, death and black metal."
+        "note": "Badly played, badly recorded and thrilling. 'Witching Hour' is thrash before thrash had a name."
       },
       {
         "releaseId": "discharge-hear-nothing-see-nothing-say-nothing",
-        "note": "The d-beat that punks and thrash bands imitated."
+        "note": "That pounding d-beat and a wall of distortion, borrowed by punks and metalheads alike."
       },
       {
         "releaseId": "mercyful-fate-melissa",
-        "note": "King Diamond's falsetto and intricate twin-guitar riffs."
+        "note": "King Diamond's falsetto is optional to love. Those twisting riffs in 'Evil' are not."
       },
       {
         "releaseId": "misfits-earth-a-d-wolfs-blood",
-        "note": "Includes 'Green Hell', which Metallica covered on Garage Days Re-Revisited."
+        "note": "Horror punk at a dead sprint. 'Green Hell' later turned up in Metallica's hands."
       }
     ]
   },
   {
     "id": "big-four-1983-1988",
     "title": "The Big Four, 1983–1988",
-    "description": "Metallica, Slayer, Megadeth and Anthrax in their first great run, in release order.",
+    "description": "Metallica, Slayer, Megadeth and Anthrax in their first great run, shoving each other faster. In release order.",
     "items": [
       {
         "releaseId": "metallica-kill-em-all",
-        "note": "The debut that kicked off American thrash."
+        "note": "'Whiplash' and 'Seek and Destroy': the starting pistol, played by people in a hurry."
       },
       {
         "releaseId": "slayer-show-no-mercy",
-        "note": "Slayer's debut, on Metal Blade."
+        "note": "Maiden gallop with horns on. 'Black Magic' is the first sign of real trouble."
       },
       {
         "releaseId": "anthrax-fistful-of-metal",
-        "note": "Anthrax's raw debut with singer Neil Turbin, including 'Metal Thrashing Mad' and 'Deathrider'."
+        "note": "Neil Turbin wails, Scott Ian chugs. 'Metal Thrashing Mad' and 'Deathrider' show the engine."
       },
       {
         "releaseId": "slayer-haunting-the-chapel",
-        "note": "Slayer's first EP, with 'Chemical Warfare' and a darker, faster sound."
+        "note": "Short and crucial: 'Chemical Warfare' is where Lombardo takes off and Slayer turns evil properly."
       },
       {
         "releaseId": "metallica-ride-the-lightning",
-        "note": "Acoustic passages and more complex songs."
+        "note": "'Fight Fire with Fire' flattens, then 'Fade to Black' proves thrash can do sorrow."
       },
       {
         "releaseId": "slayer-hell-awaits",
-        "note": "Longer, faster and darker songs that set up Reign in Blood."
+        "note": "Backwards chanting, long winding songs and a fog of reverb. The last time Slayer sprawled."
       },
       {
         "releaseId": "megadeth-killing-is-my-business-and-business-is-good",
-        "note": "Recorded on a tiny budget, with intricate riffing."
+        "note": "A jazz-fusion drummer, a furious Mustaine and no budget. Frantic in the best way."
       },
       {
         "releaseId": "anthrax-spreading-the-disease",
-        "note": "The first Anthrax album with singer Joey Belladonna."
+        "note": "Joey Belladonna arrives and Anthrax gets a singer with air under him. 'Madhouse' proves it."
       },
       {
         "releaseId": "metallica-master-of-puppets",
-        "note": "The last album with Cliff Burton."
+        "note": "'Battery' to 'Damage, Inc.' with Cliff Burton's 'Orion' in between. Peak of the run."
       },
       {
         "releaseId": "megadeth-peace-sells-but-whos-buying",
-        "note": "Megadeth's second album, with the title track and 'Wake Up Dead'."
+        "note": "Ellefson's bass hook, Poland's slippery leads and Mustaine's sneer. Their personality arrives whole."
       },
       {
         "releaseId": "slayer-reign-in-blood",
-        "note": "A 29-minute classic produced by Rick Rubin."
+        "note": "Rick Rubin strips the fog off. 'Angel of Death' starts and you do not breathe until the rain."
       },
       {
         "releaseId": "anthrax-among-the-living",
-        "note": "Anthrax's breakthrough, with 'Caught in a Mosh' and 'I Am the Law'."
+        "note": "Gang shouts, Stephen King and Judge Dredd. 'Caught in a Mosh' is the pit in song form."
       },
       {
         "releaseId": "megadeth-so-far-so-good-so-what",
-        "note": "Includes 'In My Darkest Hour'."
+        "note": "Murky mix, great moments: 'In My Darkest Hour' is Mustaine at his most wounded."
       },
       {
         "releaseId": "slayer-south-of-heaven",
-        "note": "A slower, more atmospheric follow-up to Reign in Blood."
+        "note": "Slayer hits the brakes and finds menace there. The title track creeps instead of charging."
       },
       {
         "releaseId": "metallica-and-justice-for-all",
-        "note": "The first album with Jason Newsted, and a famously dry mix."
+        "note": "The bass has gone missing, and 'Blackened' and 'One' survive the surgery anyway."
       }
     ]
   },
   {
     "id": "bay-area-thrash",
     "title": "Bay Area Thrash",
-    "description": "San Francisco Bay Area thrash, from Metallica's relocation through the second wave, in release order.",
+    "description": "The scene around San Francisco, where the riffs were crunchy and the pits were hostile. In release order.",
     "items": [
       {
         "releaseId": "metallica-ride-the-lightning",
-        "note": "Metallica had relocated to the Bay Area in early 1983."
+        "note": "The Los Angeles transplants show the neighbors how big this music can get."
       },
       {
         "releaseId": "exodus-bonded-by-blood",
-        "note": "A landmark of Bay Area thrash."
+        "note": "Gary Holt's riffs and Paul Baloff's lunatic bark. This is what the pit sounded like."
       },
       {
         "releaseId": "possessed-seven-churches",
-        "note": "Widely cited as a foundational death metal album."
+        "note": "High school kids play so hard that death metal falls out. Try 'The Exorcist'."
       },
       {
         "releaseId": "testament-the-legacy",
-        "note": "Melodic thrash led by Chuck Billy's vocals."
+        "note": "The scene's best combination of chug, melody and lead guitar, straight out of the gate."
       },
       {
         "releaseId": "death-angel-the-ultra-violence",
-        "note": "Made by teenagers, with a ten-minute title track."
+        "note": "Absurdly young and already tricky. 'Kill as One' is the one to yell along with."
       },
       {
         "releaseId": "heathen-breaking-the-silence",
-        "note": null
+        "note": "Real singing over twin-guitar precision, for anyone who likes thrash with its Maiden showing."
       },
       {
         "releaseId": "exodus-pleasures-of-the-flesh",
-        "note": "The first Exodus album with Steve Souza."
+        "note": "Steve Souza takes over from Baloff, yapping and snarling. Holt's right hand never blinks."
       },
       {
         "releaseId": "testament-the-new-order",
-        "note": "A tighter second album."
+        "note": "'Into the Pit' is a set of instructions. Follow them carefully."
       },
       {
         "releaseId": "vio-lence-eternal-nightmare",
-        "note": "Second-wave thrash."
+        "note": "Second-wave speed with no manners. The guitars are a buzz saw and the vocals worse."
       },
       {
         "releaseId": "forbidden-forbidden-evil",
-        "note": "Technical Bay Area thrash."
+        "note": "High notes, hard turns and a young Paul Bostaph making everyone else look slow."
       },
       {
         "releaseId": "testament-practice-what-you-preach",
-        "note": "A third album with a sharper, heavy sound."
+        "note": "Cleaner, groovier and more serious, with Skolnick's jazz habit starting to peek through."
       },
       {
         "releaseId": "vio-lence-oppressing-the-masses",
-        "note": "More technical playing."
+        "note": "Better chops, same bad temper. A late, overlooked blast from the second wave."
       }
     ]
   },
   {
     "id": "teutonic-thrash",
     "title": "Teutonic Thrash",
-    "description": "The German thrash trio of Kreator, Sodom and Destruction, plus Tankard, in release order.",
+    "description": "Kreator, Sodom and Destruction, plus Tankard holding the beers. German thrash, rougher and nastier, in release order.",
     "items": [
       {
         "releaseId": "destruction-sentence-of-death",
-        "note": "Destruction's first EP."
+        "note": "Where the German attack gets its legs: thin, frantic and full of Sifringer's crooked riffs."
       },
       {
         "releaseId": "sodom-in-the-sign-of-evil",
-        "note": "Raw, Venom-inspired debut EP."
+        "note": "Barely in control, which is the appeal. Black metal filed this one away for later."
       },
       {
         "releaseId": "destruction-infernal-overkill",
-        "note": "A raw, fast debut."
+        "note": "The riff writing jumps a level. Play 'Invincible Force' and count the corners."
       },
       {
         "releaseId": "kreator-endless-pain",
-        "note": "Raw debut on the Noise label."
+        "note": "Three teenagers from Essen play as though the studio clock is on fire."
       },
       {
         "releaseId": "sodom-obsessed-by-cruelty",
-        "note": "Sodom's first album."
+        "note": "Murk, clatter and growling. Not the place to start, very much the place to wallow."
       },
       {
         "releaseId": "tankard-zombie-attack",
-        "note": "Debut with party-themed lyrics."
+        "note": "The comic relief, and a better gallop than the drinking jokes would suggest."
       },
       {
         "releaseId": "kreator-pleasure-to-kill",
-        "note": "Extremely fast and brutal, it helped lay the ground for death metal."
+        "note": "The fastest, meanest thing here. 'Riot of Violence' hands Ventor the mic to great effect."
       },
       {
         "releaseId": "kreator-terrible-certainty",
-        "note": "A tighter, more technical sound."
+        "note": "Sharper riffs and a second guitarist. The chaos starts marching in formation."
       },
       {
         "releaseId": "sodom-persecution-mania",
-        "note": "Fast and technical."
+        "note": "Sodom learns to swing the hammer straight. The Motörhead cover shows the bloodline."
       },
       {
         "releaseId": "sodom-agent-orange",
-        "note": "Lyrics about the Vietnam War."
+        "note": "Angelripper's Vietnam fixation peaks, with choruses big enough for a festival field."
       },
       {
         "releaseId": "kreator-extreme-aggression",
-        "note": "A tighter, more focused sound."
+        "note": "Lean, punchy and clearly recorded. The title track does exactly what it promises."
       },
       {
         "releaseId": "kreator-coma-of-souls",
-        "note": "A more mature, melodic album."
+        "note": "Melody creeps into the leads while Petrozza keeps spitting. A fine place to end the decade."
       }
     ]
   },
   {
     "id": "nwobhm-essentials",
     "title": "NWOBHM Essentials",
-    "description": "The New Wave of British Heavy Metal, from the first tape to Maiden's breakthrough, in release order.",
+    "description": "The New Wave of British Heavy Metal: denim, patches, small labels and huge ambitions. In release order.",
     "items": [
       {
         "releaseId": "saxon-saxon",
-        "note": "Saxon's debut."
+        "note": "A band still finding itself, but 'Stallions of the Highway' already has the bikes revving."
       },
       {
         "releaseId": "iron-maiden-the-soundhouse-tapes",
-        "note": "Self-released EP, helped by Neal Kay's Soundhouse sound system."
+        "note": "Three songs, cheaply cut, that made record companies pick up the phone. 'Prowler' kicks."
       },
       {
         "releaseId": "saxon-wheels-of-steel",
-        "note": "An NWOBHM landmark."
+        "note": "Biff Byford sings about bikes, trains and planes. '747' is the singalong."
       },
       {
         "releaseId": "iron-maiden-iron-maiden",
-        "note": "Maiden's debut with Paul Di'Anno."
+        "note": "Scrappier than what followed, and some of us like it that way. 'Running Free' swaggers."
       },
       {
         "releaseId": "girlschool-demolition",
-        "note": "Debut by the all-female band."
+        "note": "Tough, fast rock and roll with Motörhead's friendship and none of the fuss."
       },
       {
         "releaseId": "tygers-of-pan-tang-wild-cat",
-        "note": null
+        "note": "Jess Cox's shout and Robb Weir's rough guitar, before the lineup got polished."
       },
       {
         "releaseId": "diamond-head-lightning-to-the-nations",
-        "note": "The self-released 'White Album'."
+        "note": "Sold in a plain sleeve, stuffed with better riffs than bands with real budgets."
       },
       {
         "releaseId": "angel-witch-angel-witch",
-        "note": "The title track is an NWOBHM classic."
+        "note": "Gloomy, occult and catchy. Kevin Heybourne's title track is a pub full of raised fists."
       },
       {
         "releaseId": "raven-rock-until-you-drop",
-        "note": "Debut of the high-speed trio."
+        "note": "The Gallagher brothers play like the amps are chasing them. Athletic rock, they called it."
       },
       {
         "releaseId": "tank-filth-hounds-of-hades",
-        "note": "Raw, Motörhead-influenced debut."
+        "note": "Algy Ward barks, Fast Eddie Clarke produces, and the Motörhead grime comes free."
       },
       {
         "releaseId": "iron-maiden-the-number-of-the-beast",
-        "note": "The first Maiden album with Bruce Dickinson."
+        "note": "Bruce Dickinson walks in and the underground scene goes to the arenas."
       },
       {
         "releaseId": "saxon-power-and-the-glory",
-        "note": "A classic of the movement's later years."
+        "note": "Nigel Glockler drives harder and the Yorkshiremen sound built for big American rooms."
       }
     ]
   },
   {
     "id": "crossover",
     "title": "Crossover: Hardcore Meets Thrash",
-    "description": "Hardcore punk bands that picked up metal riffs and thrash bands that took up punk speed, in release order.",
+    "description": "Short hair meets long hair in the same pit: hardcore bands grabbing metal riffs and thrashers stealing punk speed. In release order.",
     "items": [
       {
         "releaseId": "black-flag-damaged",
-        "note": "A landmark of American hardcore."
+        "note": "Rollins joins, Ginn's guitar curdles, and 'Rise Above' gives everybody something to shout."
       },
       {
         "releaseId": "bad-brains-bad-brains",
-        "note": "Cassette-only debut of ultra-fast hardcore."
+        "note": "Faster and tighter than anyone had a right to be. 'Banned in D.C.' still scorches."
       },
       {
         "releaseId": "discharge-hear-nothing-see-nothing-say-nothing",
-        "note": "Defined the d-beat."
+        "note": "The beat every crossover drummer keeps in a back pocket, delivered without a smile."
       },
       {
         "releaseId": "suicidal-tendencies-suicidal-tendencies",
-        "note": "Venice hardcore with 'Institutionalized'."
+        "note": "Mike Muir rants about wanting one Pepsi. Skate punks and metalheads both claimed him."
       },
       {
         "releaseId": "dri-dealing-with-it",
-        "note": null
+        "note": "Texans in transit, playing blur-speed songs and starting to let riffs take root."
       },
       {
         "releaseId": "sod-speak-english-or-die",
-        "note": "Thrash, hardcore and crude humor from members of Anthrax."
+        "note": "Anthrax members and Billy Milano being obnoxious on purpose. The riffs are enormous."
       },
       {
         "releaseId": "corrosion-of-conformity-animosity",
-        "note": "A fast, heavy hardcore album."
+        "note": "North Carolina punks with Sabbath in the blood. 'Loss for Words' is the bridge."
       },
       {
         "releaseId": "agnostic-front-cause-for-alarm",
-        "note": "A thrash-influenced New York album."
+        "note": "Skinhead hardcore gets metal guitars. 'The Eliminator' is the proof, and purists grumbled."
       },
       {
         "releaseId": "cro-mags-the-age-of-quarrel",
-        "note": "Hardcore with metal riffs."
+        "note": "New York muscle: 'We Gotta Know' opens and the breakdowns do the rest."
       },
       {
         "releaseId": "dri-crossover",
-        "note": "Marked D.R.I.'s turn toward metal."
+        "note": "The album that handed the movement its name, with longer songs and thicker chug."
       },
       {
         "releaseId": "suicidal-tendencies-how-will-i-laugh-tomorrow-when-i-cant-even-smile-today",
-        "note": "Thrash-flavored crossover."
+        "note": "Longer songs, real solos from Rocky George, and Muir still arguing with himself."
       },
       {
         "releaseId": "slayer-undisputed-attitude",
-        "note": "Slayer's album of punk covers."
+        "note": "Slayer tips its cap to punk. Uneven, but it shows where the speed came from."
       }
     ]
   },
   {
     "id": "birth-of-death-metal",
     "title": "Birth of Death Metal",
-    "description": "From Possessed and Kreator to the Florida and Stockholm scenes, in release order.",
+    "description": "From Possessed and Kreator to the swamps of Florida and the studios of Stockholm. In release order.",
     "items": [
       {
         "releaseId": "possessed-seven-churches",
-        "note": "Widely cited as a foundational death metal album."
+        "note": "Jeff Becerra's growl, plus a closing song called 'Death Metal'. Case made."
       },
       {
         "releaseId": "kreator-pleasure-to-kill",
-        "note": "Thrash pushed to extremes."
+        "note": "Thrash on the edge of collapse. Plenty of future growlers wore this one out."
       },
       {
         "releaseId": "death-scream-bloody-gore",
-        "note": "Widely called the first true death metal album."
+        "note": "Chuck Schuldiner and Chris Reifert lay out the blueprint: gore, tremolo and no mercy."
       },
       {
         "releaseId": "death-leprosy",
-        "note": "Cemented the Florida death metal sound."
-      },
-      {
-        "releaseId": "obituary-slowly-we-rot",
-        "note": "Slow, heavy, groove-based debut."
+        "note": "Heavier and clearer. 'Pull the Plug' is the song to hand a newcomer."
       },
       {
         "releaseId": "autopsy-severed-survival",
-        "note": "A slow, gory, influential debut."
+        "note": "Sickly, loose and doomy, a welcome antidote to everyone chasing speed."
       },
       {
         "releaseId": "morbid-angel-altars-of-madness",
-        "note": "A landmark of American death metal."
+        "note": "Speed, precision and solos from another planet. The bar goes way up."
+      },
+      {
+        "releaseId": "obituary-slowly-we-rot",
+        "note": "Proof that death metal can crawl and still terrify. Tardy sounds barely human."
       },
       {
         "releaseId": "entombed-left-hand-path",
-        "note": "The defining Swedish death metal album."
+        "note": "Sweden answers with that buzzing pedal tone and songs with punk still in them."
       },
       {
         "releaseId": "deicide-deicide",
-        "note": "Florida debut with blasphemous themes."
+        "note": "Benton's doubled vocals sound like a whole congregation of the wrong kind."
       },
       {
         "releaseId": "cannibal-corpse-eaten-back-to-life",
-        "note": "Brutal death metal debut."
+        "note": "Splatter-movie lyrics over thrashy riffs. Subtlety leaves the building for good."
       },
       {
         "releaseId": "obituary-cause-of-death",
-        "note": "A heavier, more technical album."
+        "note": "Fatter and sharper, with James Murphy's leads cutting clean through the sludge."
       },
       {
         "releaseId": "death-human",
-        "note": "A step toward progressive and technical death metal."
+        "note": "Schuldiner gets brainy, with Cynic players in tow, and never looks back."
       }
     ]
   },
   {
     "id": "black-grind-origins",
     "title": "Black / Grind Origins",
-    "description": "Venom's noise, Hellhammer's primitivism, Bathory's raw sound, and the grindcore that followed, in release order.",
+    "description": "Two ugly family trees from the same compost: Venom and Hellhammer's offspring on one side, grindcore on the other. In release order.",
     "items": [
       {
         "releaseId": "venom-black-metal",
-        "note": "Gave an entire genre its name."
+        "note": "The name, the attitude and 'Countess Bathory'. Musicianship was never the point."
       },
       {
         "releaseId": "hellhammer-apocalyptic-raids",
-        "note": "Crude and deliberately cruel."
+        "note": "Caveman riffs from Switzerland that sound better every year. 'Triumph of Death' wallows."
       },
       {
         "releaseId": "bathory-bathory",
-        "note": "Raw, Venom-inspired debut."
+        "note": "One Swede turns Venom's party into something cold and lonely."
       },
       {
         "releaseId": "celtic-frost-to-mega-therion",
-        "note": "Avant-garde extreme metal with an H. R. Giger cover."
+        "note": "Hellhammer grown up and dressed for the opera, without losing the dirt."
       },
       {
         "releaseId": "napalm-death-scum",
-        "note": "The founding grindcore record."
+        "note": "Songs shrink to seconds and the drums turn into a solid sheet."
       },
       {
         "releaseId": "sarcofago-i-n-r-i",
-        "note": "A Brazilian extreme-metal landmark."
+        "note": "Belo Horizonte goes further than almost anyone: blast, spikes and blasphemy."
       },
       {
         "releaseId": "mayhem-deathcrush",
-        "note": "Early Norwegian extreme metal."
+        "note": "Norway's first real shriek from the basement. Short, vile and very consequential."
       },
       {
         "releaseId": "carcass-reek-of-putrefaction",
-        "note": "A gory grindcore debut."
+        "note": "Grind with a medical dictionary. Good luck making out a single word."
       },
       {
         "releaseId": "bathory-blood-fire-death",
-        "note": "A turn toward epic Viking themes."
+        "note": "Atmosphere and grandeur enter the picture, and black metal gets a horizon."
       },
       {
         "releaseId": "repulsion-horrified",
-        "note": "An early grindcore and death metal landmark."
+        "note": "Fuzz bass, blast beats and horror films, the missing link between grind and death."
       },
       {
         "releaseId": "terrorizer-world-downfall",
-        "note": "Fast, brutal grindcore."
+        "note": "The tightest thing on the grind side, thanks to Sandoval's machine-like feet."
       },
       {
         "releaseId": "bathory-hammerheart",
-        "note": null
+        "note": "Quorthon leaves the screeching behind for slow hymns, and a second lineage starts."
       },
       {
         "releaseId": "mayhem-de-mysteriis-dom-sathanas",
-        "note": "Often named a foundational album of Norwegian black metal."
+        "note": "The second wave's thesis: tremolo picking, cathedral gloom and a truly strange singer."
       }
     ]
   },
   {
     "id": "thrash-goes-big-1990-1994",
     "title": "Thrash Goes Big, 1990–1994",
-    "description": "Thrash and groove metal at their commercial peak, from Rust in Peace to Far Beyond Driven, in release order.",
+    "description": "The years thrash and its groove-heavy offspring hit the charts, some bands speeding up and others slowing down. In release order.",
     "items": [
       {
         "releaseId": "pantera-cowboys-from-hell",
-        "note": "Major-label debut and a groove-driven new sound."
+        "note": "Texas shows up with a tighter, meaner swing, and everyone else has to answer it."
       },
       {
         "releaseId": "anthrax-persistence-of-time",
-        "note": "A darker Anthrax album."
+        "note": "The jokes stop. 'Got the Time', a Joe Jackson cover, is the sprint in a brooding set."
       },
       {
         "releaseId": "megadeth-rust-in-peace",
-        "note": "Marty Friedman's arrival made it Megadeth's technical peak."
+        "note": "'Holy Wars' and 'Hangar 18' back to back. Marty Friedman makes the impossible sound casual."
       },
       {
         "releaseId": "slayer-seasons-in-the-abyss",
-        "note": "Heavy, mid-tempo late-era Slayer."
+        "note": "'War Ensemble' tears out of the gate, then the title track shows Slayer can brood too."
       },
       {
         "releaseId": "sepultura-arise",
-        "note": "Sepultura's fourth album, a blend of thrash and death."
+        "note": "Morrisound crunch and Brazilian fury. 'Dead Embryonic Cells' is the one that bites."
       },
       {
         "releaseId": "metallica-metallica",
-        "note": "The 'Black Album' brought Metallica to a mass audience."
+        "note": "Bob Rock slows it down and blows it up. 'Sad but True' weighs a ton."
       },
       {
         "releaseId": "pantera-vulgar-display-of-power",
-        "note": "The groove-metal landmark."
+        "note": "The point where groove stops being a detour and becomes the main road."
       },
       {
         "releaseId": "testament-the-ritual",
-        "note": null
+        "note": "The melodic swing for the fences. Better than its reputation if you like solos."
       },
       {
         "releaseId": "megadeth-countdown-to-extinction",
-        "note": "A big commercial success with a more melodic style."
+        "note": "Tighter songs, radio polish and 'Symphony of Destruction'. Simpler, not dumber."
       },
       {
         "releaseId": "anthrax-sound-of-white-noise",
-        "note": "The first album with John Bush."
+        "note": "John Bush brings grit and soul, and 'Only' is one hell of an introduction."
       },
       {
         "releaseId": "sepultura-chaos-a-d",
-        "note": "Groove-driven, political thrash."
+        "note": "Speed traded for stomp. 'Refuse/Resist' sounds like a riot with a drummer."
       },
       {
         "releaseId": "pantera-far-beyond-driven",
-        "note": "Debuted at number one on the Billboard 200."
+        "note": "Proof that something this hostile could top the American chart without softening anything."
       }
     ]
   },
   {
     "id": "speed-kills-starter",
     "title": "Speed Kills Starter",
-    "description": "The twelve albums to hear first, from Sabbath to Rust in Peace, in release order.",
+    "description": "Twelve albums to hear first, from Sabbath to Rust in Peace, mostly one per band because Metallica gets two. In release order.",
     "items": [
       {
         "releaseId": "black-sabbath-paranoid",
-        "note": "Sabbath's breakthrough, with 'War Pigs' and 'Iron Man'."
+        "note": "Where the riff gets heavy. 'War Pigs' alone is an education."
+      },
+      {
+        "releaseId": "judas-priest-sad-wings-of-destiny",
+        "note": "Twin guitars and Halford's full range, before the leather. 'The Ripper' is three minutes of theater."
       },
       {
         "releaseId": "motorhead-ace-of-spades",
-        "note": "A speed-metal anthem and Motörhead's best-known album."
+        "note": "Lemmy's bass as a weapon. Play the title track, then keep going."
       },
       {
         "releaseId": "iron-maiden-the-number-of-the-beast",
-        "note": "Twin guitars and Dickinson's voice."
+        "note": "Galloping bass, harmony guitars and Dickinson's air-raid voice. 'Hallowed Be Thy Name' seals it."
       },
       {
-        "releaseId": "metallica-kill-em-all",
-        "note": "The start of American thrash."
+        "releaseId": "venom-black-metal",
+        "note": "Sloppy, loud and hugely fun. Every extreme band raided this shed."
       },
       {
         "releaseId": "metallica-ride-the-lightning",
-        "note": null
+        "note": "The quickest way to learn that thrash has brains. 'Creeping Death' for the fist."
       },
       {
         "releaseId": "exodus-bonded-by-blood",
-        "note": "A landmark of Bay Area thrash."
+        "note": "Metallica's rowdy neighbors, with less polish and more broken furniture."
       },
       {
         "releaseId": "metallica-master-of-puppets",
-        "note": "The last album with Cliff Burton."
-      },
-      {
-        "releaseId": "megadeth-peace-sells-but-whos-buying",
-        "note": null
+        "note": "Eight songs, long and exact. The title track is the riff exam."
       },
       {
         "releaseId": "slayer-reign-in-blood",
-        "note": "Speed and brutality in under thirty minutes."
+        "note": "Under half an hour. Clear the schedule anyway, you will want it twice."
+      },
+      {
+        "releaseId": "kreator-pleasure-to-kill",
+        "note": "The German correction for anyone who thinks American thrash got violent enough."
       },
       {
         "releaseId": "anthrax-among-the-living",
-        "note": "East Coast thrash with humor and hooks."
-      },
-      {
-        "releaseId": "death-scream-bloody-gore",
-        "note": "Widely called the first true death metal album."
+        "note": "New York's mosh manual, and proof that fast music can grin."
       },
       {
         "releaseId": "megadeth-rust-in-peace",
-        "note": "Thrash at its most technical."
+        "note": "The finish line: dizzying guitar work that still sticks in your head."
+      }
+    ]
+  },
+  {
+    "id": "doom-low-and-slow",
+    "title": "Doom: Low and Slow",
+    "description": "The other direction. Same Sabbath roots, a fraction of the speed, twice the weight. In release order.",
+    "items": [
+      {
+        "releaseId": "black-sabbath-black-sabbath",
+        "note": "Rain, a bell and three notes Iommi could have built a whole career on."
+      },
+      {
+        "releaseId": "black-sabbath-master-of-reality",
+        "note": "Strings slacked, everything thicker. 'Into the Void' is the doom starter kit."
+      },
+      {
+        "releaseId": "witchfinder-general-death-penalty",
+        "note": "Midlands Sabbath devotees with rougher edges and a sleeve that caused a fuss."
+      },
+      {
+        "releaseId": "trouble-psalm-9",
+        "note": "Twin-guitar gloom from Chicago, and Eric Wagner wailing scripture like he means it."
+      },
+      {
+        "releaseId": "pentagram-relentless",
+        "note": "Bobby Liebling's haunted croon over riffs that had waited years for a proper album."
+      },
+      {
+        "releaseId": "candlemass-epicus-doomicus-metallicus",
+        "note": "Sweden goes operatic and enormous. 'Solitude' is where to drop the needle."
+      },
+      {
+        "releaseId": "saint-vitus-born-too-late",
+        "note": "Wino joins, Dave Chandler's fuzz sags, and punk label SST puts it out anyway."
+      },
+      {
+        "releaseId": "candlemass-nightfall",
+        "note": "Messiah Marcolin's huge vibrato takes over. 'Bewitched' is doom you can sing."
+      },
+      {
+        "releaseId": "paradise-lost-gothic",
+        "note": "Death growls, orchestration and a woman's voice: the gloom gets velvet curtains."
+      },
+      {
+        "releaseId": "cathedral-forest-of-equilibrium",
+        "note": "Lee Dorrian quits grinding and slows down until the riffs nearly stop moving."
+      },
+      {
+        "releaseId": "sleep-sleeps-holy-mountain",
+        "note": "Matt Pike's amps cooking, Sabbath worship with no apology. 'Dragonaut' rides."
+      }
+    ]
+  },
+  {
+    "id": "norwegian-black-metal",
+    "title": "Norway and the Second Wave",
+    "description": "Tremolo picking, frostbitten production and shrieks from a small Norwegian scene that changed extreme metal's sound. In release order.",
+    "items": [
+      {
+        "releaseId": "mayhem-deathcrush",
+        "note": "The rough draft: thrashier than what followed, with Euronymous's nasty tone already in place."
+      },
+      {
+        "releaseId": "darkthrone-a-blaze-in-the-northern-sky",
+        "note": "Death metal skin half shed. Long songs, cold riffs and Celtic Frost grunts."
+      },
+      {
+        "releaseId": "burzum-burzum",
+        "note": "One-man murk built on repetition, with a shriek that sounds far off and freezing."
+      },
+      {
+        "releaseId": "immortal-pure-holocaust",
+        "note": "A blur of blasting and tremolo that turns speed into a snowstorm."
+      },
+      {
+        "releaseId": "darkthrone-transilvanian-hunger",
+        "note": "One riff, one beat, hypnosis. The thinnest production here and the most copied."
+      },
+      {
+        "releaseId": "emperor-in-the-nightside-eclipse",
+        "note": "Keyboards go symphonic without smothering the guitars. 'I Am the Black Wizards' towers."
+      },
+      {
+        "releaseId": "burzum-hvis-lyset-tar-oss",
+        "note": "Four long pieces where riffs circle until you lose track of the clock."
+      },
+      {
+        "releaseId": "mayhem-de-mysteriis-dom-sathanas",
+        "note": "Dense, ringing riffs, relentless drums and Attila's ghoul liturgy. Start with 'Freezing Moon'."
       }
     ]
   }
