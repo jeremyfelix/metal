@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "artists": {
     "jimi-hendrix": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jimi_Hendrix_%281967%29_%28cropped%29.jpg/960px-Jimi_Hendrix_%281967%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -2170,9 +2170,9 @@
       "page": "https://en.wikipedia.org/wiki/Blizzard_of_Ozz"
     },
     "diamond-head-lightning-to-the-nations": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Solid_white.svg/330px-Solid_white.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/3b/DiamondHeadLightningToTheNations.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "width": 300,
-      "height": 300,
+      "height": 298,
       "page": "https://en.wikipedia.org/wiki/Lightning_to_the_Nations"
     },
     "motorhead-ace-of-spades": {
@@ -2481,12 +2481,6 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Let's_Start_a_War"
     },
-    "witchfinder-general-friends-of-hell": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/c/c9/Witchfinder_General_Friends_of_Hell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/Friends_of_Hell"
-    },
     "queensryche-queensryche": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/57/Queensryche_-_Queensryche_EP_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -2636,6 +2630,12 @@
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Bark_at_the_Moon"
+    },
+    "witchfinder-general-friends-of-hell": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c9/Witchfinder_General_Friends_of_Hell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Friends_of_Hell"
     },
     "misfits-earth-a-d-wolfs-blood": {
       "src": "https://upload.wikimedia.org/wikipedia/en/8/80/Misfits_-_Earth_A.D._cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -2865,12 +2865,6 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Hallow's_Victim"
     },
-    "trouble-the-skull": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/a/a3/Trouble_-_The_Skull.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 300,
-      "height": 300,
-      "page": "https://en.wikipedia.org/wiki/The_Skull_(album)"
-    },
     "wasp-the-last-command": {
       "src": "https://upload.wikimedia.org/wikipedia/en/7/7f/Lastcommand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -2912,6 +2906,12 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Possessed_(Venom_album)"
+    },
+    "trouble-the-skull": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/a/a3/Trouble_-_The_Skull.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/The_Skull_(album)"
     },
     "slayer-hell-awaits": {
       "src": "https://upload.wikimedia.org/wikipedia/en/8/82/SlayerHellAwaits.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3045,12 +3045,6 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Cause_for_Alarm_(album)"
     },
-    "saint-vitus-born-too-late": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/d/d6/Saint_Vitus_-_Born_Too_Late.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/Born_Too_Late"
-    },
     "queensryche-rage-for-order": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/1a/Queensryche_-_Rage_for_Order_cover_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -3171,6 +3165,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Somewhere_in_Time_(Iron_Maiden_album)"
     },
+    "saint-vitus-born-too-late": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/d6/Saint_Vitus_-_Born_Too_Late.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Born_Too_Late"
+    },
     "metal-church-the-dark": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/1c/MetalChurch-TheDark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -3230,12 +3230,6 @@
       "width": 320,
       "height": 320,
       "page": "https://en.wikipedia.org/wiki/Day_of_Reckoning_(Pentagram_album)"
-    },
-    "trouble-run-to-the-light": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/d/d0/Trouble_-_Run_To_The_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/Run_to_the_Light"
     },
     "motorhead-rock-n-roll": {
       "src": "https://upload.wikimedia.org/wikipedia/en/a/ad/Mot%C3%B6rhead_-_Rock_n_Roll_%281987%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3345,6 +3339,12 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Scum_(Napalm_Death_album)"
     },
+    "trouble-run-to-the-light": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/d0/Trouble_-_Run_To_The_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Run_to_the_Light"
+    },
     "guns-n-roses-appetite-for-destruction": {
       "src": "https://upload.wikimedia.org/wikipedia/en/6/60/GunsnRosesAppetiteforDestructionalbumcover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
@@ -3375,12 +3375,6 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/The_%245.98_E.P._%E2%80%93_Garage_Days_Re-Revisited"
     },
-    "savatage-hall-of-the-mountain-king": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/8/8e/SavatageMountainKing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/Hall_of_the_Mountain_King_(album)"
-    },
     "ramones-halfway-to-sanity": {
       "src": "https://upload.wikimedia.org/wikipedia/en/b/be/Ramones_-_Halfway_to_Sanity_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 317,
@@ -3392,6 +3386,12 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Terrible_Certainty"
+    },
+    "savatage-hall-of-the-mountain-king": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/8e/SavatageMountainKing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Hall_of_the_Mountain_King_(album)"
     },
     "tankard-chemical-invasion": {
       "src": "https://upload.wikimedia.org/wikipedia/en/8/84/Chemcal_Invasion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3452,12 +3452,6 @@
       "width": 318,
       "height": 312,
       "page": "https://en.wikipedia.org/wiki/I'm_the_Man_(EP)"
-    },
-    "sadus-illusions": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/4/4d/Sadus-Illusions.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/Illusions_(Sadus_album)"
     },
     "sabbat-history-of-a-time-to-come": {
       "src": "https://upload.wikimedia.org/wikipedia/en/f/f6/Shoat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3548,6 +3542,12 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Dimension_Hatr%C3%B6ss"
+    },
+    "sadus-illusions": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/4/4d/Sadus-Illusions.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Illusions_(Sadus_album)"
     },
     "slayer-south-of-heaven": {
       "src": "https://upload.wikimedia.org/wikipedia/en/f/f1/Slayer_South_of_Heaven_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3651,11 +3651,11 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Tales_of_Creation"
     },
-    "evildead-annihilation-of-civilization": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/a/ae/Annihilation_of_Civilization.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "wasp-the-headless-children": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Headless_Children_%28W.A.S.P._album_-_cover_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
       "height": 300,
-      "page": "https://en.wikipedia.org/wiki/Annihilation_of_Civilization"
+      "page": "https://en.wikipedia.org/wiki/The_Headless_Children"
     },
     "dark-angel-leave-scars": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/5e/Leavescars.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3674,12 +3674,6 @@
       "width": 322,
       "height": 309,
       "page": "https://en.wikipedia.org/wiki/Blessing_in_Disguise_(Metal_Church_album)"
-    },
-    "wasp-the-headless-children": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Headless_Children_%28W.A.S.P._album_-_cover_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 300,
-      "height": 300,
-      "page": "https://en.wikipedia.org/wiki/The_Headless_Children"
     },
     "sepultura-beneath-the-remains": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/51/Sepultura_-_Beneath_the_Remains.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3753,17 +3747,17 @@
       "height": 319,
       "page": "https://en.wikipedia.org/wiki/Rotting_(EP)"
     },
-    "fates-warning-perfect-symmetry": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/b/bc/Perfect_symmetry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 300,
-      "height": 300,
-      "page": "https://en.wikipedia.org/wiki/Perfect_Symmetry_(Fates_Warning_album)"
-    },
     "testament-practice-what-you-preach": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/1a/Testament_-_Practice_What_You_Preach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Practice_What_You_Preach"
+    },
+    "fates-warning-perfect-symmetry": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/b/bc/Perfect_symmetry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Perfect_Symmetry_(Fates_Warning_album)"
     },
     "atheist-piece-of-time": {
       "src": "https://upload.wikimedia.org/wikipedia/en/c/c8/Atheist_-_Piece_of_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3776,6 +3770,12 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Dr._Feelgood_(album)"
+    },
+    "evildead-annihilation-of-civilization": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/a/ae/Annihilation_of_Civilization.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Annihilation_of_Civilization"
     },
     "coroner-no-more-color": {
       "src": "https://upload.wikimedia.org/wikipedia/en/7/79/Nomorecolor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3843,17 +3843,11 @@
       "height": 280,
       "page": "https://en.wikipedia.org/wiki/Trouble_(Trouble_album)"
     },
-    "demolition-hammer-tortured-existence": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/e/e0/Tortured_Existence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/Tortured_Existence"
-    },
-    "sadus-swallowed-in-black": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/b/b9/Sadus-sib.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 317,
-      "height": 315,
-      "page": "https://en.wikipedia.org/wiki/Swallowed_in_Black"
+    "queensryche-empire": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c2/Queensryche_-_Empire_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Empire_(Queensr%C3%BFche_album)"
     },
     "death-spiritual-healing": {
       "src": "https://upload.wikimedia.org/wikipedia/en/0/06/Spiritual_Healing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -3933,12 +3927,6 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Harmony_Corruption"
     },
-    "queensryche-empire": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/c/c2/Queensryche_-_Empire_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 300,
-      "height": 300,
-      "page": "https://en.wikipedia.org/wiki/Empire_(Queensr%C3%BFche_album)"
-    },
     "annihilator-never-neverland": {
       "src": "https://upload.wikimedia.org/wikipedia/en/0/06/Never%2C_Neverland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -3956,6 +3944,18 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Persistence_of_Time"
+    },
+    "demolition-hammer-tortured-existence": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/e/e0/Tortured_Existence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Tortured_Existence"
+    },
+    "sadus-swallowed-in-black": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/b/b9/Sadus-sib.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 315,
+      "page": "https://en.wikipedia.org/wiki/Swallowed_in_Black"
     },
     "judas-priest-painkiller": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/16/Judaspainkiller.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -4017,6 +4017,18 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Coma_of_Souls"
     },
+    "cathedral-forest-of-equilibrium": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/2/27/CathedralForestOfEquilibrium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Forest_of_Equilibrium"
+    },
+    "immolation-dawn-of-possession": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/38/Immolationdawnofpossession.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 317,
+      "height": 314,
+      "page": "https://en.wikipedia.org/wiki/Dawn_of_Possession"
+    },
     "darkthrone-soulside-journey": {
       "src": "https://upload.wikimedia.org/wikipedia/en/d/d7/Darkthrone_-_Soulside_Journey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
@@ -4047,12 +4059,6 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Gothic_(Paradise_Lost_album)"
     },
-    "asphyx-the-rack": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/a/a9/Aspyhx_-_The_Rack.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/The_Rack_(album)"
-    },
     "sepultura-arise": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/15/Sepultura_-_Arise_1991.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 302,
@@ -4064,6 +4070,12 @@
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Victims_of_Deception"
+    },
+    "asphyx-the-rack": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/a/a9/Aspyhx_-_The_Rack.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/The_Rack_(album)"
     },
     "autopsy-mental-funeral": {
       "src": "https://upload.wikimedia.org/wikipedia/en/3/3c/Autopsy_mental_funeral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -4113,12 +4125,6 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Mental_Vortex"
     },
-    "immolation-dawn-of-possession": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/3/38/Immolationdawnofpossession.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 317,
-      "height": 314,
-      "page": "https://en.wikipedia.org/wiki/Dawn_of_Possession"
-    },
     "atheist-unquestionable-presence": {
       "src": "https://upload.wikimedia.org/wikipedia/en/7/7d/Unquestionablepresence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
@@ -4137,17 +4143,17 @@
       "height": 315,
       "page": "https://en.wikipedia.org/wiki/No_More_Tears"
     },
-    "savatage-streets-a-rock-opera": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/8/81/StreetsARockOpera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/Streets:_A_Rock_Opera"
-    },
     "suffocation-effigy-of-the-forgotten": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/11/EffigyoftheForgotten.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 304,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Effigy_of_the_Forgotten"
+    },
+    "savatage-streets-a-rock-opera": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/81/StreetsARockOpera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Streets:_A_Rock_Opera"
     },
     "death-human": {
       "src": "https://upload.wikimedia.org/wikipedia/en/a/a9/Human_Album.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -4185,24 +4191,6 @@
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/Clandestine_(album)"
     },
-    "cathedral-forest-of-equilibrium": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/2/27/CathedralForestOfEquilibrium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/Forest_of_Equilibrium"
-    },
-    "exhorder-the-law": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/f/fd/Exhorder_-_The_Law.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 315,
-      "height": 315,
-      "page": "https://en.wikipedia.org/wiki/The_Law_(Exhorder_album)"
-    },
-    "demolition-hammer-epidemic-of-violence": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/c/c6/EpidemicOfViolence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 320,
-      "height": 320,
-      "page": "https://en.wikipedia.org/wiki/Epidemic_of_Violence"
-    },
     "pantera-vulgar-display-of-power": {
       "src": "https://upload.wikimedia.org/wikipedia/en/1/12/PanteraVulgarDisplayofPower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -4221,11 +4209,29 @@
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Burzum_(album)"
     },
+    "exhorder-the-law": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/fd/Exhorder_-_The_Law.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 315,
+      "height": 315,
+      "page": "https://en.wikipedia.org/wiki/The_Law_(Exhorder_album)"
+    },
+    "demolition-hammer-epidemic-of-violence": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/c6/EpidemicOfViolence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 320,
+      "page": "https://en.wikipedia.org/wiki/Epidemic_of_Violence"
+    },
     "obituary-the-end-complete": {
       "src": "https://upload.wikimedia.org/wikipedia/en/d/d1/The_End_Complete_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/The_End_Complete"
+    },
+    "my-dying-bride-as-the-flower-withers": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/7/7d/As_the_Flower_Withers_Album_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/As_the_Flower_Withers"
     },
     "incantation-onward-to-golgotha": {
       "src": "https://upload.wikimedia.org/wikipedia/en/5/53/Incantation_onward.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -4250,12 +4256,6 @@
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Utopia_Banished"
-    },
-    "my-dying-bride-as-the-flower-withers": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/7/7d/As_the_Flower_Withers_Album_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 300,
-      "height": 300,
-      "page": "https://en.wikipedia.org/wiki/As_the_Flower_Withers"
     },
     "wasp-the-crimson-idol": {
       "src": "https://upload.wikimedia.org/wikipedia/en/7/75/Waspcrimsonidol.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -4287,17 +4287,17 @@
       "height": 311,
       "page": "https://en.wikipedia.org/wiki/Blues_for_the_Red_Sun"
     },
-    "dream-theater-images-and-words": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dream_Theater_-_Images_and_Words.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 300,
-      "height": 300,
-      "page": "https://en.wikipedia.org/wiki/Images_and_Words"
-    },
     "immortal-diabolical-fullmoon-mysticism": {
       "src": "https://upload.wikimedia.org/wikipedia/en/6/6f/DiabolicalFullmoonMysticism.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 316,
       "height": 316,
       "page": "https://en.wikipedia.org/wiki/Diabolical_Fullmoon_Mysticism"
+    },
+    "dream-theater-images-and-words": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dream_Theater_-_Images_and_Words.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Images_and_Words"
     },
     "megadeth-countdown-to-extinction": {
       "src": "https://upload.wikimedia.org/wikipedia/en/0/00/Countdown_album_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -4581,6 +4581,12 @@
       "height": 304,
       "page": "https://en.wikipedia.org/wiki/Youthanasia"
     },
+    "morbid-angel-domination": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/f6/Morbid_Angel_-_Domination.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Domination_(Morbid_Angel_album)"
+    },
     "van-halen-balance": {
       "src": "https://upload.wikimedia.org/wikipedia/en/e/e7/Van_Halen_-_Balance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "width": 300,
@@ -4598,12 +4604,6 @@
       "width": 320,
       "height": 320,
       "page": "https://en.wikipedia.org/wiki/Once_upon_the_Cross"
-    },
-    "morbid-angel-domination": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/f/f6/Morbid_Angel_-_Domination.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 316,
-      "height": 316,
-      "page": "https://en.wikipedia.org/wiki/Domination_(Morbid_Angel_album)"
     },
     "immortal-battles-in-the-north": {
       "src": "https://upload.wikimedia.org/wikipedia/en/c/c8/Battles_In_The_North.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -4718,6 +4718,26 @@
       "width": 300,
       "height": 300,
       "page": "https://en.wikipedia.org/wiki/October_Rust"
+    }
+  },
+  "songs": {
+    "buffalo--shylock": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/67/VolcanicRocksmall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 202,
+      "height": 200,
+      "page": "https://en.wikipedia.org/wiki/Volcanic_Rock_(album)"
+    },
+    "queen--stone-cold-crazy": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/f4/Queen_Sheer_Heart_Attack.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 316,
+      "height": 316,
+      "page": "https://en.wikipedia.org/wiki/Sheer_Heart_Attack"
+    },
+    "heart--barracuda": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/6/61/Heart_-_Little_Queen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300,
+      "page": "https://en.wikipedia.org/wiki/Little_Queen"
     }
   }
 }
