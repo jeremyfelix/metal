@@ -86,8 +86,16 @@ export function shareUrl(title, ids) {
   return location.origin + location.pathname + location.search + h;
 }
 
+/** Site link that opens a curated playlist (it is already on the site, so only its id is needed). */
+export const curatedUrl = (id) => location.origin + location.pathname + location.search + '#view=playlists&pl=c:' + encodeURIComponent(id);
+
+/** The releases behind a playlist's items, each once, in order (songs can share an album or have none). */
+export const releasesOf = (items) => [...new Set(items.map((i) => i.rel).filter(Boolean))];
+
 // ---------- text export + clipboard ----------
 export const playlistText = (rels) => rels.map((r) => `${r.artist ? r.artist.name : 'Unknown'} – ${r.title} (${new Date(r.t).getUTCFullYear()})`).join('\n');
+
+export const songsText = (songs) => songs.map((s) => `${s.title} – ${s.artist} (${s.album}, ${s.year})`).join('\n');
 
 /** Copy text; falls back to selecting a textarea. Resolves to 'copied' or 'selected'. */
 export async function copyText(text, fallbackArea) {
@@ -102,22 +110,25 @@ export async function copyText(text, fallbackArea) {
 }
 
 // ---------- listen-on links ----------
-export function listenUrls(rel) {
-  const q = encodeURIComponent(`${rel.artist ? rel.artist.name : ''} ${rel.title}`.trim());
+// `x` is a release or a playlist song: both have title and appleUrl; a song's artist is a plain name.
+const artistOf = (x) => (typeof x.artist === 'string' ? x.artist : x.artist ? x.artist.name : '');
+export function listenUrls(x) {
+  const q = encodeURIComponent(`${artistOf(x)} ${x.title}`.trim());
   return [
     ['Spotify', `https://open.spotify.com/search/${q}`],
-    ['Apple Music', rel.appleUrl || `https://music.apple.com/us/search?term=${q}`],
+    ['Apple Music', x.appleUrl || `https://music.apple.com/us/search?term=${q}`],
     ['YouTube Music', `https://music.youtube.com/search?q=${q}`],
   ];
 }
-export function listenLinks(rel, cls) {
+export function listenLinks(x, cls) {
   const wrap = document.createElement('span');
   wrap.className = 'listen ' + (cls || '');
-  for (const [name, href] of listenUrls(rel)) {
+  for (const [name, href] of listenUrls(x)) {
     const a = document.createElement('a');
     a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = name;
     a.className = 'listen-link';
-    a.setAttribute('aria-label', `${name}: search for ${rel.title} by ${rel.artist ? rel.artist.name : ''} (opens in a new tab)`);
+    const exactSong = typeof x.artist === 'string' && href === x.appleUrl;
+    a.setAttribute('aria-label', `${name}: ${exactSong ? 'play' : 'search for'} ${x.title} by ${artistOf(x)} (opens in a new tab)`);
     wrap.appendChild(a);
   }
   return wrap;

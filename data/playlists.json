@@ -55,6 +55,231 @@
     ]
   },
   {
+    "id": "roots-of-thrash-songs",
+    "title": "Roots of Thrash: The Songs",
+    "description": "The single tracks that pointed the way, including plenty from albums that otherwise headed somewhere else. In release order.",
+    "kind": "songs",
+    "appleUrl": "https://music.apple.com/us/playlist/roots-of-thrash/pl.u-qxEYDTDvKk7",
+    "items": [
+      {
+        "songId": "deep-purple--fireball",
+        "song": "Fireball",
+        "artist": "Deep Purple",
+        "album": "Fireball",
+        "year": 1971,
+        "releaseId": "deep-purple-fireball",
+        "note": "Ian Paice plays it with a second kick drum, reportedly borrowed from Keith Moon's kit, and the band hangs on for dear life."
+      },
+      {
+        "songId": "black-sabbath--children-of-the-grave",
+        "song": "Children of the Grave",
+        "artist": "Black Sabbath",
+        "album": "Master of Reality",
+        "year": 1971,
+        "releaseId": "black-sabbath-master-of-reality",
+        "note": "Iommi tunes down and gallops anyway. Half of heavy metal's right-hand technique is in here."
+      },
+      {
+        "songId": "budgie--breadfan",
+        "song": "Breadfan",
+        "artist": "Budgie",
+        "album": "Never Turn Your Back on a Friend",
+        "year": 1973,
+        "releaseId": "budgie-never-turn-your-back-on-a-friend",
+        "note": "A frantic, circling riff from a Welsh trio in 1973. Metallica covered it and hardly had to change a thing."
+      },
+      {
+        "songId": "buffalo--shylock",
+        "song": "Shylock",
+        "artist": "Buffalo",
+        "album": "Volcanic Rock",
+        "year": 1973,
+        "releaseId": null,
+        "note": "Sydney's answer to Sabbath, with a fast, crunchy riff that gets to 'Symptom of the Universe' territory two years early."
+      },
+      {
+        "songId": "queen--stone-cold-crazy",
+        "song": "Stone Cold Crazy",
+        "artist": "Queen",
+        "album": "Sheer Heart Attack",
+        "year": 1974,
+        "releaseId": null,
+        "note": "Yes, Queen. Two minutes of clipped, breathless riffing in 1974, and Metallica later won a Grammy with it."
+      },
+      {
+        "songId": "black-sabbath--symptom-of-the-universe",
+        "song": "Symptom of the Universe",
+        "artist": "Black Sabbath",
+        "album": "Sabotage",
+        "year": 1975,
+        "releaseId": "black-sabbath-sabotage",
+        "note": "Chug, chug, stab. If you had to name one riff as thrash's grandfather, start the argument here."
+      },
+      {
+        "songId": "led-zeppelin--achilles-last-stand",
+        "song": "Achilles Last Stand",
+        "artist": "Led Zeppelin",
+        "album": "Presence",
+        "year": 1976,
+        "releaseId": "led-zeppelin-presence",
+        "note": "Ten minutes at a flat gallop, with Bonham kicking holes in the floor. Zeppelin's most metal moment by a distance."
+      },
+      {
+        "songId": "ramones--blitzkrieg-bop",
+        "song": "Blitzkrieg Bop",
+        "artist": "Ramones",
+        "album": "Ramones",
+        "year": 1976,
+        "releaseId": "ramones-ramones",
+        "note": "All downstrokes, no solo, gone in just over two minutes. Rhythm guitarists were paying attention."
+      },
+      {
+        "songId": "judas-priest--dissident-aggressor",
+        "song": "Dissident Aggressor",
+        "artist": "Judas Priest",
+        "album": "Sin After Sin",
+        "year": 1977,
+        "releaseId": "judas-priest-sin-after-sin",
+        "note": "The meanest thing on an album that also has a Joan Baez cover. Slayer took it for South of Heaven."
+      },
+      {
+        "songId": "heart--barracuda",
+        "song": "Barracuda",
+        "artist": "Heart",
+        "album": "Little Queen",
+        "year": 1977,
+        "releaseId": null,
+        "note": "That galloping riff belongs in this company, and Ann Wilson sounds ready to bite someone."
+      },
+      {
+        "songId": "judas-priest--exciter",
+        "song": "Exciter",
+        "artist": "Judas Priest",
+        "album": "Stained Class",
+        "year": 1978,
+        "releaseId": "judas-priest-stained-class",
+        "note": "Les Binks opens with a double-kick charge and Halford goes through the ceiling. Speed metal, in 1978."
+      },
+      {
+        "songId": "rainbow--kill-the-king",
+        "song": "Kill the King",
+        "artist": "Rainbow",
+        "album": "Long Live Rock 'n' Roll",
+        "year": 1978,
+        "releaseId": "rainbow-long-live-rock-n-roll",
+        "note": "Blackmore, Dio and Cozy Powell at full tilt on an album that slows down elsewhere. Heathen covered it."
+      },
+      {
+        "songId": "motorhead--overkill",
+        "song": "Overkill",
+        "artist": "Motörhead",
+        "album": "Overkill",
+        "year": 1979,
+        "releaseId": "motorhead-overkill",
+        "note": "Two false endings, because once was not enough. The double kick here changed what drummers thought was allowed."
+      },
+      {
+        "songId": "saxon--motorcycle-man",
+        "song": "Motorcycle Man",
+        "artist": "Saxon",
+        "album": "Wheels of Steel",
+        "year": 1980,
+        "releaseId": "saxon-wheels-of-steel",
+        "note": "Biff Byford and a riff with the throttle stuck open. Saxon rarely went this fast again."
+      },
+      {
+        "songId": "iron-maiden--phantom-of-the-opera",
+        "song": "Phantom of the Opera",
+        "artist": "Iron Maiden",
+        "album": "Iron Maiden",
+        "year": 1980,
+        "releaseId": "iron-maiden-iron-maiden",
+        "note": "Seven minutes of gear changes and twin leads. Every long thrash song with too many riffs has this in its blood."
+      },
+      {
+        "songId": "diamond-head--am-i-evil",
+        "song": "Am I Evil?",
+        "artist": "Diamond Head",
+        "album": "Lightning to the Nations",
+        "year": 1980,
+        "releaseId": "diamond-head-lightning-to-the-nations",
+        "note": "A slow, menacing march, then the trap door opens. Metallica put it on the B-side of 'Creeping Death'."
+      },
+      {
+        "songId": "venom--witching-hour",
+        "song": "Witching Hour",
+        "artist": "Venom",
+        "album": "Welcome to Hell",
+        "year": 1981,
+        "releaseId": "venom-welcome-to-hell",
+        "note": "Out of tune, out of time and out of control. Ugly enough to start a whole other genre as well."
+      },
+      {
+        "songId": "bad-brains--pay-to-cum",
+        "song": "Pay to Cum",
+        "artist": "Bad Brains",
+        "album": "Bad Brains",
+        "year": 1982,
+        "releaseId": "bad-brains-bad-brains",
+        "note": "A minute and a half of hardcore played with frightening precision. Speed as a discipline, not an accident."
+      },
+      {
+        "songId": "anvil--666",
+        "song": "666",
+        "artist": "Anvil",
+        "album": "Metal on Metal",
+        "year": 1982,
+        "releaseId": "anvil-metal-on-metal",
+        "note": "Robb Reiner's drumming alone earns the place. The title track gets the fame; this one gets the neck."
+      },
+      {
+        "songId": "discharge--protest-and-survive",
+        "song": "Protest and Survive",
+        "artist": "Discharge",
+        "album": "Hear Nothing See Nothing Say Nothing",
+        "year": 1982,
+        "releaseId": "discharge-hear-nothing-see-nothing-say-nothing",
+        "note": "Shouted slogans over a guitar like a cement mixer. Anthrax later covered it, and you can hear why."
+      },
+      {
+        "songId": "raven--faster-than-the-speed-of-light",
+        "song": "Faster Than the Speed of Light",
+        "artist": "Raven",
+        "album": "Wiped Out",
+        "year": 1982,
+        "releaseId": "raven-wiped-out",
+        "note": "The Gallagher brothers call their shot in the title and then try to make good on it."
+      },
+      {
+        "songId": "accept--fast-as-a-shark",
+        "song": "Fast as a Shark",
+        "artist": "Accept",
+        "album": "Restless and Wild",
+        "year": 1982,
+        "releaseId": "accept-restless-and-wild",
+        "note": "A corny German folk record, a needle scratch, a scream, and then relentless double kick. Still the best entrance here."
+      },
+      {
+        "songId": "mercyful-fate--evil",
+        "song": "Evil",
+        "artist": "Mercyful Fate",
+        "album": "Melissa",
+        "year": 1983,
+        "releaseId": "mercyful-fate-melissa",
+        "note": "Hank Shermann and Michael Denner's riffs keep turning corners. Metallica folded it into their Mercyful Fate medley."
+      },
+      {
+        "songId": "misfits--green-hell",
+        "song": "Green Hell",
+        "artist": "Misfits",
+        "album": "Earth A.D./Wolfs Blood",
+        "year": 1983,
+        "releaseId": "misfits-earth-a-d-wolfs-blood",
+        "note": "Horror punk so fast it is nearly thrash already. Metallica bolted it to 'Last Caress' in 1987."
+      }
+    ]
+  },
+  {
     "id": "big-four-1983-1988",
     "title": "The Big Four, 1983–1988",
     "description": "Metallica, Slayer, Megadeth and Anthrax in their first great run, shoving each other faster. In release order.",

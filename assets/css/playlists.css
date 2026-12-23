@@ -25,6 +25,8 @@ body[data-view="playlists"] .filters, body[data-view="playlists"] .search { disp
 .pl-desc { margin-top: 8px; color: var(--ink-2); max-width: 70ch; }
 .pl-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 4px; }
 .pl-actions .btn { min-height: 44px; }
+.pl-actions a.btn { display: inline-flex; align-items: center; text-decoration: none; }
+.pl-actions a.btn.primary { color: var(--accent-ink); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .btn.primary:hover:not(:disabled) { filter: brightness(1.08); background: var(--accent); }
 .btn.danger { background: var(--g-thrash); border-color: var(--g-thrash); color: var(--on-thrash); }
@@ -45,6 +47,7 @@ body[data-view="playlists"] .filters, body[data-view="playlists"] .search { disp
 .pl-body { min-width: 0; }
 .pl-row-title { display: block; background: none; border: 0; padding: 0; text-align: left; font: 700 17px/1.25 var(--font-body); color: var(--ink); cursor: pointer; overflow-wrap: anywhere; min-height: 24px; }
 .pl-row-title:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.pl-row-title.is-plain, .pl-row-title.is-plain:hover { color: var(--ink); text-decoration: none; cursor: auto; }
 .pl-row-sub { color: var(--ink-2); font-size: 14px; }
 .pl-note-text { margin-top: 4px; color: var(--ink-2); font-size: 14px; font-style: italic; max-width: 70ch; }
 .pl-ctl { display: flex; align-items: center; gap: 2px; }

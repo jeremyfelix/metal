@@ -11,6 +11,10 @@
   {"releaseId":"metallica-ride-the-lightning","note":null},
   {"releaseId":"metallica-master-of-puppets","note":"The peak."},
   {"releaseId":"possessed-seven-churches","note":"Where death metal begins."}]},
+ {"id":"bay-area-songs","title":"Bay Area Songs","description":"A small song playlist for development.","kind":"songs","appleUrl":null,"items":[
+  {"songId":"queen--stone-cold-crazy","song":"Stone Cold Crazy","artist":"Queen","album":"Sheer Heart Attack","year":1974,"releaseId":null,"note":"A song whose band is not on the site."},
+  {"songId":"metallica--fight-fire-with-fire","song":"Fight Fire with Fire","artist":"Metallica","album":"Ride the Lightning","year":1984,"releaseId":"metallica-ride-the-lightning","note":"Acoustic calm, then none."},
+  {"songId":"metallica--battery","song":"Battery","artist":"Metallica","album":"Master of Puppets","year":1986,"releaseId":"metallica-master-of-puppets","note":"The same trick, two years on."}]},
  {"id":"british-steel","title":"British Steel","description":"NWOBHM and its heavy metal elders.","items":[
   {"releaseId":"judas-priest-british-steel","note":null},
   {"releaseId":"iron-maiden-the-number-of-the-beast","note":null},

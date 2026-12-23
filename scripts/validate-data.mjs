@@ -149,9 +149,24 @@ else {
   if (!Array.isArray(pls)) { err("playlists.json: must be an array"); pls = []; }
   unique(pls, "playlists");
   const relById = new Map(releases.map((r) => [r.id, r]));
+  const songIds = new Set();
+  const APPLE_PL = /^https:\/\/music\.apple\.com\/[a-z]{2}\/playlist\/[^?#]+\/pl\.[A-Za-z0-9.-]+$/;
+  const checkSongs = (p) => {
+    if (!(p.appleUrl === null || APPLE_PL.test(p.appleUrl))) err(`playlist ${p.id}: bad appleUrl ${p.appleUrl}`);
+    const seen = new Set();
+    for (const it of p.items) {
+      for (const k of ["songId", "song", "artist", "album", "note"]) if (typeof it[k] !== "string" || !it[k].trim()) err(`playlist ${p.id}: ${it.songId}: empty ${k}`);
+      if (!(Number.isInteger(it.year) && it.year >= 1960 && it.year <= 1996)) err(`playlist ${p.id}: ${it.songId}: bad year ${it.year}`);
+      if (!(it.releaseId === null || relById.has(it.releaseId))) err(`playlist ${p.id}: unknown release ${it.releaseId}`);
+      if (seen.has(it.songId)) err(`playlist ${p.id}: duplicate song ${it.songId}`);
+      seen.add(it.songId); songIds.add(it.songId);
+    }
+  };
   for (const p of pls) {
     if (!p.title || !p.description) err(`playlist ${p.id}: missing title/description`);
     if (!Array.isArray(p.items) || p.items.length < 1) { err(`playlist ${p.id}: needs 1+ items`); continue; }
+    if (p.kind !== undefined && p.kind !== "songs") err(`playlist ${p.id}: unknown kind ${p.kind}`);
+    if (p.kind === "songs") { checkSongs(p); continue; }
     const seen = new Set();
     for (const it of p.items) {
       if (!relById.has(it.releaseId)) err(`playlist ${p.id}: unknown release ${it.releaseId}`);
@@ -159,6 +174,16 @@ else {
       seen.add(it.releaseId);
       if (!(it.note === null || (typeof it.note === "string" && it.note.trim()))) err(`playlist ${p.id}: bad note for ${it.releaseId}`);
     }
+  }
+  // links.json `songs` (optional): exact Apple Music track URLs, keyed by songId
+  if (fs.existsSync(linksPath)) {
+    let songs = {};
+    try { songs = JSON.parse(fs.readFileSync(linksPath, "utf8")).songs ?? {}; } catch { /* reported above */ }
+    for (const [id, u] of Object.entries(songs)) {
+      if (!songIds.has(id)) err(`links.json: unknown song ${id}`);
+      if (!/^https:\/\/music\.apple\.com\/us\/album\/[^?#]+\/\d+\?i=\d+$/.test(u)) err(`links.json: bad Apple song URL for ${id}: ${u}`);
+    }
+    linkCounts += `, song links ${Object.keys(songs).length}`;
   }
   plCounts = `, playlists ${pls.length} (${pls.map((p) => p.items.length).join("/")} items)`;
 }

@@ -8,7 +8,7 @@ import { createPanel } from './panel.js';
 import { createControls } from './controls.js';
 import { toDecimalYear } from './dates.js';
 import { ERAS } from './meta.js';
-import { createPlaylistStore } from './playlists.js';
+import { createPlaylistStore, releasesOf } from './playlists.js';
 import { createPlaylistsView, resolvePlaylist } from './playlists-view.js';
 
 const $ = (id) => document.getElementById(id);
@@ -99,11 +99,13 @@ function init(model) {
   function showOnTimeline(ref) {
     const pl = resolveRef(ref);
     if (!pl) return;
+    const rels = releasesOf(pl.items); // a song list shows each of its albums once
+    if (!rels.length) return;
     // Collapse every genre group that has none of the playlist's releases (restored on Clear)
     if (!savedCg) { savedCg = new Set(get().cg); persistSaved(); }
-    const keep = new Set(pl.items.map((i) => i.rel.genre));
+    const keep = new Set(rels.map((r) => r.genre));
     const cg = new Set(model.genreIds.filter((g) => !keep.has(g)));
-    const ys = pl.items.map((i) => toDecimalYear(i.rel.t));
+    const ys = rels.map((r) => toDecimalYear(r.t));
     let a = Math.min(...ys) - 0.7, b = Math.max(...ys) + 0.7;
     if (b - a < 3) { const m = (a + b) / 2; a = m - 1.5; b = m + 1.5; }
     store.set({ view: 'timeline', hl: ref, cg, sel: null });
@@ -113,7 +115,7 @@ function init(model) {
       const top = document.querySelector('.bar').offsetHeight + $('pl-banner').offsetHeight + 8;
       const tb = document.querySelector('.tl-toolbar').getBoundingClientRect();
       window.scrollTo(0, Math.max(0, tb.top + window.scrollY - top));
-      tl.scrollToLane(pl.items[0].rel.key);
+      tl.scrollToLane(rels[0].key);
     });
   }
   // collapse state before a playlist was shown (kept in sessionStorage so Clear still restores it after a reload)
@@ -123,12 +125,13 @@ function init(model) {
   const persistSaved = () => { try { savedCg ? sessionStorage.setItem(SKEY, [...savedCg].join(',')) : sessionStorage.removeItem(SKEY); } catch (_) { /* ignore */ } };
   function syncHighlight() {
     const pl = resolveRef(get().hl);
-    const keys = pl ? pl.items.map((i) => i.rel.key) : [];
+    const keys = pl ? releasesOf(pl.items).map((r) => r.key) : [];
     filter.setHighlight(keys);
     tl.setPath(keys);
     const banner = $('pl-banner');
-    banner.hidden = !pl;
-    if (pl) $('pl-banner-text').textContent = `Showing: ${pl.title} (${keys.length} release${keys.length === 1 ? '' : 's'}, in order)`;
+    banner.hidden = !pl || (pl.songs && !keys.length); // a song list with no albums here has nothing to show
+    const n = keys.length, s = n === 1 ? '' : 's';
+    if (pl) $('pl-banner-text').textContent = `Showing: ${pl.title} (${pl.songs ? `${n} album${s} on the timeline` : `${n} release${s}`}, in order)`;
     return !!pl;
   }
   playlists.subscribe(() => { const hl = get().hl; if (hl && hl.startsWith('u:')) { syncHighlight(); tl.refresh(); chronicle.markDirty(); } });
@@ -174,7 +177,7 @@ function init(model) {
     let seq = filter.matchingItems().map((i) => i.key);
     if (s.view === 'playlists') { // prev/next follows the open playlist's order
       const pl = resolveRef(plView.currentRef());
-      const pk = pl ? pl.items.map((i) => i.rel.key) : [];
+      const pk = pl ? releasesOf(pl.items).map((r) => r.key) : [];
       if (pk.includes(s.sel)) seq = pk;
     }
     if (!seq.includes(s.sel)) seq = model.items.map((i) => i.key);

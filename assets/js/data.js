@@ -125,15 +125,30 @@ export function buildModel(rawArtists, rawReleases, rawEvents, base = '', rawIma
   }
 
   // Curated playlists (optional): items whose release id does not resolve are ignored.
+  // Song playlists (kind "songs") hold single tracks; `rel` is null for a song whose album is not on the site.
+  const APPLE_SONG = /^https:\/\/music\.apple\.com\/[a-z]{2}\/album\/[^?#]+\/\d+\?i=\d+$/;
+  const APPLE_LIST = /^https:\/\/music\.apple\.com\/[a-z]{2}\/playlist\/[^?#]+\/pl\.[A-Za-z0-9.-]+$/;
+  const strict = (re, url) => (typeof url === 'string' && re.test(url) ? url : null);
+  const songUrls = (rawLinks && rawLinks.songs) || {};
+  const songItem = (it) => {
+    if (!it || !it.songId || !it.song) return null;
+    const rel = it.releaseId == null ? null : byKey.get('r:' + it.releaseId);
+    if (rel === undefined) return null;
+    const id = str(it.songId);
+    return { rel, note: it.note ? str(it.note) : null,
+      song: { id, title: str(it.song), artist: str(it.artist), album: str(it.album), year: str(it.year), appleUrl: strict(APPLE_SONG, songUrls[id]) } };
+  };
+  const albumItem = (it) => {
+    const rel = it && byKey.get('r:' + it.releaseId);
+    return rel ? { rel, note: it.note ? str(it.note) : null } : null;
+  };
   const playlists = [];
   for (const p of asArray(rawPlaylists)) {
     if (!p || p.id == null) continue;
-    const items = [];
-    for (const it of asArray(p.items)) {
-      const rel = it && byKey.get('r:' + it.releaseId);
-      if (rel) items.push({ rel, note: it.note ? str(it.note) : null });
-    }
-    if (items.length) playlists.push({ id: str(p.id), title: str(p.title, str(p.id)), description: str(p.description), items });
+    const kind = p.kind === 'songs' ? 'songs' : 'albums';
+    const items = asArray(p.items).map(kind === 'songs' ? songItem : albumItem).filter(Boolean);
+    const appleUrl = kind === 'songs' ? strict(APPLE_LIST, p.appleUrl) : null;
+    if (items.length) playlists.push({ id: str(p.id), kind, title: str(p.title, str(p.id)), description: str(p.description), appleUrl, items });
   }
   const hasContext = releases.some((r) => r.inList === false);
 
