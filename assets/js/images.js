@@ -31,7 +31,10 @@ export function cleanImage(e, isArtist) {
 
 const h = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
-/** Create an <img> that removes `removeTarget` (default: itself) if it fails to load. */
+// Wikipedia now and then refuses a picture with "429, retry after 10 seconds", so a failed one is tried again.
+const RETRY_MS = [11000, 25000, 60000];
+
+/** Create an <img> that removes `removeTarget` (default: itself) if it still fails to load after a few tries. */
 export function makeImg(im, alt, cls, maxW, maxH, removeTarget) {
   const img = document.createElement('img');
   img.className = cls || '';
@@ -44,7 +47,14 @@ export function makeImg(im, alt, cls, maxW, maxH, removeTarget) {
     img.style.aspectRatio = `${im.width} / ${im.height}`;
   }
   img.src = im.src;
-  img.addEventListener('error', () => { (removeTarget || img).remove(); });
+  let tries = 0;
+  img.addEventListener('load', () => { img.style.visibility = ''; });
+  img.addEventListener('error', (e) => {
+    if (tries >= RETRY_MS.length) { (removeTarget || img).remove(); return; }
+    e.stopImmediatePropagation(); // callers' own error handlers only hear about the final failure
+    img.style.visibility = 'hidden'; // no broken-image icon while waiting
+    setTimeout(() => { if (img.isConnected) img.src = im.src; }, RETRY_MS[tries++] + Math.random() * 3000);
+  });
   return img;
 }
 

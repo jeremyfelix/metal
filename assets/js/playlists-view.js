@@ -188,7 +188,9 @@ export function createPlaylistsView({ root, model, store, playlists, onOpenItem,
     li.appendChild(h('span', 'pl-num', String(i + 1)));
     const thumb = h('span', 'pl-thumb');
     if (r && r.img) thumb.appendChild(makeImg(r.img, `Cover of ${r.title}${r.artist ? ' by ' + r.artist.name : ''}`, 'pl-thumb-img', 48, 48)); else thumb.classList.add('empty');
-    thumb.addEventListener('error', () => thumb.classList.add('empty'), true); // a cover that fails to load leaves the empty box
+    // A cover that is not there (yet) leaves the empty box.
+    thumb.addEventListener('error', () => thumb.classList.add('empty'), true);
+    thumb.addEventListener('load', () => thumb.classList.remove('empty'), true);
     li.appendChild(thumb);
     return li;
   }

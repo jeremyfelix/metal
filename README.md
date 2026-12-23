@@ -117,7 +117,7 @@ If an article's main image is wrong for the site (such as a blank placeholder), 
 
 **Image rules the site enforces**
 - Only `https:` URLs whose host ends in `wikimedia.org` or `wikipedia.org` are used; anything else is ignored.
-- Images use `loading="lazy"`, `decoding="async"` and `referrerpolicy="no-referrer"`. If one fails to load it is removed entirely (no broken-image icons).
+- Images use `loading="lazy"`, `decoding="async"` and `referrerpolicy="no-referrer"`. Wikipedia sometimes refuses a picture for a few seconds, so one that fails is tried again three times (after about 11, 25 and 60 seconds). If it still fails it is removed entirely (no broken-image icons).
 - Artist photos are free-licensed Commons files and are always shown with an attribution line ("Photo: author · license · Wikimedia Commons", each linking to its source). All of them are listed in the **Image credits** section at the bottom of the page.
 - Album covers are non-free images. They are **hotlinked from Wikipedia, never copied into this repository**, link back to their article, and remain the property of their rights holders.
 
