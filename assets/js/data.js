@@ -136,7 +136,7 @@ export function buildModel(rawArtists, rawReleases, rawEvents, base = '', rawIma
     if (rel === undefined) return null;
     const id = str(it.songId);
     return { rel, note: it.note ? str(it.note) : null,
-      song: { id, title: str(it.song), artist: str(it.artist), album: str(it.album), year: str(it.year), appleUrl: strict(APPLE_SONG, songUrls[id]) } };
+      song: { id, title: str(it.song), img: cleanImage(rawImages && rawImages.songs && rawImages.songs[id], false), artist: str(it.artist), album: str(it.album), year: str(it.year), appleUrl: strict(APPLE_SONG, songUrls[id]) } };
   };
   const albumItem = (it) => {
     const rel = it && byKey.get('r:' + it.releaseId);

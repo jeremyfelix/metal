@@ -93,7 +93,7 @@ for (let i = 1; i < events.length; i++) if (events[i].date < events[i - 1].date)
 
 // images.json (optional until generated)
 const imgPath = path.join(root, "data/images.json");
-let imgCounts = "";
+let imgCounts = "", imgSongs = [];
 if (fs.existsSync(imgPath)) {
   let img = null;
   try { img = JSON.parse(fs.readFileSync(imgPath, "utf8")); } catch (e) { err(`images.json: invalid JSON (${e.message})`); }
@@ -118,7 +118,13 @@ if (fs.existsSync(imgPath)) {
       if (!(v.width > 0 && v.height > 0)) err(`images.json release ${id}: bad size`);
       if (!WIKI.test(v.page || "")) err(`images.json release ${id}: bad page`);
     }
-    imgCounts = `, images: ${Object.keys(img.artists || {}).length} artists / ${Object.keys(img.releases || {}).length} releases`;
+    for (const [id, v] of Object.entries(img.songs || {})) { // covers for playlist songs whose album is not on the timeline
+      if (!HOST.test(v.src || "")) err(`images.json song ${id}: bad src`);
+      if (!(v.width > 0 && v.height > 0)) err(`images.json song ${id}: bad size`);
+      if (!WIKI.test(v.page || "")) err(`images.json song ${id}: bad page`);
+    }
+    imgSongs = Object.keys(img.songs || {});
+    imgCounts = `, images: ${Object.keys(img.artists || {}).length} artists / ${Object.keys(img.releases || {}).length} releases / ${imgSongs.length} songs`;
   }
 }
 
@@ -175,6 +181,7 @@ else {
       if (!(it.note === null || (typeof it.note === "string" && it.note.trim()))) err(`playlist ${p.id}: bad note for ${it.releaseId}`);
     }
   }
+  for (const id of imgSongs) if (!songIds.has(id)) err(`images.json: unknown song ${id}`);
   // links.json `songs` (optional): exact Apple Music track URLs, keyed by songId
   if (fs.existsSync(linksPath)) {
     let songs = {};

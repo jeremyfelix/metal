@@ -11,8 +11,11 @@ ensureEnvProxy();
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJson = (f) => JSON.parse(fs.readFileSync(path.join(root, f), "utf8"));
 const artists = readJson("data/artists.json");
+// Playlist songs whose album is not on the timeline: their covers are looked up by the item's own `wiki` title.
+const songs = readJson("data/playlists.json").filter((p) => p.kind === "songs").flatMap((p) => p.items).filter((s) => !s.releaseId && s.wiki);
 const releases = readJson("data/releases.json");
 const allow = fs.existsSync(path.join(root, "scripts/wiki-verified.json")) ? readJson("scripts/wiki-verified.json") : { artists: {}, releases: {} };
+const coverFiles = allow.covers ?? {}; // release id -> { file, why }: use this file instead of the article's main image
 const reportArg = process.argv.indexOf("--report");
 const reportPath = reportArg > 0 ? process.argv[reportArg + 1] : null;
 
@@ -47,7 +50,7 @@ const flag = (kind, id, why, extra = {}) => { flags[kind][id] = { why, ...extra 
 // ---------- artists ----------
 const getA = await queryPages(artists.map((a) => a.wiki), { pilicense: "free", pithumbsize: "640" });
 const BAND = /band|group|musician|singer|guitarist|duo|trio|songwriter|rock|metal|punk|vocalist|bassist|drummer|composer|act\b|supergroup|project/i;
-const out = { generated: new Date().toISOString().slice(0, 10), artists: {}, releases: {} };
+const out = { generated: new Date().toISOString().slice(0, 10), artists: {}, releases: {}, songs: {} };
 const wantFiles = [];
 for (const a of artists) {
   const p = getA(a.wiki);
@@ -115,6 +118,24 @@ for (const r of releases) {
   else noImage.releases.push(r.id + " (no image)");
 }
 
+// Hand-picked covers, e.g. where the article's main image is a blank placeholder.
+for (const [id, c] of Object.entries(coverFiles)) {
+  if (!out.releases[id]) throw new Error(`wiki-verified.json covers: no cover to replace for ${id}`);
+  const r = await api(EN, { action: "query", titles: "File:" + c.file, prop: "imageinfo", iiprop: "url|size", iiurlwidth: "300" });
+  const ii = r.query?.pages?.[0]?.imageinfo?.[0];
+  if (!ii) throw new Error(`wiki-verified.json covers: no file ${c.file}`);
+  Object.assign(out.releases[id], { src: ii.thumburl || ii.url, width: ii.thumbwidth || ii.width, height: ii.thumbheight || ii.height });
+}
+
+// ---------- songs from albums that are not on the timeline ----------
+const getS = songs.length ? await queryPages(songs.map((s) => s.wiki), { pilicense: "any", pithumbsize: "300" }) : null;
+for (const s of songs) {
+  const p = getS(s.wiki), nd = norm(p?.description ?? "");
+  const ok = p?.thumbnail && KIND.test(nd) && norm(s.artist).split(" ").some((t) => t.length >= 3 && nd.includes(t)) && nd.includes(String(s.year));
+  if (ok) out.songs[s.songId] = { src: p.thumbnail.source, width: p.thumbnail.width, height: p.thumbnail.height, page: pageUrl(p.title) };
+  else console.log(`  NO COVER songs/${s.songId}: ${s.wiki} -> ${p?.title ?? "missing"} | ${p?.description ?? ""}`);
+}
+
 // Flagged entries are dropped from the index unless allow-listed (scripts/wiki-verified.json) after manual review.
 let dropped = 0;
 const unresolved = { artists: [], releases: [] };
@@ -129,6 +150,6 @@ const stripPrivate = Object.fromEntries(Object.entries(out).map(([k, v]) => [k, 
 fs.writeFileSync(path.join(root, "data/images.json"), JSON.stringify(stripPrivate, null, 2) + "\n");
 
 if (reportPath) fs.writeFileSync(reportPath, JSON.stringify({ flags, unresolved, noImage }, null, 2));
-console.log(`artists: ${Object.keys(out.artists).length}/${artists.length} with free photo; releases: ${Object.keys(out.releases).length}/${releases.length} with cover`);
+console.log(`artists: ${Object.keys(out.artists).length}/${artists.length} with free photo; releases: ${Object.keys(out.releases).length}/${releases.length} with cover; off-timeline songs: ${Object.keys(out.songs).length}/${songs.length}`);
 console.log(`flagged: ${Object.keys(flags.artists).length} artists, ${Object.keys(flags.releases).length} releases; unresolved (excluded): ${unresolved.artists.length} + ${unresolved.releases.length}`);
 for (const k of ["artists", "releases"]) for (const id of unresolved[k]) console.log(`  FLAG ${k}/${id}: ${flags[k][id].why} | ${flags[k][id].wiki ?? ""} -> ${flags[k][id].title ?? ""} | ${flags[k][id].desc ?? ""}`);

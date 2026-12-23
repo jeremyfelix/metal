@@ -1,5 +1,5 @@
 // Curated song playlists. Items are [song, source, note]; source is a release id from the timeline, or
-// { artist, album, date } for a song whose band is not on the site. generate-data.mjs sorts by release date.
+// { artist, album, date, wiki } for a song whose band is not on the site (wiki = Wikipedia article, for the cover). generate-data.mjs sorts by release date.
 // `after` places the list below that album playlist. `appleUrl` is an Apple Music playlist share link (or null).
 export const songPlaylists = [
 {
@@ -12,13 +12,13 @@ export const songPlaylists = [
     ["Fireball", "deep-purple-fireball", "Ian Paice plays it with a second kick drum, reportedly borrowed from Keith Moon's kit, and the band hangs on for dear life."],
     ["Children of the Grave", "black-sabbath-master-of-reality", "Iommi tunes down and gallops anyway. Half of heavy metal's right-hand technique is in here."],
     ["Breadfan", "budgie-never-turn-your-back-on-a-friend", "A frantic, circling riff from a Welsh trio in 1973. Metallica covered it and hardly had to change a thing."],
-    ["Shylock", { artist: "Buffalo", album: "Volcanic Rock", date: "1973-08" }, "Sydney's answer to Sabbath, with a fast, crunchy riff that gets to 'Symptom of the Universe' territory two years early."],
-    ["Stone Cold Crazy", { artist: "Queen", album: "Sheer Heart Attack", date: "1974-11-08" }, "Yes, Queen. Two minutes of clipped, breathless riffing in 1974, and Metallica later won a Grammy with it."],
+    ["Shylock", { artist: "Buffalo", album: "Volcanic Rock", date: "1973-08", wiki: "Volcanic Rock (album)" }, "Sydney's answer to Sabbath, with a fast, crunchy riff that gets to 'Symptom of the Universe' territory two years early."],
+    ["Stone Cold Crazy", { artist: "Queen", album: "Sheer Heart Attack", date: "1974-11-08", wiki: "Sheer Heart Attack" }, "Yes, Queen. Two minutes of clipped, breathless riffing in 1974, and Metallica later won a Grammy with it."],
     ["Symptom of the Universe", "black-sabbath-sabotage", "Chug, chug, stab. If you had to name one riff as thrash's grandfather, start the argument here."],
     ["Achilles Last Stand", "led-zeppelin-presence", "Ten minutes at a flat gallop, with Bonham kicking holes in the floor. Zeppelin's most metal moment by a distance."],
     ["Blitzkrieg Bop", "ramones-ramones", "All downstrokes, no solo, gone in just over two minutes. Rhythm guitarists were paying attention."],
     ["Dissident Aggressor", "judas-priest-sin-after-sin", "The meanest thing on an album that also has a Joan Baez cover. Slayer took it for South of Heaven."],
-    ["Barracuda", { artist: "Heart", album: "Little Queen", date: "1977-05-14" }, "That galloping riff belongs in this company, and Ann Wilson sounds ready to bite someone."],
+    ["Barracuda", { artist: "Heart", album: "Little Queen", date: "1977-05-14", wiki: "Little Queen" }, "That galloping riff belongs in this company, and Ann Wilson sounds ready to bite someone."],
     ["Exciter", "judas-priest-stained-class", "Les Binks opens with a double-kick charge and Halford goes through the ceiling. Speed metal, in 1978."],
     ["Kill the King", "rainbow-long-live-rock-n-roll", "Blackmore, Dio and Cozy Powell at full tilt on an album that slows down elsewhere. Heathen covered it."],
     ["Overkill", "motorhead-overkill", "Two false endings, because once was not enough. The double kick here changed what drummers thought was allowed."],

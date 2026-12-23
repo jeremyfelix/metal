@@ -2,5 +2,11 @@
   "artists": {},
   "releases": {
     "gbh-city-baby-attacked-by-rats": "Reviewed by hand: Wikipedia's description says 'Charged GBH', the band's full name; the article is the right album."
+  },
+  "covers": {
+    "diamond-head-lightning-to-the-nations": {
+      "file": "DiamondHeadLightningToTheNations.jpg",
+      "why": "The original 1980 sleeve was plain white, so the article's main image is a blank square. This is the 1993 Metal Blade cover."
+    }
   }
 }

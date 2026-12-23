@@ -113,6 +113,8 @@ Regenerate it (network access to Wikipedia/Commons required) with:
 node scripts/fetch-images.mjs
 ```
 
+If an article's main image is wrong for the site (such as a blank placeholder), name a better file from the article under `covers` in `scripts/wiki-verified.json`.
+
 **Image rules the site enforces**
 - Only `https:` URLs whose host ends in `wikimedia.org` or `wikipedia.org` are used; anything else is ignored.
 - Images use `loading="lazy"`, `decoding="async"` and `referrerpolicy="no-referrer"`. If one fails to load it is removed entirely (no broken-image icons).
@@ -161,7 +163,7 @@ There are two kinds. An album playlist (above, no `kind`) lists releases. A song
                "album": "Sheer Heart Attack", "year": 1974, "releaseId": null, "note": "…" } ] }
 ```
 
-`releaseId` is `null` when the album is not on the timeline. `appleUrl` is the share link of a matching Apple Music playlist, or `null`; when set, the page shows **Play in Apple Music**. To get it, open the playlist in Apple Music and choose Share > Copy Link.
+`releaseId` is `null` when the album is not on the timeline. Such a song can have a `wiki` article title, which `fetch-images.mjs` uses to add its cover to `images.json` under `songs`. `appleUrl` is the share link of a matching Apple Music playlist, or `null`; when set, the page shows **Play in Apple Music**. To get it, open the playlist in Apple Music and choose Share > Copy Link.
 
 `data/playlists.json` is generated: edit `scripts/gen-playlists.mjs` (albums) or `scripts/gen-song-playlists.mjs` (songs; `after` names the album playlist it follows), then run `node scripts/generate-data.mjs`. `releaseId` must match a release `id`; items that do not resolve are ignored, and a playlist with no valid items is hidden.
 

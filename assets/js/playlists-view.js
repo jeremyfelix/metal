@@ -1,7 +1,7 @@
 // The "Playlists" tab: curated lists (from playlists.json), the visitor's own lists (localStorage),
 // and a read-only shared list (from the URL). All text is inserted with textContent.
 import { formatDate } from './dates.js';
-import { makeImg } from './images.js';
+import { makeImg, link } from './images.js';
 import { decodeShare, shareUrl, curatedUrl, releasesOf, playlistText, songsText, copyText, listenLinks, MAX_TITLE } from './playlists.js';
 
 const h = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
@@ -195,6 +195,13 @@ export function createPlaylistsView({ root, model, store, playlists, onOpenItem,
   /** A song row: the title opens its album's panel, or is plain text when the album is not on the site. */
   function buildSongRow({ rel, song, note }, i) {
     const li = rowStart(rel, i);
+    if (!rel && song.img) { // no album panel to credit the cover in, so the cover itself links to its article
+      const thumb = li.querySelector('.pl-thumb');
+      const img = makeImg(song.img, `Cover of ${song.album} by ${song.artist} (opens Wikipedia in a new tab)`, 'pl-thumb-img', 48, 48);
+      if (song.img.page) { const a = link(song.img.page, '', 'pl-thumb-link'); a.appendChild(img); thumb.appendChild(a); img.addEventListener('error', () => a.remove()); }
+      else thumb.appendChild(img);
+      thumb.classList.remove('empty');
+    }
     const body = h('div', 'pl-body');
     if (rel) {
       const t = h('button', 'pl-row-title', song.title); t.type = 'button';

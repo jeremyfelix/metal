@@ -106,16 +106,16 @@ const artistName = new Map(artistRows.map((a) => [a.id, a.name]));
 const songLists = songPlaylists.map((p) => {
   if (!lists.some((l) => l.id === p.after)) throw new Error(`playlist ${p.id}: unknown \`after\` playlist ${p.after}`);
   const items = p.items.map(([song, src, note], i) => {
-    let artist, album, date, releaseId = null, at;
+    let artist, album, date, wiki, releaseId = null, at;
     if (typeof src === "string") {
       const r = relById.get(src);
       if (!r) throw new Error(`playlist ${p.id}: unknown release ${src}`);
       [releaseId, artist, album, date, at] = [r.id, artistName.get(r.artistId), r.title, r.date, sortDate(r)];
     } else {
-      ({ artist, album, date } = src);
+      ({ artist, album, date, wiki } = src);
       at = sortDate({ date: full(date), datePrecision: precOf(date) });
     }
-    return { at, i, item: { songId: `${slug(artist)}--${slug(song)}`, song, artist, album, year: +date.slice(0, 4), releaseId, note } };
+    return { at, i, item: { songId: `${slug(artist)}--${slug(song)}`, song, artist, album, year: +date.slice(0, 4), releaseId, ...(wiki && { wiki }), note } };
   }).sort((a, b) => a.at.localeCompare(b.at) || a.i - b.i).map((x) => x.item);
   return { after: p.after, list: { id: p.id, title: p.title, description: p.description, kind: "songs", appleUrl: p.appleUrl ?? null, items } };
 });

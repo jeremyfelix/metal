@@ -44,6 +44,7 @@ body[data-view="playlists"] .filters, body[data-view="playlists"] .search { disp
 .pl-thumb { width: 48px; min-height: 48px; display: block; }
 .pl-thumb.empty { height: 48px; background: var(--surface-2); border: 1px solid var(--line); }
 .pl-thumb-img { display: block; width: 48px; height: auto; max-height: 64px; object-fit: cover; border: 1px solid var(--line-2); background: var(--surface-2); }
+.pl-thumb-link { display: block; }
 .pl-body { min-width: 0; }
 .pl-row-title { display: block; background: none; border: 0; padding: 0; text-align: left; font: 700 17px/1.25 var(--font-body); color: var(--ink); cursor: pointer; overflow-wrap: anywhere; min-height: 24px; }
 .pl-row-title:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
