@@ -1,12 +1,14 @@
-// Entry point: loads data, wires state <-> timeline / chronicle / panel / controls.
+// Entry point: loads data, wires state <-> timeline / chronicle / anniversaries / panel / controls.
 import { loadData } from './data.js';
 import { parseHash, serializeHash, createStore } from './state.js';
 import { createFilter } from './filters.js';
 import { createTimeline } from './timeline.js';
 import { createChronicle } from './chronicle.js';
 import { createPanel } from './panel.js';
+import { createAnniversaries } from './anniversaries-view.js';
+import { localToday, headline } from './anniversaries.js';
 import { createControls } from './controls.js';
-import { toDecimalYear } from './dates.js';
+import { toDecimalYear, MONTH_NAMES } from './dates.js';
 import { ERAS } from './meta.js';
 import { createPlaylistStore, releasesOf } from './playlists.js';
 import { createPlaylistsView, resolvePlaylist } from './playlists-view.js';
@@ -29,6 +31,9 @@ function dataBase() {
   if (v && /^[\w.\-/]+$/.test(v) && !v.startsWith('/') && !v.includes('..')) return v.endsWith('/') ? v : v + '/';
   return 'data/';
 }
+
+/** `?today=YYYY-MM-DD` overrides the visitor's local date (for testing); anything else is ignored. */
+const today = () => localToday(new URLSearchParams(location.search).get('today'));
 
 function showError(err, base) {
   $('loading').hidden = true;
@@ -73,6 +78,7 @@ function init(model) {
   const playlists = createPlaylistStore(model);
   const panel = createPanel({ root: panelEl, model, playlists, onSelect: (k) => { select(k); revealSelected(); }, onArtist: (id) => { selectArtist(id); revealSelected(); }, onClose: closePanel });
   const chronicle = createChronicle({ root: $('view-chronicle'), model, getState: get, filter, onSelect: select });
+  const anniv = createAnniversaries({ root: $('an-root'), model, store, filter, onSelect: select, today });
   tl = createTimeline({
     root: $('tl'), model, getState: get, filter, tooltip: $('tooltip'), reducedMotion,
     onSelect: select, onArtist: selectArtist,
@@ -134,7 +140,7 @@ function init(model) {
     if (pl) $('pl-banner-text').textContent = `Showing: ${pl.title} (${pl.songs ? `${n} album${s} on the timeline` : `${n} release${s}`}, in order)`;
     return !!pl;
   }
-  playlists.subscribe(() => { const hl = get().hl; if (hl && hl.startsWith('u:')) { syncHighlight(); tl.refresh(); chronicle.markDirty(); } });
+  playlists.subscribe(() => { const hl = get().hl; if (hl && hl.startsWith('u:')) { syncHighlight(); tl.refresh(); chronicle.markDirty(); refreshAnniv(); } });
   $('pl-banner-clear').addEventListener('click', () => store.set({ hl: null }));
 
   /** Pan so the selected mark is visible and not hidden under the drawer / sheet. */
@@ -153,6 +159,13 @@ function init(model) {
   // ---------- search jump ----------
   let jumpIdx = -1;
   function jump(dir) {
+    if (get().view === 'anniversaries') { // its own order; the hidden timeline is left alone
+      const keys = anniv.keys();
+      if (!keys.length) return;
+      jumpIdx = (jumpIdx + dir + keys.length * 4) % keys.length;
+      anniv.scrollToKey(keys[jumpIdx]);
+      return;
+    }
     const list = filter.matchingItems();
     if (!list.length) return;
     jumpIdx = (jumpIdx + dir + list.length * 4) % list.length;
@@ -166,7 +179,7 @@ function init(model) {
   function updateSearchStatus() {
     const s = get();
     if (!filter.searching()) { controls.setSearchStatus('', false, false); return; }
-    const n = filter.matchingItems().length;
+    const n = s.view === 'anniversaries' ? anniv.keys().length : filter.matchingItems().length;
     controls.setSearchStatus(n ? `${n} match${n === 1 ? '' : 'es'}` : 'No matches', n > 0, true);
   }
 
@@ -175,6 +188,7 @@ function init(model) {
     const s = get();
     if (!s.sel) { panel.render(null); panel.restoreFocus(); return; }
     let seq = filter.matchingItems().map((i) => i.key);
+    if (s.view === 'anniversaries') seq = anniv.keys();
     if (s.view === 'playlists') { // prev/next follows the open playlist's order
       const pl = resolveRef(plView.currentRef());
       const pk = pl ? releasesOf(pl.items).map((r) => r.key) : [];
@@ -191,10 +205,44 @@ function init(model) {
     $('view-timeline').hidden = !isTl;
     $('view-chronicle').hidden = s.view !== 'chronicle';
     $('view-playlists').hidden = s.view !== 'playlists';
+    $('view-anniversaries').hidden = s.view !== 'anniversaries';
     if (s.view === 'playlists') plView.render();
     document.body.dataset.view = s.view;
     if (s.view === 'chronicle') { chronicle.render(); requestAnimationFrame(() => chronicle.scrollToSelected()); }
+    if (s.view === 'anniversaries') { anniv.render(); requestAnimationFrame(() => anniv.scrollToSelected()); }
   }
+
+  /** Rebuild the anniversaries (at once if on screen, else when next shown). */
+  function refreshAnniv() { anniv.markDirty(); if (get().view === 'anniversaries') anniv.render(); }
+
+  // ---------- masthead line: today's (or the next) milestone, whatever the filters ----------
+  const strip = $('anniv-strip');
+  function paintStrip() {
+    const found = headline(model.items, today());
+    strip.hidden = !found;
+    if (!found) return;
+    const { entry: { it, years, date }, isToday, more } = found;
+    const name = it.kind === 'release' && it.artists.length ? `${it.artists.map((a) => a.name).join(', ')} – ${it.title}` : it.title;
+    strip.textContent = isToday
+      ? `Today: ${name}, ${years} years${more ? `, and ${more} more` : ''}`
+      : `Next up: ${name}, ${years} years on ${MONTH_NAMES[date.m - 1]} ${date.d}`;
+  }
+  strip.addEventListener('click', () => {
+    store.set({ view: 'anniversaries', sel: null });
+    requestAnimationFrame(() => window.scrollTo(0, document.querySelector('.bar').offsetTop));
+  });
+
+  // the date can change while the page is open
+  let day = JSON.stringify(today());
+  function checkDay() {
+    const now = JSON.stringify(today());
+    if (now === day) return;
+    day = now;
+    paintStrip(); refreshAnniv(); updateSearchStatus();
+    if (get().sel && !panelEl.hidden) renderPanel(false);
+  }
+  document.addEventListener('visibilitychange', checkDay);
+  setInterval(checkDay, 60000);
 
   // ---------- hash ----------
   let fromHash = false;
@@ -209,6 +257,7 @@ function init(model) {
   store.subscribe((s, changed) => {
     const layout = changed.has('hg') || changed.has('lm') || changed.has('ol') || changed.has('cg');
     const filt = layout || changed.has('hc') || changed.has('tf') || changed.has('q');
+    if (changed.has('ay') || (filt && !(changed.size === 1 && changed.has('cg')))) { refreshAnniv(); if (s.view === 'anniversaries') jumpIdx = -1; }
     if (filt) {
       if (layout) tl.rebuild(); else tl.refresh();
       if (!(changed.size === 1 && changed.has('cg'))) { chronicle.markDirty(); if (s.view === 'chronicle') chronicle.render(); }
@@ -217,13 +266,18 @@ function init(model) {
       if (changed.has('q')) jumpIdx = -1;
       if (s.sel && !panelEl.hidden) renderPanel(false);
     }
+    if (changed.has('ay') && !filt) {
+      updateSearchStatus();
+      if (s.sel && !panelEl.hidden) renderPanel(false);
+    }
     if (changed.has('hl')) {
       if (!s.hl && savedCg) { const prev = savedCg; savedCg = null; persistSaved(); store.set({ cg: prev }); }
-      syncHighlight(); tl.refresh(); chronicle.markDirty(); if (s.view === 'chronicle') chronicle.render(); }
-    if (changed.has('view')) { applyView(); controls.sync(s); }
+      syncHighlight(); tl.refresh(); chronicle.markDirty(); if (s.view === 'chronicle') chronicle.render();
+      refreshAnniv(); }
+    if (changed.has('view')) { jumpIdx = -1; applyView(); controls.sync(s); updateSearchStatus(); }
     else if (s.view === 'playlists' && (changed.has('pl') || changed.has('sh'))) plView.render();
     if (changed.has('sel')) {
-      tl.setSelected(s.sel); chronicle.setSelected(s.sel);
+      tl.setSelected(s.sel); chronicle.setSelected(s.sel); anniv.setSelected(s.sel);
       renderPanel(false);
       if (s.sel && !fromHash) revealSelected();
     }
@@ -264,7 +318,9 @@ function init(model) {
   updateSearchStatus();
   applyView();
   syncHighlight(); tl.refresh();
-  tl.setSelected(s0.sel); chronicle.setSelected(s0.sel);
+  refreshAnniv(); // again, now that any highlight is in place
+  paintStrip();
+  tl.setSelected(s0.sel); chronicle.setSelected(s0.sel); anniv.setSelected(s0.sel);
   if (s0.sel) { renderPanel(false); setTimeout(revealSelected, 60); }
   window.__metal = { store, model, tl }; // handy for debugging in the console
 }
