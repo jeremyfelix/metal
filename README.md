@@ -1,9 +1,10 @@
 # Speed Kills: a heavy metal timeline (1964–1996)
 
-An interactive, static website that charts the history of heavy metal, with the emphasis on thrash. Three views (the first two share the same filters and search):
+An interactive, static website that charts the history of heavy metal, with the emphasis on thrash. Four views (the first three share the same filters and search):
 
 - **Timeline**: a zoomable, pannable swimlane chart. One lane per artist, grouped and color-coded by genre, release markers by date, and an events track along the top.
 - **Chronicle**: a vertical, year-grouped list of everything, comfortable on phones.
+- **Anniversaries**: what has an anniversary today and in the next 12 months.
 - **Playlists**: curated lists from `data/playlists.json`, plus your own (saved in this browser only), with share links and "listen on" search links.
 
 Plain HTML, CSS and vanilla ES modules. No build step, no npm dependencies, no CDN libraries. (The page optionally requests Google Fonts; it falls back to system fonts if that is blocked.)
@@ -29,7 +30,7 @@ http://localhost:8000/?data=fixtures/
 
 ```
 index.html              page shell
-assets/css/             tokens.css (design tokens, themes), app.css, timeline.css, panel.css
+assets/css/             tokens.css (design tokens, themes), app.css, timeline.css, panel.css, playlists.css, anniversaries.css
 assets/js/
   main.js               entry: wiring, URL hash sync, global keys
   data.js               fetch + normalise the three JSON files
@@ -40,6 +41,8 @@ assets/js/
   timeline.js           SVG swimlane timeline (zoom, pan, labels, keyboard)
   chronicle.js          year-grouped list view
   panel.js              details drawer / bottom sheet
+  anniversaries.js      anniversary date arithmetic (pure, runs in Node)
+  anniversaries-view.js the Anniversaries view
   images.js             image URL validation, attribution, cover/photo elements
   controls.js           chips, search box, tabs, theme switch, legend, image credits
   theme-init.js         applies the saved theme before first paint
@@ -175,7 +178,7 @@ There are two kinds. An album playlist (above, no `kind`) lists releases. A song
 
 ## URL state
 
-Everything shareable is in the hash, e.g. `#hg=punk&cg=nwobhm&ol=1&tf=1&q=slayer&sel=r:slayer-reign-in-blood&x=1983.00-1988.00` (hidden genres, collapsed genre groups, My list only, thrash focus, search, selected item, visible years, `view=chronicle` or `view=playlists`, plus `pl=` open playlist, `hl=` highlighted playlist and `sh=` shared playlist).
+Everything shareable is in the hash, e.g. `#hg=punk&cg=nwobhm&ol=1&tf=1&q=slayer&sel=r:slayer-reign-in-blood&x=1983.00-1988.00` (hidden genres, collapsed genre groups, My list only, thrash focus, search, selected item, visible years, `view=chronicle`, `view=anniversaries` or `view=playlists`, `ay=1` for every-year anniversaries, plus `pl=` open playlist, `hl=` highlighted playlist and `sh=` shared playlist).
 
 ## Default view
 
@@ -184,6 +187,14 @@ With no view state in the URL (no `x`, `sel`, `q`, `hl`, `pl` or `sh`), the time
 ## Using the timeline at scale
 
 Genre groups collapse (click or press Enter on a group header; **Collapse all / Expand all** in the toolbar). A collapsed group becomes one thin row with all of that genre's releases compressed onto it, so the shape of the era stays visible. The era buttons re-expand the relevant group. Lanes within a group are ordered by first release date (or `laneFrom`). When the events track is crowded it hides minor and notable events that cannot fit; zoom in to reveal them. Key events are never hidden: those that collide are merged into a numbered badge, which names them on hover and zooms in to their span on click, tap or `Enter` (at the closest zoom it opens the first one instead).
+
+## Anniversaries
+
+The view ties the data to the visitor's local date. It lists what falls **today**, then the next 12 months grouped by month, with the last 30 days folded under **Just passed**. **Milestones** (the default) shows every fifth year and emphasizes each tenth and 25th; **Every year** shows them all (`ay=1`). Entries dated only to a month are listed at the end of that month, entries dated only to a year are left out (the view says how many), and a Feb 29 date is marked on Feb 28 in other years. The filters and search apply.
+
+A line under the masthead names today's milestone, or the next one, whatever the filters. The page notices when the date changes while it is open.
+
+To see another day, add `?today=YYYY-MM-DD` to the address (for example `http://localhost:8000/?today=2026-10-07`); anything that is not a real date is ignored.
 
 ## Playlists
 

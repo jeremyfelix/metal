@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="assets/css/timeline.css">
   <link rel="stylesheet" href="assets/css/panel.css">
   <link rel="stylesheet" href="assets/css/playlists.css">
+  <link rel="stylesheet" href="assets/css/anniversaries.css">
   <script type="module" src="assets/js/main.js"></script>
 </head>
 <body data-view="timeline">
@@ -24,6 +25,7 @@
         <p class="eyebrow">Tape-trader’s guide to heavy metal · 1964–1996</p>
         <h1>Speed <span>Kills</span></h1>
         <p class="intro">From Birmingham blues riffs to Bay Area thrash: one timeline of the bands, the records and the nights that made metal heavier, faster and louder.</p>
+        <button id="anniv-strip" class="anniv-strip" type="button" hidden></button>
       </div>
       <div class="head-side">
         <ul class="counts" aria-label="Archive size">
@@ -53,6 +55,7 @@
         <div class="tabs" role="tablist" aria-label="View">
           <button id="tab-timeline" class="tab" role="tab" type="button" data-view="timeline" aria-controls="view-timeline" aria-selected="true">Timeline</button>
           <button id="tab-chronicle" class="tab" role="tab" type="button" data-view="chronicle" aria-controls="view-chronicle" aria-selected="false" tabindex="-1">Chronicle</button>
+          <button id="tab-anniversaries" class="tab" role="tab" type="button" data-view="anniversaries" aria-controls="view-anniversaries" aria-selected="false" tabindex="-1">Anniversaries</button>
           <button id="tab-playlists" class="tab" role="tab" type="button" data-view="playlists" aria-controls="view-playlists" aria-selected="false" tabindex="-1">Playlists</button>
         </div>
         <div class="search">
@@ -152,6 +155,10 @@
             <div id="chr-list" class="chr-list"></div>
           </div>
         </div>
+      </section>
+
+      <section id="view-anniversaries" class="view wrap" role="tabpanel" aria-labelledby="tab-anniversaries" hidden>
+        <div id="an-root" class="an-wrap"></div>
       </section>
     </main>
   </div>

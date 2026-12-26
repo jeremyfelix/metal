@@ -1,5 +1,5 @@
 // App state + URL hash (de)serialization. The hash is the source of truth for sharing:
-//   #view=chronicle&hg=punk,death&hc=lineup&lm=1&tf=1&q=slayer&sel=r:id&x=1983.2-1988.4
+//   #view=chronicle&hg=punk,death&hc=lineup&lm=1&ay=1&tf=1&q=slayer&sel=r:id&x=1983.2-1988.4
 // hg/hc list *hidden* genres/categories so unknown values never break a link.
 
 export const defaults = () => ({
@@ -10,6 +10,7 @@ export const defaults = () => ({
   tf: false,     // thrash focus
   ol: false,     // owner's list only (hide releases added for context)
   cg: new Set(), // collapsed genre groups
+  ay: false,     // Anniversaries: every year, not only milestones
   q: '',         // search text
   sel: null,     // 'r:ID' | 'e:ID' | 'a:ID'
   x: null,       // [t0, t1] visible time range as decimal years
@@ -23,7 +24,7 @@ const list = (v) => (v ? v.split(',').map((s) => s.trim()).filter(Boolean) : [])
 export function parseHash(hash) {
   const s = defaults();
   const p = new URLSearchParams(String(hash || '').replace(/^#\/?/, ''));
-  const v = p.get('view'); if (v === 'chronicle' || v === 'playlists') s.view = v;
+  const v = p.get('view'); if (v === 'chronicle' || v === 'anniversaries' || v === 'playlists') s.view = v;
   const ref = (x) => (x && /^(c:[\w.\-]{1,80}|u:[\w.\-]{1,60}|s)$/.test(x) ? x : null);
   s.pl = ref(p.get('pl')); s.hl = ref(p.get('hl'));
   const sh = p.get('sh'); s.sh = sh ? sh.slice(0, 3000) : null;
@@ -32,6 +33,7 @@ export function parseHash(hash) {
   s.lm = p.get('lm') === '1';
   s.tf = p.get('tf') === '1';
   s.ol = p.get('ol') === '1';
+  s.ay = p.get('ay') === '1';
   list(p.get('cg')).forEach((g) => s.cg.add(g));
   s.q = (p.get('q') || '').slice(0, 120);
   const sel = p.get('sel');
@@ -50,6 +52,7 @@ export function serializeHash(s) {
   if (s.lm) add('lm', '1');
   if (s.tf) add('tf', '1');
   if (s.ol) add('ol', '1');
+  if (s.ay) add('ay', '1');
   if (s.cg.size) add('cg', [...s.cg].sort().join(','));
   if (s.q) add('q', s.q);
   if (s.sel) add('sel', s.sel);
