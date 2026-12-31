@@ -1,7 +1,10 @@
 // The swimlane timeline (SVG). Layout:
-//   .tl-head  (sticky)  era strip + year axis + events track        -> <svg>
+//   .tl-head  (fixed)   era strip + year axis                       -> <svg>
+//                       events track                                -> <svg>
 //   .tl-body  (scrolls vertically) genre headers + one lane / artist -> <svg>
-// Both SVGs share one x-scale. Panning/zooming never rebuilds the DOM: each frame only updates
+// In short mode (a phone in landscape, see SHORT_MQ) the events <svg> is the first child of .tl-body
+// and scrolls with the lanes; lane y values are relative to the lanes <svg>, so add `evOff` to scroll.
+// All SVGs share one x-scale. Panning/zooming never rebuilds the DOM: each frame only updates
 // `transform`s / a few attributes of existing nodes (see render()). The artist-name gutter lives
 // outside the time-dependent coordinates, so it is "sticky" while panning.
 import { DAY, YEAR, MONTH_NAMES, toDecimalYear, fromDecimalYear, formatDate } from './dates.js';
@@ -32,6 +35,8 @@ const EV_R = { 3: 8, 2: 6, 1: 4.4 };
 const BADGE_R = 9;
 const GROUP_H = 30, SUM_H = 30, LANE_H = 36, TOP_PAD = 4, BOTTOM_PAD = 20;
 const MIN_SPAN = 100 * DAY;
+const SHORT_MQ = '(max-height: 520px) and (min-width: 560px)'; // same query as in the CSS
+const EV_SEP = 2; // border under the events track when it sits in .tl-body
 
 let measureCtx = null;
 const widthCache = new Map();
@@ -63,13 +68,18 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
   const empty = document.createElement('p'); empty.className = 'tl-empty'; empty.hidden = true;
   empty.textContent = 'No lanes to show. Re-enable a genre or turn off “Landmarks only”.';
   root.append(head, body, empty);
-  const headSvg = el('svg', { class: 'tl-svg', role: 'img', 'aria-label': 'Time axis and key events track' });
+  const headSvg = el('svg', { class: 'tl-svg', role: 'img', 'aria-label': 'Eras and time axis' });
   head.appendChild(headSvg);
+  const evSvg = el('svg', { class: 'tl-svg tl-events', role: 'group', 'aria-label': 'World and key events track' });
+  head.appendChild(evSvg);
   const bodySvg = el('svg', { class: 'tl-svg', role: 'group', 'aria-label': 'Artist lanes with releases' });
   body.appendChild(bodySvg);
 
   // ---------- state ----------
   let W = 0, G = 168, plotW = 0, bodyH = 0;
+  const shortMq = window.matchMedia(SHORT_MQ);
+  let isShort = false, evOff = 0; // evOff: height of the events track inside .tl-body
+  let built = false;
   const [D0, D1] = model.domain;
   const MAX_SPAN = D1 - D0;
   const view = { t0: D0, t1: D1 };
@@ -93,23 +103,32 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
 
   // static head parts
   const headDefs = el('defs', null, headSvg);
-  const headClip = el('clipPath', { id: 'clip-head' }, headDefs); const headClipRect = el('rect', { y: 0, height: HEAD_H }, headClip);
-  const headBg = el('rect', { class: 'head-bg', x: 0, y: 0, height: HEAD_H }, headSvg);
+  const headClip = el('clipPath', { id: 'clip-head' }, headDefs); const headClipRect = el('rect', { y: 0, height: AXIS_BOT }, headClip);
+  const headBg = el('rect', { class: 'head-bg', x: 0, y: 0, height: AXIS_BOT }, headSvg);
   const headPlot = el('g', { 'clip-path': 'url(#clip-head)' }, headSvg);
   const eraG = el('g', { class: 'eras' }, headPlot);
   const axisPath = el('path', { class: 'ax-ticks' }, headPlot);
   const axisPathMajor = el('path', { class: 'ax-ticks major' }, headPlot);
   const axisLabels = el('g', { class: 'ax-labels' }, headPlot);
-  const worldBand = el('rect', { class: 'world-band' }, headPlot);
-  const evRowLines = el('path', { class: 'ev-rowlines' }, headPlot);
-  const evG = el('g', { class: 'events' }, headPlot);
-  const evLabelG = el('g', { class: 'ev-labels' }, headPlot);
   const headGutter = el('g', { class: 'gutter' }, headSvg);
-  const headGutterBg = el('rect', { class: 'gutter-bg', x: 0, y: 0, height: HEAD_H }, headGutter);
-  const headGutterEdge = el('line', { class: 'gutter-edge', y1: 0, y2: HEAD_H }, headGutter);
+  const headGutterBg = el('rect', { class: 'gutter-bg', x: 0, y: 0, height: AXIS_BOT }, headGutter);
+  const headGutterEdge = el('line', { class: 'gutter-edge', y1: 0, y2: AXIS_BOT }, headGutter);
   const capTitle = el('text', { class: 'cap-title', x: 12, y: 14 }, headGutter); capTitle.textContent = 'Era';
   const capAx = el('text', { class: 'cap-title', x: 12, y: 40 }, headGutter); capAx.textContent = 'Year';
-  [['World', 'w'], ['Key events', 3], ['Notable', 2], ['Minor', 1]].forEach(([t, i]) => { const c = el('text', { class: 'cap-row' }, headGutter); c.textContent = t; c.dataset.imp = i; });
+
+  // static events-track parts (y starts at AXIS_BOT, via the viewBox)
+  const evDefs = el('defs', null, evSvg);
+  const evClip = el('clipPath', { id: 'clip-events' }, evDefs); const evClipRect = el('rect', { y: AXIS_BOT }, evClip);
+  const evBg = el('rect', { class: 'head-bg', x: 0, y: AXIS_BOT }, evSvg);
+  const evPlot = el('g', { 'clip-path': 'url(#clip-events)' }, evSvg);
+  const worldBand = el('rect', { class: 'world-band' }, evPlot);
+  const evRowLines = el('path', { class: 'ev-rowlines' }, evPlot);
+  const evG = el('g', { class: 'events' }, evPlot);
+  const evLabelG = el('g', { class: 'ev-labels' }, evPlot);
+  const evGutter = el('g', { class: 'gutter' }, evSvg);
+  const evGutterBg = el('rect', { class: 'gutter-bg', x: 0, y: AXIS_BOT }, evGutter);
+  const evGutterEdge = el('line', { class: 'gutter-edge', y1: AXIS_BOT }, evGutter);
+  [['World', 'w'], ['Key events', 3], ['Notable', 2], ['Minor', 1]].forEach(([t, i]) => { const c = el('text', { class: 'cap-row' }, evGutter); c.textContent = t; c.dataset.imp = i; });
 
   // pools for axis labels / eras
   const axTexts = [];
@@ -128,22 +147,32 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     plotW = W - G;
     const lay = W < 640 ? EV_LAYOUT.narrow : EV_LAYOUT.wide;
     HEAD_H = lay.head; EV_ROW_Y = lay.rows;
-    headSvg.setAttribute('width', W); headSvg.setAttribute('height', HEAD_H);
-    headClipRect.setAttribute('x', G); headClipRect.setAttribute('width', plotW); headClipRect.setAttribute('height', HEAD_H);
-    for (const r of [headBg, headGutterBg]) r.setAttribute('height', HEAD_H);
-    headGutterEdge.setAttribute('y2', HEAD_H);
-    headGutter.querySelectorAll('.cap-row').forEach((c) => c.setAttribute('y', EV_ROW_Y[c.dataset.imp][0] + 4));
+    const evH = HEAD_H - AXIS_BOT;
+    headSvg.setAttribute('width', W); headSvg.setAttribute('height', AXIS_BOT);
+    headClipRect.setAttribute('x', G); headClipRect.setAttribute('width', plotW);
     headBg.setAttribute('width', W);
     headGutterBg.setAttribute('width', G); headGutterEdge.setAttribute('x1', G); headGutterEdge.setAttribute('x2', G);
-    headGutter.querySelectorAll('.cap-row').forEach((c) => { c.setAttribute('x', G - 10); });
+    evSvg.setAttribute('width', W); evSvg.setAttribute('height', evH); evSvg.setAttribute('viewBox', `0 ${AXIS_BOT} ${W} ${evH}`);
+    evClipRect.setAttribute('x', G); evClipRect.setAttribute('width', plotW); evClipRect.setAttribute('height', evH);
+    for (const r of [evBg, evGutterBg]) r.setAttribute('height', evH);
+    evBg.setAttribute('width', W);
+    evGutterBg.setAttribute('width', G); evGutterEdge.setAttribute('x1', G); evGutterEdge.setAttribute('x2', G); evGutterEdge.setAttribute('y2', HEAD_H);
+    evGutter.querySelectorAll('.cap-row').forEach((c) => { c.setAttribute('x', G - 10); c.setAttribute('y', EV_ROW_Y[c.dataset.imp][0] + 4); });
+    isShort = shortMq.matches;
+    evOff = isShort ? evH + EV_SEP : 0;
+    if (isShort) { if (evSvg.parentNode !== body) body.prepend(evSvg); }
+    else if (evSvg.parentNode !== head) head.appendChild(evSvg);
     eraEls.forEach((e) => { e.text.setAttribute('x', 0); });
   }
 
   /** (Re)build lanes + event nodes. Called on load, resize and layout-affecting filter changes. */
   function rebuild() {
     const st = getState();
-    const scrollTop = body.scrollTop;
+    let scrollTop = body.scrollTop;
+    const prevOff = evOff;
     layoutSize();
+    if (built) scrollTop = Math.max(0, scrollTop + evOff - prevOff); // the same lane stays put
+    built = true;
     measureEnv();
     // clear previous
     nodes = []; byKey.clear(); groupY = new Map(); lanes = []; rowsForLabels = []; navRows = []; roving = null;
@@ -228,7 +257,7 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     buildPath();
     if (wantLane && performance.now() < wantLane.until) {
       const nd = (byKey.get(wantLane.key) || []).find((x) => x.kind === 'release' && !x.hidden);
-      if (nd && nd.lane) body.scrollTop = Math.max(0, nd.lane.y - GROUP_H - 10);
+      if (nd && nd.lane) body.scrollTop = Math.max(0, evOff + nd.lane.y - GROUP_H - 10);
     }
     if (pendingFocusGroup) { const g = nodes.find((n) => n.isGroup && n.gid === pendingFocusGroup); pendingFocusGroup = null; if (g) { setRoving(g); g.el.focus({ preventScroll: true }); } }
   }
@@ -270,7 +299,7 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     wantLane = { key, until: performance.now() + 1200 };
     const nd = (byKey.get(key) || []).find((x) => x.kind === 'release' && !x.hidden);
     if (!nd || !nd.lane) return false;
-    body.scrollTo({ top: Math.max(0, nd.lane.y - GROUP_H - 10), behavior: reducedMotion() ? 'auto' : 'smooth' });
+    body.scrollTo({ top: Math.max(0, evOff + nd.lane.y - GROUP_H - 10), behavior: reducedMotion() ? 'auto' : 'smooth' });
     return true;
   }
   function setPath(keys) { pathKeys = keys && keys.length ? keys : null; buildPath(); }
@@ -868,9 +897,20 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     }
     scrollLaneIntoView(n);
   }
+  /** Short mode: the events track scrolls too. Where to scroll so event/badge `n` shows, or null if it does. */
+  function eventScrollTop(n, visibleH) {
+    if (!evOff || !(n.kind === 'event' || n.isBadge)) return null;
+    const y = n.y - AXIS_BOT, r = BADGE_R + 4;
+    if (y - r >= body.scrollTop && y + r <= body.scrollTop + visibleH) return null;
+    return y + r <= visibleH ? 0 : Math.max(0, y - visibleH / 2); // the top of the track if that will do
+  }
   function scrollLaneIntoView(n) {
-    if (!n.lane) return;
-    const top = n.lane.y, bot = top + (n.lane.h || LANE_H);
+    if (!n.lane) {
+      const to = eventScrollTop(n, body.clientHeight);
+      if (to !== null) body.scrollTop = to;
+      return;
+    }
+    const top = evOff + n.lane.y, bot = top + (n.lane.h || LANE_H);
     if (top < body.scrollTop) body.scrollTop = Math.max(0, top - GROUP_H);
     else if (bot > body.scrollTop + body.clientHeight) body.scrollTop = bot - body.clientHeight + 8;
   }
@@ -927,14 +967,14 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
     if (!groupY.has(genre)) return false;
     homeGroup = genre;
     setView(fromDecimalYear(from), fromDecimalYear(to));
-    body.scrollTop = Math.max(0, groupY.get(genre) - 2);
+    body.scrollTop = Math.max(0, evOff + groupY.get(genre) - 2);
     setRoving(nodes.find((n) => n.isGroup && n.gid === genre));
     return true;
   }
   function goTo(fromYear, toYear, genre) {
     animateTo(fromDecimalYear(fromYear), fromDecimalYear(toYear));
     // optionally bring the relevant genre group to the top of the lanes
-    if (genre && groupY.has(genre)) body.scrollTo({ top: Math.max(0, groupY.get(genre) - 2), behavior: reducedMotion() ? 'auto' : 'smooth' });
+    if (genre && groupY.has(genre)) body.scrollTo({ top: Math.max(0, evOff + groupY.get(genre) - 2), behavior: reducedMotion() ? 'auto' : 'smooth' });
   }
 
   /** Bring an item into view (pan, and scroll to its lane). center=true always centers horizontally. */
@@ -953,8 +993,12 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
       animateTo(t0, t0 + span);
     }
     if (n.lane) {
-      const top = n.lane.y - GROUP_H - 4, bottom = n.lane.y + (n.lane.h || LANE_H) + 8;
-      if (top < body.scrollTop || bottom > body.scrollTop + visibleH) body.scrollTo({ top: Math.max(0, n.lane.y - visibleH / 2 + LANE_H / 2), behavior: reducedMotion() ? 'auto' : 'smooth' });
+      const y = evOff + n.lane.y;
+      const top = y - GROUP_H - 4, bottom = y + (n.lane.h || LANE_H) + 8;
+      if (top < body.scrollTop || bottom > body.scrollTop + visibleH) body.scrollTo({ top: Math.max(0, y - visibleH / 2 + LANE_H / 2), behavior: reducedMotion() ? 'auto' : 'smooth' });
+    } else {
+      const to = eventScrollTop(n, visibleH);
+      if (to !== null) body.scrollTo({ top: to, behavior: reducedMotion() ? 'auto' : 'smooth' });
     }
     if (flash) {
       const mark = n.cluster ? n.cluster.el : n.el; // a merged key event lights up its badge
@@ -964,8 +1008,9 @@ export function createTimeline({ root, model, getState, filter, tooltip, reduced
   }
 
   // fonts (async) and resize can change measurements
-  const ro = new ResizeObserver(() => { if (root.clientWidth && Math.abs(root.clientWidth - W) > 1) { rebuild(); } });
+  const ro = new ResizeObserver(() => { if (root.clientWidth && (Math.abs(root.clientWidth - W) > 1 || shortMq.matches !== isShort)) { rebuild(); } });
   ro.observe(root);
+  shortMq.addEventListener('change', () => { if (root.clientWidth && shortMq.matches !== isShort) rebuild(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (W) rebuild(); });
 
   // keyboard focus on viewport

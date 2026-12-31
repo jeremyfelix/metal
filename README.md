@@ -2,7 +2,7 @@
 
 An interactive, static website that charts the history of heavy metal, with the emphasis on thrash. Four views (the first three share the same filters and search):
 
-- **Timeline**: a zoomable, pannable swimlane chart. One lane per artist, grouped and color-coded by genre, release markers by date, and an events track along the top.
+- **Timeline**: a zoomable, pannable swimlane chart. One lane per artist, grouped and color-coded by genre, release markers by date, and an events track along the top. On short landscape screens (a phone turned sideways) only the era strip and year axis stay in place, and the events track scrolls with the lanes.
 - **Chronicle**: a vertical, year-grouped list of everything, comfortable on phones.
 - **Anniversaries**: what has an anniversary today and in the next 12 months.
 - **Playlists**: curated lists from `data/playlists.json`, plus your own (saved in this browser only), with share links and "listen on" search links.

@@ -13,7 +13,7 @@
 
 .head-bg { fill: var(--surface); }
 .gutter-bg { fill: var(--bg); }
-.tl-head .gutter-bg { fill: var(--surface); }
+.tl-head .gutter-bg, .tl-events .gutter-bg { fill: var(--surface); }
 .gutter-edge { stroke: var(--line-2); stroke-width: 1.5; }
 .cap-title { font: 500 10.5px var(--font-mono); letter-spacing: .1em; text-transform: uppercase; fill: var(--ink-3); }
 .cap-row { font: 500 10.5px var(--font-mono); letter-spacing: .06em; text-transform: uppercase; fill: var(--ink-3); text-anchor: end; }
@@ -78,7 +78,7 @@
 @keyframes ring { 0% { fill: color-mix(in srgb, var(--focus) 60%, transparent); } 100% { fill: transparent; } }
 
 .mk-label, .ev-label { font: 500 11px var(--font-body); fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 3.2px; stroke-linejoin: round; pointer-events: none; }
-.tl-head .ev-label { stroke: var(--surface); }
+.tl-events .ev-label { stroke: var(--surface); }
 .mk-label.lm, .ev-label.imp3 { font-weight: 600; }
 .mk-label.is-dim, .ev-label.is-dim { opacity: var(--dim-opacity); }
 .mk-label.is-match, .ev-label.is-match { fill: var(--ink); font-weight: 700; }
@@ -120,5 +120,18 @@
   .grp-name { font-size: 13px; letter-spacing: .05em; }
   .cap-row { font-size: 9px; }
   .grp-count { display: none; }
+}
+/* the events track, when short mode moves it in with the lanes. Outside the media query, so leaving
+   short mode does not change its height before the JS does (scroll anchoring would shift the lanes). */
+.tl-body > .tl-events { box-sizing: content-box; border-bottom: 2px solid var(--line-2); }
+
+/* short mode (a phone in landscape): only the eras + years stay fixed, events scroll with the lanes.
+   Keep the query in step with SHORT_MQ in timeline.js; must follow the max-width block above. */
+@media (max-height: 520px) and (min-width: 560px) {
+  .tl { height: calc(100vh - var(--bar-h, 56px) - 8px); height: calc(100dvh - var(--bar-h, 56px) - 8px); min-height: 200px; overflow: clip; }
+  .tl-head { position: sticky; top: var(--bar-h, 56px); z-index: 1; } /* stays under the bar if the page scrolls on */
+  .tl-body { overscroll-behavior: auto; }
+  .tl-empty { inset: auto 0 0; padding-block: 12px; }
+  .view .pl-banner { position: static; } /* sticky (playlists.css) would cover the years */
 }
 @media (hover: none) { .tooltip { display: none; } }
