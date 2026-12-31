@@ -35,7 +35,7 @@ const EV_R = { 3: 8, 2: 6, 1: 4.4 };
 const BADGE_R = 9;
 const GROUP_H = 30, SUM_H = 30, LANE_H = 36, TOP_PAD = 4, BOTTOM_PAD = 20;
 const MIN_SPAN = 100 * DAY;
-const SHORT_MQ = '(max-height: 520px) and (min-width: 560px)'; // same query as in the CSS
+export const SHORT_MQ = '(max-height: 520px) and (min-width: 560px)'; // same query as in the CSS
 const EV_SEP = 2; // border under the events track when it sits in .tl-body
 
 let measureCtx = null;
