@@ -2,7 +2,7 @@
 import { loadData } from './data.js';
 import { parseHash, serializeHash, createStore } from './state.js';
 import { createFilter } from './filters.js';
-import { createTimeline } from './timeline.js';
+import { createTimeline, SHORT_MQ } from './timeline.js';
 import { createChronicle } from './chronicle.js';
 import { createPanel } from './panel.js';
 import { createAnniversaries } from './anniversaries-view.js';
@@ -118,8 +118,10 @@ function init(model) {
     tl.goTo(a, b);
     requestAnimationFrame(() => {
       // bring the banner + toolbar + timeline to the top of the page (below the sticky bar)
-      const top = document.querySelector('.bar').offsetHeight + $('pl-banner').offsetHeight + 8;
-      const tb = document.querySelector('.tl-toolbar').getBoundingClientRect();
+      // short screens (a phone in landscape): straight to the chart, which fills what is left
+      const short = window.matchMedia(SHORT_MQ).matches;
+      const top = document.querySelector('.bar').offsetHeight + (short ? 4 : $('pl-banner').offsetHeight + 8);
+      const tb = (short ? $('tl') : document.querySelector('.tl-toolbar')).getBoundingClientRect();
       window.scrollTo(0, Math.max(0, tb.top + window.scrollY - top));
       tl.scrollToLane(rels[0].key);
     });
